@@ -126,7 +126,7 @@ As etapas para executar esse caso de uso são as seguintes:
 
 Este vídeo mostra como usar uma chave GPG para criptografar dados.
 
->[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41332?captions=por_br&quality=12)
 
 ## Descompactar ou descriptografar um arquivo antes da importação {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +203,4 @@ As etapas para executar esse caso de uso são as seguintes:
 
 Este vídeo mostra como usar uma chave GPG para descriptografar dados.
 
->[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41363?captions=por_br&quality=12)
