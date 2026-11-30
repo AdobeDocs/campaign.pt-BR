@@ -25,9 +25,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '577'
+source-wordcount: '554'
 ht-degree: 24%
 ---
 # Gerenciar assinaturas e cancelamentos de assinaturas {#optin-optout}
@@ -57,7 +57,7 @@ Para assinar (aceitar) um perfil para um serviço, as opções disponíveis são
 
 * Importar destinatários e inscrevê-los automaticamente em um serviço de informação. Para fazer isso, selecione o serviço na última etapa do assistente de importação.
 
-  Saiba mais na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=pt-BR#step-5---additional-step-when-importing-recipients){target="_blank"}.
+  Saiba mais em [Usar os assistentes de importação e exportação](import.md#step-5---additional-step-when-importing-recipients).
 
 * Usar um formulário da Web para que os destinatários possam subscrever-se a um serviço.
 

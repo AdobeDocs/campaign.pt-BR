@@ -32,9 +32,9 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1166'
+source-wordcount: '1152'
 ht-degree: 12%
 ---
 # Introdução à arquitetura do Campaign{#gs-ac-archi}
@@ -51,7 +51,7 @@ Dois tipos de ambientes estão disponíveis:
 
 É possível exportar e importar pacotes de um ambiente para outro.
 
-Saiba mais sobre pacotes na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/administration-basics/working-with-data-packages.html?lang=pt-BR){target="_blank"}
+Saiba mais sobre pacotes em [Trabalhar com pacotes de dados](../dev/packages.md)
 
 ## Modelos de implantação {#ac-deployment}
 

@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Implementation
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '489'
-ht-degree: 11%
+source-wordcount: '446'
+ht-degree: 12%
 ---
 # Conectar o Campaign com suas soluções{#gs-ac-connectors}
 
@@ -57,9 +57,9 @@ O Campaign v8 pode se conectar com as seguintes soluções da Adobe. Navegue pel
 
 Você também pode combinar seus **públicos-alvo** e **ativos** em [!DNL CX Enterprise] soluções com os recursos de compartilhamento de ativos e público-alvo.
 
-Saiba mais sobre o **Compartilhamento de público** entre o Campaign e as soluções [!DNL CX Enterprise] na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html?lang=pt-BR#integrating-with-adobe-experience-cloud){target="_blank"}.
+Saiba mais sobre o **Compartilhamento de público** entre o Campaign e as soluções [!DNL CX Enterprise] em [Compartilhar públicos com soluções da Adobe CX Enterprise](../start/shared-audiences.md).
 
-Saiba mais sobre o **Compartilhamento de ativos** entre o Campaign e as soluções [!DNL CX Enterprise] na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html?lang=pt-BR#integrating-with-adobe-experience-cloud){target="_blank"}.
+Saiba mais sobre o **Compartilhamento de ativos** entre o Campaign e as soluções [!DNL CX Enterprise] no [Compartilhar ativos com a Adobe CX Enterprise](../integrations/sharing-assets-with-adobe-experience-cloud.md).
 
 >[!NOTE]
 >

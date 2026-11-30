@@ -5,10 +5,10 @@ user-guide-description: Documentação do produto do Adobe Campaign v8 (console 
 title: Documentação do Adobe Campaign v8
 description: Documentação do Campaign v8
 breadcrumb-title: Documentação do Campaign v8
-source-git-commit: 2da6239843538ec459e7d3dfe0514a56e4a941be
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1102'
-ht-degree: 87%
+source-wordcount: '1201'
+ht-degree: 84%
 ---
 
 # Documentação do Adobe Campaign v8 (console) {#campaign-v8}
@@ -128,6 +128,10 @@ ht-degree: 87%
   + Criar públicos-alvo {#create-audiences}
     + [Criar uma lista de contatos](audiences/create-audiences.md)
     + {hide-from-toc}[Compartilhar públicos-alvo com soluções da Adobe](start/shared-audiences.md)
+    + [Enviar solicitação à Adobe](integrations/submitting-request-to-adobe.md)
+    + [Configurar a integração de públicos compartilhados](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
+    + [Importar e exportar públicos-alvos](integrations/importing-and-exporting-audiences.md)
+    + {hide-from-toc}[Solução de problemas de compartilhamento de público-alvo](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[Práticas recomendadas](audiences/audiences-best-practices.md)
   + [Gerenciar assinaturas](start/subscriptions.md)
 + Landing pages e formulários {#content}
@@ -216,7 +220,14 @@ ht-degree: 87%
     + [Trabalhar com o editor de consultas](start/query-editor.md)
     + [Criar consultas](start/design-queries.md)
     + [Definir condições de filtro](start/filter-conditions.md)
-  + [Importar dados](start/import.md)
+  + Importação e exportação {#import-export}
+    + [Importar e exportar dados](platform/import-and-export-data.md)
+    + [Usar os assistentes de importação e exportação](start/import.md)
+    + [Exemplos de importação](platform/import-operations-samples.md)
+    + [Monitorar a execução de processos](platform/monitoring-jobs-execution.md)
+    + [Compactar e criptografar arquivos](platform/compress-encrypt-files.md)
+    + [Práticas recomendadas do servidor SFTP](platform/sftp-server-usage.md)
+    + [Práticas recomendadas de importação e exportação](platform/import-export-best-practices.md)
 + Relatórios e rastreamento {#analytics}
   + Rastreamento de mensagens {#tracking}
     + [Introdução ao rastreamento](send/tracking.md)
@@ -248,8 +259,16 @@ ht-degree: 87%
   + [Campaign + Journey Optimizer](connect/ac-ajo.md)
   + [Campaign + Analytics](connect/ac-aa.md)
   + [Campaign + Experience Manager](connect/ac-aem.md)
+  + [Configurar a integração com o Adobe Experience Manager](integrations/configuring-the-integration.md)
+  + [Compartilhar ativos com a Adobe CX Enterprise](integrations/sharing-assets-with-adobe-experience-cloud.md)
+  + [Configuração do acesso ao Assets](integrations/configuring-access-to-assets.md)
   + [Campaign + Target](connect/ac-at.md)
   + [Campaign + Acionadores da Experience Cloud](connect/ac-triggers.md)
+  + [Configurar pipeline](integrations/configuring-pipeline.md)
+  + [Configurar eventos para implementação personalizada](integrations/events.md)
+  + [Monitoramento de pipeline](integrations/pipeline-monitoring.md)
+  + [Solução de problemas de pipeline](integrations/pipeline-troubleshooting.md)
+  + {hide-from-toc}[Opção de pipeline NmsPipeline_Config](integrations/nmspipeline-config.md)
   + [Campaign + Workfront](connect/ac-workfront.md)
   + [Campaign + X (Twitter)](connect/ac-tw.md)
   + [Campaign + Banco de dados externo](connect/fda.md)
@@ -304,8 +323,17 @@ ht-degree: 87%
     + [Gerenciamento de link](dev/database-links.md)
     + [Restringir visualização de IP](dev/restrict-pi-view.md)
     + [Usar tabela de destinatário personalizada](dev/custom-recipient.md)
+    + [Características do esquema](configuration/schema-characteristics.md)
+    + [Target mapping](configuration/target-mapping.md)
+    + [Configuração da interface](configuration/configuring-the-interface.md)
+    + [Seed addresses](configuration/seed-addresses.md)
+    + [Criar filtros](configuration/creating-filters.md)
+    + [Criar uma lista de perfis com base em um fluxo de trabalho](configuration/creating-a-profile-list-with-a-workflow.md)
+    + [Gerenciar workflows](configuration/managing-workflows.md)
+    + [Gerenciar relatórios](configuration/managing-reports.md)
     + [Atualizar o banco de dados](dev/update-database-structure.md)
     + [Formulários de entrada](dev/forms.md)
+    + [Editar formulários](configuration/editing-forms.md)
   + [Trabalhar com pacotes de dados](dev/packages.md)
   + [APIs do Campaign](dev/api.md)
   + {hide-from-toc}[Consultar o banco de dados com queryDef](dev/query-api.md)
