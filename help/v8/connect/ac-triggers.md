@@ -27,20 +27,38 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '141'
-ht-degree: 26%
+source-wordcount: '387'
+ht-degree: 37%
 ---
 # Trabalhar com acionadores do Campaign e da Experience Cloud
 
 >[!NOTE]
 >
->Como usuário do Managed Cloud Services, [contate a Adobe](../start/campaign-faq-comprehensive.md#support) para implementar os acionadores da Experience Cloud com o Campaign.
+>Como usuário do Managed Cloud Services, [contate a Adobe](../start/campaign-faq-comprehensive.md#support) para implementar os acionadores da Experience Cloud com o Campaign. Esse recurso não está disponível para uso imediato como parte do produto.
 
 Você pode usar os Acionadores da Experience Cloud para conectar dados entre a Adobe Campaign e a Adobe Analytics usando o pipeline. O pipeline recupera as ações ou acionadores dos usuários do seu site. O abandono do carrinho é um exemplo de acionador. Os acionadores são processados no Adobe Campaign para enviar emails em tempo quase real.
 
-Saiba mais sobre a Adobe Campaign e os Acionadores da Experience Cloud [nesta página](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers.html?lang=pt-BR){target="_blank"}.
+Os acionadores executam ações de marketing em um curto intervalo de tempo após a ação de um usuário. O tempo médio de resposta é de menos de uma hora. Os acionadores permitem integrações mais ágeis, pois a configuração é mínima e não há envolvimento de terceiros. Eles também são compatíveis com grandes volumes de tráfego sem afetar o desempenho das atividades de marketing: por exemplo, a integração pode processar um milhão de acionadores por hora.
 
 Descubra como [criar um acionador da Experience Cloud](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=pt-BR){target="_blank"} e identificar, definir e monitorar comportamentos de consumidores críticos.
 
+## Arquitetura de acionadores {#triggers-architecture}
+
+O processo por pipeline está sempre em execução no servidor de marketing do Adobe Campaign. Ele se conecta ao pipeline, recupera os eventos e os processa imediatamente.
+
+![](assets/triggers_2.png)
+
+O processo por pipeline faz logon na Adobe CX Enterprise usando um serviço de autenticação e envia uma chave privada. O serviço de autenticação retorna um token. O token é usado para a autenticação ao recuperar os eventos.
+
+## Pré-requisitos {#adobe-io-prerequisites}
+
+Antes de iniciar esta implementação, verifique se você tem:
+
+* Um **identificador de organização** válido: o ID da organização é o identificador exclusivo da Adobe CX Enterprise, usado por exemplo para o serviço de ID de visitante e para o Logon único (SSO) no IMS. [Saiba mais](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=pt-BR){target="_blank"}
+* Um **Acesso de desenvolvedor** para sua organização. O administrador de sistema da organização precisa seguir o procedimento **Adicionar desenvolvedores a um único perfil de produto** detalhado [nesta página](https://helpx.adobe.com/br/enterprise/using/manage-developers.html){target="_blank"} para fornecer acesso de desenvolvedor ao `Analytics - {tenantID}` do Perfil do produto do Adobe Analytics que está associado ao Triggers.
+
+## Etapas de implementação {#implement}
+
+Para implementar os Acionadores do Campaign e da Experience Cloud, crie um projeto OAuth, adicione suas credenciais no Adobe Campaign e configure o pipeline. As etapas de configuração estão detalhadas em [Configurar pipeline](../integrations/configuring-pipeline.md).
