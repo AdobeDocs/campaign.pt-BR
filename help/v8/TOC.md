@@ -5,9 +5,9 @@ user-guide-description: Documentação do produto do Adobe Campaign v8 (console 
 title: Documentação do Adobe Campaign v8
 description: Documentação do Campaign v8
 breadcrumb-title: Documentação do Campaign v8
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1201'
+source-wordcount: '1210'
 ht-degree: 84%
 ---
 
@@ -284,6 +284,7 @@ ht-degree: 84%
   + [Painel de controle](config/self-service.md)
 + Privacidade e segurança {#privacy}
   + [Gerenciar solicitações de privacidade](start/privacy.md)
+  + [Recusar a venda de informações pessoais (CCPA)](start/privacy-ccpa.md)
   + [Diretrizes de segurança](config/security.md)
   + [Complemento de segurança aprimorado](config/enhanced-security.md)
 + Arquitetura {#architecture}
