@@ -66,7 +66,7 @@ A autenticação é necessária, pois o pipeline está hospedado no [!DNL Adobe 
 
 Você deve habilitar sua organização com tokens de conta do Adobe Developer para a integração de acionadores.
 
-Saiba como criar sua conta técnica da Adobe [nesta página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. Observe que é necessário selecionar **[!UICONTROL Adobe Analytics]** ao adicionar a API à credencial do Adobe Developer.
+Saiba como criar sua conta técnica da Adobe [nesta página](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. Observe que é necessário selecionar **[!UICONTROL Adobe Analytics]** ao adicionar a API à credencial do Adobe Developer.
 
 ## Etapa 2: configurar a opção de pipeline {#configuring-nmspipeline}
 

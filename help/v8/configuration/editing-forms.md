@@ -76,7 +76,7 @@ Para visualizar um formulário, clique na guia **[!UICONTROL Preview]**:
 
 * Gerenciamento de conteúdo
 
-  Use este tipo de formulário para gerenciamento de conteúdo. Veja este [caso de uso](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Use este tipo de formulário para gerenciamento de conteúdo. Veja este [caso de uso](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
 
   ![](assets/d_ncs_content_form13.png)
 

@@ -248,7 +248,7 @@ Os eventos podem ser exibidos com um formulário simples baseado no esquema de e
 
 >[!NOTE]
 >
->O nó do evento pipeline não está integrado e precisa ser adicionado, assim como o formulário relacionado precisa ser criado no Campaign. Essas operações são restritas unicamente a usuários especialistas. Para mais informações, consulte [Edição de formulários](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
+>O nó do evento pipeline não está integrado e precisa ser adicionado, assim como o formulário relacionado precisa ser criado no Campaign. Essas operações são restritas unicamente a usuários especialistas. Para mais informações, consulte [Edição de formulários](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
 
 ![](assets/triggers_7.png)
 
