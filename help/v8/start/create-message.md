@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 80%
+source-wordcount: '1688'
+ht-degree: 79%
 ---
 # Criar a primeira entrega {#create-a-msg}
 
@@ -164,7 +164,7 @@ Para selecionar os destinatários da entrega, siga as etapas abaixo:
 1. Selecione o arquivo que contém os destinatários.
 1. Ao importar os destinatários, clique no link **[!UICONTROL File format definition...]** para selecionar e configurar o arquivo externo.
 
-   Para obter mais informações sobre importação de dados, consulte a [documentação do Campaign Classic v7](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}.
+   Para obter mais informações sobre importação de dados, consulte [Usar os assistentes de importação e exportação](import.md#step-2---source-file-selection).
 
 1. Clique em **[!UICONTROL Finish]** e configure sua entrega como uma entrega padrão.
 
@@ -209,7 +209,7 @@ Para obter mais informações sobre recipients de prova e envio, consulte [Envia
 
 Este vídeo mostra como adicionar seeds e provas a um email existente e o procedimento para o seu envio.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447004?captions=por_br&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/333404?quality=12)
 
 Vídeos extras sobre procedimentos do Campaign Classic estão disponíveis [aqui](https://experienceleague.adobe.com/docs/campaign-classic-learn/tutorials/overview.html?lang=pt-BR).
 

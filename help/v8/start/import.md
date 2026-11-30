@@ -1,6 +1,6 @@
 ---
-title: Introdução a perfis
-description: Introdução a perfis
+title: Usar os assistentes de importação e exportação
+description: Saiba como configurar e executar importações e exportações de dados no Campaign com os assistentes de importação e exportação
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -29,12 +29,14 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '4507'
-ht-degree: 78%
+source-wordcount: '4558'
+ht-degree: 77%
 ---
-# Importar dados para o Campaign {#ootb-profiles}
+# Usar os assistentes de importação e exportação {#ootb-profiles}
+
+Esta página faz parte de [Importar e exportar dados](../platform/import-and-export-data.md).
 
 O Campaign ajuda a adicionar contatos ao banco de dados. Você pode carregar um arquivo, agendar e automatizar várias atualizações de contato, coletar dados na Web ou inserir informações de perfil diretamente na tabela do destinatário.
 
@@ -55,7 +57,7 @@ O Adobe Campaign permite importar dados para o banco de dados de um ou mais arqu
 
 O assistente de importação permite configurar uma importação, definir suas opções (como transformação de dados) e iniciar a execução. É uma série de telas cujo conteúdo depende do tipo de importação (simples ou múltipla) e dos direitos do operador.
 
-O assistente de importação é exibido após a criação de um novo trabalho de importação.
+O assistente de importação é exibido após a criação de um novo trabalho de importação. Para obter exemplos trabalhados, consulte [Exemplos de importação](../platform/import-operations-samples.md).
 
 ![A lista de trabalhos com o menu Criar mostrando a caixa de diálogo Nova importação e Nova exportação e a caixa de diálogo Arquivo para importação do assistente de importação.](assets/new-import.png)
 
@@ -331,7 +333,7 @@ A última etapa do assistente permite iniciar a importação de dados. Para faze
 
 ![Tela de execução de importação de dados com o botão Iniciar, logs de execução, contagem processada e uma barra de progresso de 100%.](assets/s_ncs_user_import_wizard06_1.png)
 
-Você pode monitorar a execução do trabalho de importação (consulte [Monitorar a execução do fluxo de trabalho](../../automation/workflow/monitor-workflow-execution.md)).
+Você pode monitorar a execução do trabalho de importação (consulte [Monitorar execução de trabalhos](../platform/monitoring-jobs-execution.md) e [Monitorar execução de fluxo de trabalho](../../automation/workflow/monitor-workflow-execution.md)).
 
 ## Exportar dados
 
@@ -453,7 +455,7 @@ Clique em **[!UICONTROL Start]** para iniciar a exportação de dados.
 
 ![Tela de execução de exportação de dados com o botão Iniciar, logs de execução e uma barra de progresso de 100%.](assets/s_ncs_user_export_wizard08.png)
 
-Você pode monitorar a execução do trabalho de exportação.
+Você pode monitorar a execução do trabalho de exportação (consulte [Monitorar execução de trabalhos](../platform/monitoring-jobs-execution.md)).
 
 
 ## Coletar perfis por meio de aplicativos da Web
@@ -466,6 +468,8 @@ Saiba como criar formulários Web no [Introdução aos formulários Web](../dev/
 
 **Tópicos relacionados**
 
+* [Práticas recomendadas de importação e exportação](../platform/import-export-best-practices.md)
+* [Compactar e criptografar arquivos](../platform/compress-encrypt-files.md)
 * [Criar públicos-alvo](audiences.md)
 * [Desduplicar perfis](../../automation/workflow/deduplication-merge.md)
 * [Enriquecer dados de perfil](../../automation/workflow/enrich-data.md)
