@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 81%
+source-wordcount: '1222'
+ht-degree: 80%
 ---
 # Diretrizes de implementação do Campaign{#gs-implementation}
 
@@ -71,11 +71,11 @@ O Adobe Campaign vem com processos e configurações que permitem usar o Campaig
 
 * **Aquisição de dados**: o Adobe Campaign permite que você colete dados, incluindo informações pessoais e confidenciais. Portanto, é essencial que você receba e monitore o consentimento de seus destinatários.
 
-  Saiba mais na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=pt-BR#data-acquisition){target="_blank"}
+  Saiba mais em [Aquisição de dados](../config/security.md#data-acquisition)
 
 * **Consentimento do usuário e retenção de dados**: você deve obter o consentimento do usuário, configurar mecanismos de assinatura de participação dupla, facilitar a recusa e configurar a retenção de dados.
 
-  Saiba mais em [documentação de privacidade do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=pt-BR#consent){target="_blank"}
+  Saiba mais em [Consentimento, Retenção e Funções](../config/security.md#consent)
 
 * **Regulamentos de proteção de dados e privacidade**: consulte [Gerenciar solicitações de privacidade no Campaign](privacy.md) para obter informações sobre requisitos de privacidade e como esses regulamentos afetam sua organização e o Adobe Campaign.
 

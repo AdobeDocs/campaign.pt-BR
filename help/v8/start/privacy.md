@@ -33,21 +33,21 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1116'
-ht-degree: 77%
+source-wordcount: '1024'
+ht-degree: 75%
 ---
 # Gerenciar solicitações de privacidade no Campaign {#privacy}
 
 Dependendo da natureza da sua empresa e das jurisdições sob as quais ela opera, suas operações de dados podem estar sujeitas a regulamentos legais de privacidade. Esses regulamentos geralmente oferecem aos clientes o direito de solicitar acesso aos dados coletados deles e o direito de solicitar a exclusão desses dados armazenados. Essas solicitações de dados pessoais feitas pelos clientes são chamadas de &quot;Solicitações de privacidade&quot; em toda a documentação.
 
-A Adobe oferece ferramentas aos controladores de dados para criar e processar solicitações de privacidade de dados armazenados no Campaign. No entanto, é sua responsabilidade, como controlador de dados, verificar a identidade do titular dos dados que faz a solicitação e confirmar que os dados retornados ao solicitante pertencem ao titular dos dados. Saiba mais sobre dados pessoais e as diferentes entidades que gerenciam dados na [documentação do Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=pt-BR#personal-data){target="_blank"}.
+A Adobe oferece ferramentas aos controladores de dados para criar e processar solicitações de privacidade de dados armazenados no Campaign. No entanto, é sua responsabilidade, como controlador de dados, verificar a identidade do titular dos dados que faz a solicitação e confirmar que os dados retornados ao solicitante pertencem ao titular dos dados. Saiba mais sobre dados pessoais e as diferentes entidades que gerenciam dados no [Dados pessoais e Personalidades](../config/security.md#personal-data).
 
 
 Para gerenciar solicitações de privacidade no Campaign, primeiro [defina um namespace](#namespaces). Em seguida, será possível criar e gerenciar solicitações de privacidade. Para executar solicitações de privacidade, use a integração do **Adobe Privacy Service**. As solicitações de privacidade transmitidas pelo Privacy Service para todas as soluções do [!DNL Adobe CX Enterprise] são tratadas automaticamente pelo Campaign, por meio de um fluxo de trabalho específico. [Saiba mais](#create-privacy-request)
 
-Saiba mais sobre o **Direito de acesso** e o **Direito ao esquecimento** (solicitação de exclusão) na [documentação do Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=pt-BR#right-access-forgotten){target="_blank"}.
+Saiba mais sobre o **Direito de acesso** e o **Direito ao esquecimento** (solicitação de exclusão) em [Solicitações de privacidade](../config/security.md#privacy-requests).
 
 
 >[!NOTE]
@@ -178,12 +178,10 @@ Você pode encontrar abaixo os diferentes status das solicitações de privacida
 * **[!UICONTROL Complete]**: o processamento da solicitação foi concluído sem erros.
 * **[!UICONTROL Error]**: o fluxo de trabalho encontrou um erro. O motivo é exibido na lista de solicitações de acesso a dados pessoais na coluna **[!UICONTROL Request status]**. Por exemplo, **[!UICONTROL Error data not found]** significa que nenhum dado de destinatário correspondente ao **[!UICONTROL Reconciliation value]** do titular dos dados foi encontrado no banco de dados.
 
-**Tópicos relacionados na documentação do Campaign Classic v7:**
+**Tópicos relacionados:**
 
-* [Privacidade e consentimento](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=pt-BR){target="_blank"}
+* [Práticas recomendadas de segurança do Campaign](../config/security.md)
 
-* [Introdução ao gerenciamento de privacidade](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=pt-BR){target="_blank"}
+* [Regulamentos sobre gestão de privacidade](../config/security.md#privacy-regulations) (GDPR, CCPA, PDPA e LGPD)
 
-* [Regulamentos sobre gestão de privacidade](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=pt-BR#privacy-management-regulations){target="_blank"} (GDPR, CCPA, PDPA e LGPD)
-
-* [Recusar a venda de informações pessoais](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-requests/privacy-requests-ccpa.html?lang=pt-BR){target="_blank"} (específico da CCPA)
+* [Recusar a venda de informações pessoais](privacy-ccpa.md) (específico da CCPA)

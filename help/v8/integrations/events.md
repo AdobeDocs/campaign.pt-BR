@@ -38,10 +38,10 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1218'
-ht-degree: 98%
+source-wordcount: '1204'
+ht-degree: 99%
 ---
 # Configuração de eventos para implementação personalizada {#events}
 
@@ -248,7 +248,7 @@ Os eventos podem ser exibidos com um formulário simples baseado no esquema de e
 
 >[!NOTE]
 >
->O nó do evento pipeline não está integrado e precisa ser adicionado, assim como o formulário relacionado precisa ser criado no Campaign. Essas operações são restritas unicamente a usuários especialistas. Para mais informações, consulte [Edição de formulários](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
+>O nó do evento pipeline não está integrado e precisa ser adicionado, assim como o formulário relacionado precisa ser criado no Campaign. Essas operações são restritas unicamente a usuários especialistas. Para obter mais informações, consulte [Editar formulários](../configuration/editing-forms.md).
 
 ![](assets/triggers_7.png)
 
