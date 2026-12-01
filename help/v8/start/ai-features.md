@@ -5,6 +5,7 @@ feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
+hide: true
 exl-id: 8d7645bf-1896-4175-b42a-b9ee9a159cc9
 version: Campaign v8
 product_v2:
@@ -39,7 +40,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f0954fb2349a26d31dde09411b49d6fad4677008
+source-git-commit: 06ccaba3943f1d60fe27b2000d45bee19e5c0372
 workflow-type: tm+mt
 source-wordcount: '544'
 ht-degree: 0%
@@ -74,7 +75,7 @@ Tudo é executado em sua própria instância, com seu logon no Adobe e suas pró
 
 ## Habilidades de colega de trabalho do Campaign v8 {#cx-coworker-skills}
 
-No Adobe Campaign v8, o Coworker fornece habilidades para descobrir campanhas, workflows e deliveries, criar e monitorar workflows, criar e atualizar deliveries, gerenciar ativos, obter relatórios de desempenho e explorar seu modelo de dados. [Veja todas as habilidades de colaborador do Campaign v8](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+No Adobe Campaign v8, o Coworker fornece habilidades para descobrir campanhas, workflows e deliveries, criar e monitorar workflows, criar e atualizar deliveries, gerenciar ativos, obter relatórios de desempenho e explorar seu modelo de dados. [Veja todas as habilidades de colaborador do Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
 
 
 ## Acessar colega {#access-coworker}
@@ -89,5 +90,5 @@ Ambas as opções fornecem acesso às mesmas habilidades do Campaign v8. Consult
 ## Saiba mais {#learn-more}
 
 * [Trabalhar com IA no Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} — como acessar o Colaborador, as habilidades em detalhes, os prompts sugeridos, as medidas de proteção e as perguntas frequentes.
-* [Casos de uso do Chat de colegas de trabalho: Campaign v8](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — todas as habilidades do Campaign v8, as ferramentas por trás deles e prompts de amostra.
-* [Introdução ao Chat do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide){target="_blank"} — como acessar e navegar pelo Chat do Colaborador e onde cada experiência está disponível.
+* [Casos de uso do Chat de colegas de trabalho: Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — todas as habilidades do Campaign v8, as ferramentas por trás deles e prompts de amostra.
+* [Introdução ao Chat do Colaborador](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — como acessar e navegar pelo Chat do Colaborador e onde cada experiência está disponível.
