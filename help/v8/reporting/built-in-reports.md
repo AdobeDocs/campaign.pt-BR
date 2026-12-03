@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1189'
-ht-degree: 80%
+source-wordcount: '1322'
+ht-degree: 71%
 ---
 # Relatórios integrados do Adobe Campaign {#ootb-reports}
 
@@ -48,7 +48,7 @@ Você pode acessar relatórios internos na página inicial do Campaign, no paine
 
 Uma lista dos principais relatórios está disponível na home page e permite acessar os dados de delivery rapidamente. Essa lista pode ser alterada para atender às suas necessidades. Você também pode aprender a adicionar seus próprios relatórios à guia **[!UICONTROL Reports]**.
 
-Para obter mais informações sobre essas configurações personalizadas, consulte esta [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=pt-BR){target="_blank"}.
+Para obter mais informações sobre essas configurações personalizadas, consulte [Configurar acesso ao relatório](configuring-access-to-the-report.md). Outras ações possíveis em um relatório que está sendo editado são detalhadas em [Ações sobre relatórios](actions-on-reports.md).
 
 
 ## Acessar relatórios integrados {#access-ootb-reports}
@@ -77,6 +77,13 @@ O princípio é o mesmo para listas, serviços, ofertas, etc., conforme mostrado
 
 ![Painel de lista com o link Relatórios realçado para acessar os relatórios de lista.](assets/reporting-on-offer.png)
 
+
+## Taxas de atualização de dados e delivery de email {#data-freshness}
+
+Os relatórios de delivery baseiam-se nos logs de delivery e nos contadores, que não são atualizados ao mesmo tempo:
+
+* Os logs do delivery são copiados da instância mid-sourcing para a instância de marketing a cada hora e os contadores são atualizados a cada 10 minutos. Os dados exibidos em um relatório podem, portanto, ser levemente atrasados, dependendo de sua origem.
+* Quando o feedback por email é processado pelo [EFS (Serviço de Feedback por Email)](../send/send.md#email-feedback-service), a taxa de **[!UICONTROL Success]** de uma entrega de email começa em 0% e pode ser ocultada no início. Ele aumenta à medida que o provedor de serviços de email relata o status das mensagens. Uma rejeição permanente não altera a taxa imediatamente (o log é **Falha**), uma rejeição temporária também não a altera e uma nova tentativa bem-sucedida a aumenta (o log é **Enviado**).
 
 ## Relatórios de entregas {#reports-on-deliveries}
 

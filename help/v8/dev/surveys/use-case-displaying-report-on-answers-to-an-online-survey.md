@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '657'
-ht-degree: 66%
+source-wordcount: '649'
+ht-degree: 65%
 ---
 # Caso de uso: exibição do relatório sobre as respostas de uma pesquisa online{#use-case-displaying-report-on-answers-to-an-online-survey}
 
@@ -67,11 +67,11 @@ Para coletar as respostas da pesquisa, siga as etapas abaixo:
 1. Edite a atividade e selecione a pesquisa cujas respostas deseja analisar.
 1. Habilite a opção **[!UICONTROL Select all the answer data]** para coletar todas as informações.
 
-   ![Atividade de respostas de pesquisa no fluxo de trabalho de Pesquisa Online com uma pesquisa selecionada e a opção Selecionar todos os dados de resposta habilitada.](assets/reporting_usecase_1_01.png)
+   ![Atividade de respostas de pesquisa no fluxo de trabalho de Pesquisa Online com uma pesquisa selecionada e todos os dados de resposta do Select habilitados.](assets/reporting_usecase_1_01.png)
 
-1. Selecione as colunas a serem extraídas (nesse caso, selecione todos os campos arquivados). Esses são os campos que contêm as respostas.
+1. Select as colunas a serem extraídas (nesse caso, selecione todos os campos arquivados). Esses são os campos que contêm as respostas.
 
-   ![Selecione a caixa de diálogo de colunas extras para escolher os campos arquivados a serem adicionados às colunas de saída.](assets/reporting_usecase_1_02.png)
+   ![Caixa de diálogo de colunas extras do Select para escolher os campos arquivados a serem adicionados às colunas de saída.](assets/reporting_usecase_1_02.png)
 
 1. Depois que a caixa de coleção de resposta estiver configurada, posicione uma atividade do tipo **[!UICONTROL List update]** para salvar os dados.
 
@@ -93,7 +93,7 @@ Para coletar as respostas da pesquisa, siga as etapas abaixo:
 
 ## Etapa 2 — criação do cubo, suas medidas e seus indicadores {#step-2---creating-the-cube--its-measures-and-its-indicators}
 
-É possível então criar o cubo e configurar suas medidas: elas serão usados para criar os indicadores que serão mostrados no relatório. Para obter mais informações sobre a criação e configuração de cubos, consulte [Sobre os cubos](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/reporting/ac-cubes){target="_blank"}.
+É possível então criar o cubo e configurar suas medidas: elas serão usados para criar os indicadores que serão mostrados no relatório. Para obter mais informações sobre como criar e configurar cubos, consulte [Introdução aos cubos](../../reporting/gs-cubes.md).
 
 Neste exemplo, o cubo se baseia nos dados da lista alimentados pelo fluxo de trabalho criado anteriormente.
 

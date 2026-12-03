@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '460'
-ht-degree: 18%
+source-wordcount: '434'
+ht-degree: 17%
 ---
 # Introdução aos relatórios{#gs-ac-reports}
 
@@ -75,10 +75,10 @@ O Adobe Campaign fornece um conjunto de ferramentas de relatório listadas nesta
 
   ![Configuração de tabela do assistente de análise descritiva com caixa de diálogo de definição de variável aberta em Adicionar](assets/desc-analysis-report.png)
 
-  O relatório de Análise descritiva de campanha é apresentado na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=pt-BR){target="_blank"}.
+  O relatório de Análise descritiva de campanha é apresentado em [esta seção](about-descriptive-analysis.md).
 
 * **Relatórios personalizados**
 
   Use o Adobe Campaign para criar relatórios sobre os dados no banco de dados. Depois que eles tiverem sido criados, torne-os acessíveis nos contextos apropriados.
 
-  As etapas para criar um relatório estão detalhadas na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign.html?lang=pt-BR){target="_blank"}. A criação de relatórios personalizados é reservada para usuários avançados.
+  As etapas para criar um relatório estão detalhadas em [Etapas principais para criar um relatório personalizado](custom-reports.md). A criação de relatórios personalizados é reservada para usuários avançados.
