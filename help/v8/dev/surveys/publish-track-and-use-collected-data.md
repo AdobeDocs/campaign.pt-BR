@@ -22,9 +22,9 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1152'
+source-wordcount: '1137'
 ht-degree: 66%
 ---
 # Publicar, rastrear e usar dados coletados{#publish-track-and-use-collected-data}
@@ -103,7 +103,7 @@ As respostas de uma pesquisa podem ser exportadas em um arquivo externo para ser
 
    Para exportar dados do relatório, clique no botão **[!UICONTROL Export]** e escolha o formato de exportação.
 
-   Para obter mais informações sobre exportação de dados de relatórios, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}.
+   Para obter mais informações sobre como exportar dados de relatório, consulte [Exportar um relatório](../../reporting/actions-on-reports.md#exporting-a-report).
 
 1. Exportação de respostas
 

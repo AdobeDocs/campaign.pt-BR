@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '884'
 ht-degree: 58%
 ---
 # Usar dados de fluxo de trabalho{#how-to-use-workflow-data}
@@ -62,7 +62,7 @@ Para fazer isso, selecione o menu relevante:
 
   Use esse menu para acessar o assistente de análise descritiva que permite gerar estatísticas e relatórios sobre os dados de transição.
 
-  Saiba como usar o assistente de análise descritiva na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=pt-BR){target="_blank"}.
+  Saiba como usar o assistente de análise descritiva em [esta seção](../../v8/reporting/about-descriptive-analysis.md).
 
 Os dados do target são descartados na execução do fluxo de trabalho Somente a última tabela de trabalho está acessível. Você pode configurar o fluxo de trabalho para que todas as tabelas de trabalho permaneçam acessíveis: marque a opção **[!UICONTROL Keep the result of interim populations between two executions]** nas propriedades do fluxo de trabalho.
 
