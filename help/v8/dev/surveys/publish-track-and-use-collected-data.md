@@ -129,7 +129,7 @@ As respostas de uma pesquisa podem ser exportadas em um arquivo externo para ser
 
    >[!NOTE]
    >
-   >As exportações de dados e as etapas de sua configuração são detalhadas nesta [seção](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentação do Campaign v8).
+   >As exportações de dados e as etapas de sua configuração são detalhadas nesta [seção](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentação do Campaign v8).
 
 ## Utilização de dados coletados {#using-the-collected-data}
 

@@ -102,9 +102,9 @@ Em determinadas instâncias, o valor padrão **maxMB** (**SKMS** para instância
 
 Para aplicar alterações feitas na configuração, o serviço **nlserver** precisa ser reiniciado.
 
-Para saber mais sobre o arquivo **serverConf.xml**, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
+Para saber mais sobre o arquivo **serverConf.xml**, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
 
-Para saber mais sobre o serviço **nlserver**, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
+Para saber mais sobre o serviço **nlserver**, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
 
 ## Imprimir um relatório {#printing-a-report}
 

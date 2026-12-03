@@ -126,7 +126,7 @@ Além disso, o Adobe Campaign recomenda as seguintes melhorias:
 
   Para localizar um campo indexado rapidamente, examine o nome da coluna na interface do Adobe Campaign: a seta de classificação está sublinhada em vermelho se o campo estiver indexado.
 
-  Para obter mais informações sobre indexação, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
+  Para obter mais informações sobre indexação, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
 
 * Verifique se o relatório é dimensionável: o volume de dados pode aumentar bastante ao longo do tempo.
 
