@@ -41,7 +41,7 @@ Para criar, publicar e entregar um relatório de análise com seus dados, siga a
 
 1. Crie um novo relatório: consulte [Criar um novo relatório](creating-a-new-report.md),
 1. Colete os dados para analisar: consulte [Coletar dados para analisar](collecting-data-to-analyze.md) e [Usar o contexto](using-the-context.md),
-1. Defina o conteúdo do relatório com as atividades e seus contêineres: consulte [Criar uma tabela](creating-a-table.md), [Criação de um gráfico](creating-a-chart.md) e [Layout do elemento ](element-layout.md),
-1. Configure as opções de exibição: tipo de exibição, relatórios compartilhados: consulte [Contexto de exibição do relatório](configuring-access-to-the-report.md#report-display-context), [Definir um conteúdo condicional ](defining-a-conditional-content.md)e [Configurar acesso ao relatório](configuring-access-to-the-report.md),
+1. Defina o conteúdo do relatório com as atividades e seus contêineres: consulte [Criar uma tabela](creating-a-table.md), [Criação de um gráfico](creating-a-chart.md) e [Layout do elemento &#x200B;](element-layout.md),
+1. Configure as opções de exibição: tipo de exibição, relatórios compartilhados: consulte [Contexto de exibição do relatório](configuring-access-to-the-report.md#report-display-context), [Definir um conteúdo condicional &#x200B;](defining-a-conditional-content.md)e [Configurar acesso ao relatório](configuring-access-to-the-report.md),
 1. Publique o relatório (assistente de publicação): consulte [Publicar o relatório](configuring-access-to-the-report.md#publishing-the-report),
 1. Converta o relatório: exportar, histórico, exibir em um navegador: consulte [Ações sobre relatórios](actions-on-reports.md).
