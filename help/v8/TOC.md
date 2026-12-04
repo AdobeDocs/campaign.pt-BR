@@ -5,9 +5,9 @@ user-guide-description: Documentação do produto do Adobe Campaign v8 (console 
 title: Documentação do Adobe Campaign v8
 description: Documentação do Campaign v8
 breadcrumb-title: Documentação do Campaign v8
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1280'
 ht-degree: 84%
 ---
 
@@ -19,6 +19,7 @@ ht-degree: 84%
   + [Versões e atualizações](start/upgrades.md)
   + [Versões mais recentes](start/release-notes.md)
   + Versões anteriores {#previous-rn}
+    + [2026](start/release-notes-2026.md)
     + [2025](start/release-notes-2025.md)
     + [2024](start/release-notes-2024.md)
     + {hide-from-toc}[2023](start/release-notes-2023.md)
