@@ -91,7 +91,7 @@ Saiba como se conectar ao [!DNL CX Enterprise] e acessar a interface da Web do A
 
 Sim! Graças à integração com o IMS (Adobe Identity Management System), os usuários se conectam ao console do Adobe Campaign usando sua Adobe ID. Essa integração oferece as seguintes vantagens:
 
-* A mesma ID pode ser usada para todas as soluções [!DNL CX Enterprise].
+* A mesma ID pode ser usada para todas as soluções do [!DNL CX Enterprise].
 * Ao usar o Adobe Campaign com diferentes integrações, a conexão é memorizada.
 * Política de gerenciamento da segurança de senhas.
 * Uso de contas de Federated ID (provedor de ID externo).
@@ -154,7 +154,7 @@ Criar seu primeiro e-mail no Campaign v8 é simples. Você começa com um modelo
 **5 etapas principais:**
 
 1. **Criar entrega** - Iniciar com base em um modelo de email ou criar do zero
-2. **Definir público-alvo** - Selecione destinatários usando consultas, listas ou fluxos de trabalho
+2. **Definir público-alvo** - destinatários do Select que usam consultas, listas ou fluxos de trabalho
 3. **Criar conteúdo** - Use o designer de email para criar sua mensagem com campos de personalização
 4. **Enviar provas de teste** - Validar a renderização e o conteúdo entre dispositivos e clientes de email
 5. **Analisar e enviar** - Execute a análise de entrega para verificar se há erros e, em seguida, envie seu email
@@ -231,7 +231,7 @@ Saiba mais na seção [Campaign v8 versus versões anteriores](#v7-differences).
 
 ## Atualizações {#upgrades}
 
-Saiba como verificar a versão do Campaign, entender o processo de atualização e manter-se informado sobre novos lançamentos. O Campaign v8 Managed Cloud Services lida com atualizações automaticamente com o mínimo de interrupção.
+Saiba como verificar a versão do Campaign, entender o processo de atualização e manter-se informado sobre novos lançamentos. O Campaign v8 Managed Cloud Services faz atualizações automaticamente com o mínimo de interrupção.
 
 +++ Qual é minha versão do Campaign?
 
@@ -245,7 +245,7 @@ O Adobe Campaign é atualizado regularmente. Versões secundárias são lançada
 
 Essa frequência regular de atualizações tem como objetivo disponibilizar a você o que há de melhor e mais recente, mantendo seu ambiente seguro e melhorando sua experiência com nosso produto. É por isso que acreditamos que é essencial executar a versão mais recente do Adobe Campaign.
 
-**Observação:** como usuário do Managed Cloud Services, sua instância foi atualizada pela Adobe com novas versões.
+**Observação:** como usuário do Managed Cloud Services, sua instância é atualizada pela Adobe com novas versões.
 
 Saiba mais sobre [versões e atualizações do Campaign](upgrades.md).
 
@@ -260,7 +260,7 @@ Mantenha-se informado sobre novos lançamentos do Campaign através destes canai
 * **Atualizações de Produtos Prioritárias da Adobe** - [Assinar](https://www.adobe.com/br/subscription/priority-product-update.html){target="_blank"} para receber notificações por email
 * **Comunidade do Campaign** - Participe de [discussões](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=pt){target="_blank"} para obter atualizações antecipadas
 
-Como usuário do Managed Cloud Services, a Adobe lida com atualizações e coordena o tempo com você.
+Como usuário do Managed Cloud Services, o Adobe lida com atualizações e coordena o tempo com você.
 
 **Tópicos relacionados:**
 
@@ -279,7 +279,7 @@ A atualização para a versão mais recente do Campaign é essencial para a segu
 * **Desempenho aprimorado** - otimizações de banco de dados e fluxo de trabalho, melhor escalabilidade, operações mais confiáveis
 * **Novos recursos** - Recursos mais recentes, integrações [!DNL CX Enterprise] aprimoradas, melhorias na interface do usuário moderna
 
-A Adobe recomenda executar a versão mais recente. Como cliente do Managed Cloud Services, as atualizações são realizadas pela Adobe com interrupção mínima.
+A Adobe recomenda executar a versão mais recente. Como cliente da Managed Cloud Services, as atualizações são realizadas pela Adobe com o mínimo de interrupção.
 
 **Tópicos relacionados:**
 
@@ -289,7 +289,7 @@ A Adobe recomenda executar a versão mais recente. Como cliente do Managed Cloud
 
 +++ Qual é o processo e o cronograma de uma atualização?
 
-Como cliente do Managed Cloud Services, a Adobe gerencia todo o processo de atualização com impacto mínimo nas operações.
+Como cliente da Managed Cloud Services, a Adobe gerencia todo o processo de atualização com impacto mínimo nas operações.
 
 **Processo:**
 
@@ -325,7 +325,7 @@ Entenda as principais diferenças entre o Campaign v8 e as versões anteriores (
 
 O Campaign v8 é construído em uma arquitetura moderna nativa em nuvem com melhorias significativas:
 
-* **Managed Cloud Services somente** - Totalmente hospedado pela Adobe (sem opções locais/híbridas)
+* **Somente Managed Cloud Services** - Totalmente hospedado pela Adobe (sem opções locais/híbridas)
 * **Desempenho superior** - Até 20 milhões de operações/hora, com arquitetura Full Federated Data Access (FFDA)
 * **Nova interface da Web do Campaign** - Interface moderna e intuitiva com o console clássico
 * **Atualizações automáticas** - Sempre ativo na versão mais recente sem tempo de inatividade
@@ -967,7 +967,7 @@ Use fluxos de trabalho com a atividade **Scheduler** para automatizar campanhas 
 **Padrão de instalação:**
 
 1. **Agendador** - Defina a frequência (por exemplo, &quot;Toda segunda-feira às 9h&quot;)
-2. **Consulta** - Selecionar público-alvo de destino com critérios dinâmicos
+2. **Consulta** - Público-alvo do Select com critérios dinâmicos
 3. **Enriquecimento** (opcional) - Adicionar dados de personalização
 4. **Entrega** - Configurar sua mensagem (email, SMS, push)
 5. **Fim** - O fluxo de trabalho é concluído e aguarda a próxima execução agendada
@@ -1199,7 +1199,7 @@ O Painel de controle do Campaign é uma interface administrativa baseada na Web 
 
 * **Somente usuários administradores** - O Painel de Controle é restrito a usuários com direitos de Administrador
 * **Autenticação do Adobe IMS** - Acesse por meio de [!DNL CX Enterprise] com sua Adobe ID
-* **Serviços gerenciados de nuvem do Campaign v8** - Disponível somente para instâncias hospedadas
+* **Campaign v8 Managed Cloud Services** - Disponível somente para instâncias hospedadas
 
 **Recursos adicionais:**
 
@@ -1336,7 +1336,7 @@ Limpar o cache do console do cliente resolve muitos problemas comuns de exibiç�
 
 1. Abra o console do cliente do Campaign
 2. Ir para o menu **[!UICONTROL File]**
-3. Selecionar **[!UICONTROL Clear the local cache...]**
+3. Select **[!UICONTROL Clear the local cache...]**
 4. Confirmar a ação quando solicitado
 5. Reinicie o console do cliente
 
@@ -1455,7 +1455,7 @@ Use a ferramenta de análise descritiva do Campaign para gerar rapidamente relat
 * Estatísticas de entrega e padrões de engajamento
 * Valores de campo personalizados e métricas de qualidade de dados
 
-**Como criar:** Selecione qualquer lista ou resultado de consulta → Clique com o botão direito → **[!UICONTROL Actions > Analyze]** → Escolha o tipo de análise (qualitativa ou quantitativa) → Configurar opções de exibição → Gerar relatório.
+**Como criar:** Select qualquer lista ou resultado de consulta → Clique com o botão direito → **[!UICONTROL Actions > Analyze]** → Escolha o tipo de análise (qualitativa ou quantitativa) → Configurar opções de exibição → Gerar relatório.
 
 **Compartilhamento:** exporte relatórios para Excel/PDF ou salve-os na pasta **[!UICONTROL Reports]** para obter acesso à equipe com as permissões apropriadas.
 
@@ -1552,7 +1552,7 @@ Sim, o Campaign oferece suporte a vários formatos de exportação para relatór
 **Como exportar:**
 
 * **Console do cliente:** Abrir relatório → Clicar no botão **[!UICONTROL Export]** → Escolher formato → Salvar arquivo
-* **Interface do usuário da Web:** Abrir painel → Clicar no ícone de exportação → Selecionar formato → Baixar
+* **Interface do usuário da Web:** Abrir painel → Clicar no ícone de exportação → formato Select → Baixar
 * **Exportações automatizadas:** agende exportações regulares usando fluxos de trabalho com atividades de exportação
 
 **Práticas recomendadas:**

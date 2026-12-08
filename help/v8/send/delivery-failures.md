@@ -96,7 +96,7 @@ Esses tipos de erros são gerenciados da seguinte maneira:
 
 >[!NOTE]
 >
->Como usuário do Managed Cloud Services, a configuração da caixa de entrada de devolução é executada pela Adobe.
+>Como usuário do Managed Cloud Services, a configuração da caixa de entrada de devolução é executada pelo Adobe.
 
 ## Qualificação de email de rejeição {#bounce-mail-qualification}
 
