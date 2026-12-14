@@ -25,10 +25,10 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1451'
-ht-degree: 57%
+source-wordcount: '1435'
+ht-degree: 58%
 ---
 # Casos de uso: formulários web{#use-cases-web-forms}
 
@@ -45,7 +45,7 @@ Este exemplo é baseado no seguinte cenário:
 
 ### Etapa 1 - Criação de serviços de informação {#step-1---creating-information-services}
 
-1. Crie a subscrição no serviço de boletim informativo a ser oferecido aos destinatários. Para obter mais informações sobre como criar um boletim informativo, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/about-services-and-subscriptions){target="_blank"}.
+1. Crie a subscrição no serviço de boletim informativo a ser oferecido aos destinatários. Para obter mais informações sobre como criar um boletim informativo, consulte [esta seção](../../delivery/managing-subscriptions.md).
 
    ![Caixa de diálogo de serviço para o serviço de Boletim Informativo Semanal com os campos Rótulo, Nome Interno, Email do Tipo e Boletim Informativo do Modo.](assets/s_ncs_admin_survey_double-opt-in_sample_1.png)
 
@@ -61,7 +61,7 @@ As mensagens de confirmação são enviadas por um modelo da entrega dedicado re
 1. Crie um modelo da entrega para enviar as mensagens de confirmação da subscrição.
 1. Clique no botão **[!UICONTROL To]** em **[!UICONTROL Email parameters]** para associar o modelo da entrega ao target mapping das assinaturas em vez de destinatários.
 
-   ![Caixa de diálogo Selecionar destino no modelo de entrega com o target mapping das Assinaturas (nms:subscription) selecionado.](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
+   ![Caixa de diálogo de destino do Select no modelo de entrega com o target mapping de Assinaturas (nms:subscription) selecionado.](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
 
 1. Como os destinatários dessa entrega não confirmaram sua aprovação, eles ainda estão incluídos na lista de bloqueios do banco de dados. Para que eles recebam essa comunicação, é necessário autorizar os deliveries com base nesse template a fim de direcionar recipients no incluo na lista de bloqueios.
 
@@ -207,7 +207,7 @@ A subscrição no boletim informativo envolve as seguintes etapas:
 
 No exemplo a seguir, o usuário é solicitado a selecionar um tipo de veículo. Você pode exibir as categorias de veículo disponíveis de acordo com o tipo selecionado. Isso significa que os itens exibidos na coluna à direita dependem da seleção do usuário:
 
-![Página de seleção de carro com um Tipo de lista suspensa de carro definido como Selecionar.](assets/s_ncs_admin_survey_condition_sample0.png)
+![Página de seleção de carro com um Tipo de lista suspensa de carro definido como Select.](assets/s_ncs_admin_survey_condition_sample0.png)
 
 * Quando o usuário seleciona &quot;veículo privado&quot;, a escolha entre &quot;Compacto&quot; e &quot;Minivan&quot; é oferecida.
 
@@ -219,7 +219,7 @@ No exemplo a seguir, o usuário é solicitado a selecionar um tipo de veículo. 
 
 Nesse exemplo, o tipo de veículo não é armazenado no banco de dados. A lista suspensa é configurada da seguinte maneira:
 
-![Tipo de propriedades da caixa de combinação de carro com os valores Selecionar, Carro pessoal e Caminhão em movimento.](assets/s_ncs_admin_survey_condition_config1.png)
+![Tipo de propriedades da caixa de combinação de carro com os valores Select, Carro pessoal e Caminhão em movimento.](assets/s_ncs_admin_survey_condition_config1.png)
 
 Essas informações são armazenadas em uma variável local.
 
