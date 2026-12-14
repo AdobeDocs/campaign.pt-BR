@@ -25,22 +25,22 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '554'
-ht-degree: 24%
+source-wordcount: '518'
+ht-degree: 25%
 ---
 # Gerenciar assinaturas e cancelamentos de assinaturas {#optin-optout}
 
 Use o Adobe Campaign para criar e monitorar seus serviços de informações, como boletins informativos, e gerenciar as assinaturas/cancelamentos de assinaturas desses serviços. Vários serviços podem ser definidos em paralelo, por exemplo: boletins informativos especializados para determinadas categorias de produtos, temas ou áreas de um site, subscrições a vários tipos de mensagens de alerta e notificações em tempo real.
 
-Saiba como criar um serviço de informações, enviar informativos e gerenciar a aceitação e a recusa na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=pt-BR){target="_blank"}
+Saiba como criar um serviço de informações, enviar informativos e gerenciar a aceitação e a recusa [nesta seção](../delivery/managing-subscriptions.md)
 
 Para assinar (aceitar) um perfil para um serviço, as opções disponíveis são:
 
 * Adicionar manualmente o serviço ao perfil do destinatário: para fazer isso, a partir da guia **[!UICONTROL Subscriptions]** do perfil, clique em **[!UICONTROL Add]** e selecione o serviço de informação desejado.
 
-  ![Guia Assinaturas de um perfil de destinatário com a caixa de diálogo Selecionar os serviços aberta em Adicionar](assets/subscribe-to-a-service.png)
+  ![Guia Assinaturas de um perfil de destinatário com o Select e a caixa de diálogo Serviços aberta em Adicionar](assets/subscribe-to-a-service.png)
 
   Saiba mais na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=pt-BR#deliveries-tab){target="_blank"}
 
@@ -48,7 +48,7 @@ Para assinar (aceitar) um perfil para um serviço, as opções disponíveis são
 
   ![Clique com o botão direito do mouse no menu de destinatários selecionados com Actions > Subscribe selection to a service](assets/subscribe-selection.png)
 
-  Selecione o serviço desejado e inicie a operação.
+  Select o serviço relacionado e inicie a operação.
 
   ![Assistente de assinatura do serviço, etapa de escolha do serviço, com a opção Enviar uma mensagem de confirmação](assets/subscribe-confirm.png)
 
@@ -59,7 +59,7 @@ Para assinar (aceitar) um perfil para um serviço, as opções disponíveis são
 
   Saiba mais em [Usar os assistentes de importação e exportação](import.md#step-5---additional-step-when-importing-recipients).
 
-* Usar um formulário da Web para que os destinatários possam subscrever-se a um serviço.
+* Usar um formulário da Web para que os destinatários possam inscrever-se em um serviço.
 
   ![Fluxo de trabalho do aplicativo Web de assinatura do informativo: Pré-carregamento, Assinatura, Armazenamento e Fim](assets/opt-in-webapp.png)
 
@@ -89,7 +89,7 @@ Para cancelar a subscrição (recusa) de um perfil de um serviço, as opções d
 * Especifique um limite de duração do serviço de informação: a subscrição dos recipients será cancelada automaticamente quando o período de validade expirar. Este período é especificado na guia Edit das propriedades do serviço. Ele é expresso em dias.
 * Configure um workflow de cancelamento de subscrição para uma população.
 
-Saiba mais na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=pt-BR#unsubscribing-a-recipient-from-a-service){target="_blank"}.
+Saiba mais [nesta seção](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service).
 
 
 >[!CAUTION]
@@ -99,5 +99,5 @@ Saiba mais na [documentação do Campaign Classic v7](https://experienceleague.a
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=pt-BR#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->

@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '2511'
-ht-degree: 73%
+source-wordcount: '2496'
+ht-degree: 74%
 ---
 # Definir o conteúdo do email {#defining-the-email-content}
 
@@ -155,7 +155,7 @@ Uma guia adicional permite inserir conteúdo que será integrado e formatado aut
 
 >[!NOTE]
 >
->Para obter mais informações sobre o gerenciamento de conteúdo no Adobe Campaign, consulte a [documentação do Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/content-management/about-content-management.html?lang=pt-BR).
+>Para obter mais informações sobre o gerenciamento de conteúdo no Adobe Campaign, consulte [esta seção](../delivery/about-content-management.md).
 
 ## Inserir emoticons {#inserting-emoticons}
 

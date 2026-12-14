@@ -24,9 +24,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '11508'
+source-wordcount: '11496'
 ht-degree: 14%
 ---
 # Perguntas frequentes {#faq}
@@ -1090,7 +1090,7 @@ Use a atividade **[!UICONTROL Split]** para dividir as populações: Condições
 
 **Tópicos relacionados:**
 
-[Dividir atividade](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html?lang=pt-BR){target="_blank"} | [Guia de teste A/B](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/a-b-testing.html?lang=pt-BR){target="_blank"}
+[Dividir atividade](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html?lang=pt-BR){target="_blank"} | [Guia de teste A/B](../delivery/get-started-a-b-testing.md)
 
 +++
 

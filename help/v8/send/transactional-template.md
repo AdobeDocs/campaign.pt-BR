@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '1491'
+source-wordcount: '1489'
 ht-degree: 42%
 ---
 # Criar e publicar seu modelo para mensagens transacionais{#template-transactional-messages}
@@ -113,7 +113,7 @@ Um seed address permite exibir uma pré-visualização da mensagem, enviar uma p
 
    ![Caixa de diálogo de seed address com campos de Rótulo, Email e Identificador externo preenchidos](assets/messagecenter_create_seed_2.png)
 
-1. Inserir dados de teste. [Saiba mais sobre dados de personalização na documentação do Campaign Classic v7](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/transactional-messaging/message-templates/testing-message-templates#personalization-datal){target="_blank"}
+1. Inserir dados de teste. [Saiba mais sobre dados de personalização na documentação do Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![Caixa de diálogo de seed address com dados de teste na seção Conteúdo, gravada como XML para o contexto de evento](assets/messagecenter_create_custo_3.png)
 
@@ -214,7 +214,7 @@ Publication lets you automatically create two message templates on the execution
 >Sempre que fizer alterações em um modelo, publique-o novamente para que essas alterações estejam em vigor durante a entrega da mensagem transacional.
 
 1. Vá até a pasta **[!UICONTROL Message Center > Transactional message templates]** da árvore.
-1. Selecione o modelo que deseja publicar<!--on your execution instances-->.
+1. Select o modelo que você deseja publicar<!--on your execution instances-->.
 1. Clique em **[!UICONTROL Publish]**.
 
    ![A publicação da caixa de diálogo de modelo com Processo foi concluída e o log da publicação, depois de clicar em Publicar](assets/messagecenter_publish_template.png)
@@ -246,7 +246,7 @@ Assim que um modelo de mensagem for publicado <!--on the execution instances-->,
 Para desfazer a publicação de um modelo de mensagem transacional, siga as etapas abaixo.
 
 1. Navegue até a pasta **[!UICONTROL Message Center > Transactional message templates]**.
-1. Selecione o modelo para desfazer a publicação.
+1. Select o modelo para desfazer a publicação.
 1. Clique em **[!UICONTROL Unpublish]**.
 1. Clique em **[!UICONTROL Start]**.
 

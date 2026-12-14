@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '3152'
-ht-degree: 73%
+source-wordcount: '3138'
+ht-degree: 74%
 ---
 # Adicionar campos a um formulário web{#adding-fields-to-a-web-form}
 
@@ -163,7 +163,7 @@ Defina os rótulos e os valores da lista na seção inferior da guia **[!UICONTR
 
 Se os dados estiverem armazenados em uma tabela vinculada, você poderá selecionar o campo onde os valores a serem sugeridos na lista serão salvos. Por exemplo, se a tabela de países estiver selecionada, clique em **[!UICONTROL Initialize the list of values from the database...]** e selecione o campo desejado.
 
-![Caixa de diálogo do aplicativo Web para escolher o campo Rótulo da tabela País, com a caixa de diálogo Selecionar uma expressão](assets/s_ncs_admin_survey_preload_values.png)
+![Caixa de diálogo do aplicativo Web para escolher o campo Rótulo da tabela País, com o Select uma caixa de diálogo de expressão](assets/s_ncs_admin_survey_preload_values.png)
 
 Em seguida, clique no link **[!UICONTROL Load]** para recuperar os valores:
 
@@ -332,11 +332,11 @@ Indique o rótulo da caixa de seleção e selecione o serviço de informação e
 
 >[!NOTE]
 >
->Os serviços de informação são detalhados nesta [página](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
+>Os serviços de informação são detalhados nesta [página](../../delivery/managing-subscriptions.md).
 
 O usuário se subscreve no serviço marcando a opção relevante.
 
-![Formulário Confirmar Perfil Renderizado e Selecionar Informativos com caixas de seleção de informativo e um botão Validar](assets/s_ncs_admin_survey_subscribe.png)
+![Formulário Confirmar Perfil e Informativos do Select renderizado com caixas de seleção de informativo e um botão Validar](assets/s_ncs_admin_survey_subscribe.png)
 
 >[!CAUTION]
 >

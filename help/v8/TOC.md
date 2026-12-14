@@ -5,10 +5,10 @@ user-guide-description: Documentação do produto do Adobe Campaign v8 (console 
 title: Documentação do Adobe Campaign v8
 description: Documentação do Campaign v8
 breadcrumb-title: Documentação do Campaign v8
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 84%
+source-wordcount: '1386'
+ht-degree: 85%
 ---
 
 # Documentação do Adobe Campaign v8 (console) {#campaign-v8}
@@ -93,6 +93,23 @@ ht-degree: 84%
     + [Cupons personalizados](send/personalized-coupons.md)
     + [Gerar documentos personalizados em PDF](send/generating-personalized-pdf-documents.md)
     + [Personalizar a lista de emoticons](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[Instruções de pré-processamento](delivery/pre-processing-instructions.md)
+  + Usar seed addresses {#using-seed-addresses}
+    + [Caso de uso: selecionar seed addresses de acordo com critérios](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [Caso de uso: configurar a substituição de campo](delivery/use-case-configuring-the-field-substitution.md)
+  + Teste A/B {#a-b-testing}
+    + [Introdução ao teste A/B](delivery/get-started-a-b-testing.md)
+    + [Configurar teste A/B](delivery/configuring-a-b-testing.md)
+    + Caso de uso {#use-case}
+      + [Sobre este caso de uso](delivery/a-b-testing-use-case.md)
+      + [Criar um fluxo de trabalho de direcionamento](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [Configurar amostras de população](delivery/a-b-testing-uc-population-samples.md)
+      + [Criar os modelos de entrega](delivery/a-b-testing-uc-delivery-templates.md)
+      + [Configurar as entregas](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [Criar o script](delivery/a-b-testing-uc-script.md)
+      + [Definir a entrega final](delivery/a-b-testing-uc-final-delivery.md)
+      + [Iniciar o fluxo de trabalho](delivery/a-b-testing-uc-start-workflow.md)
+      + [Analisar o resultado](delivery/a-b-testing-uc-analyzing.md)
   + Validar e enviar a entrega {#validate}
     + [Visualização e provas](send/preview-and-proof.md)
     + [Análise de entrega](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 84%
       + [Coletar e processar eventos](send/event-processing.md)
       + [Entender a descrição do evento](send/event-description.md)
       + [Enviar e monitorar mensagens](send/delivery-execution.md)
+  + Serviços e assinaturas {#subscriptions-and-referrals}
+    + [Gerenciar subscrições](delivery/managing-subscriptions.md)
+    + [Marketing viral e social](delivery/viral-and-social-marketing.md)
+  + Módulo de gerenciamento de conteúdo {#content-management}
+    + [Sobre gerenciamento de conteúdo](delivery/about-content-management.md)
+    + [Recursos e princípios do gerenciador de conteúdo](delivery/content-manager-resources-and-principles.md)
+    + [Caso de uso: criação de gerenciamento de conteúdo](delivery/use-case-creating-content-management.md)
+    + [Esquemas de dados](delivery/data-schemas.md)
+    + [Formulários de entrada](delivery/input-forms.md)
+    + [Formatação](delivery/formatting.md)
+    + [Modelos de publicação](delivery/publication-templates.md)
+    + [Usar um modelo de conteúdo](delivery/using-a-content-template.md)
+    + [Enriquecer conteúdo](delivery/enriching-content.md)
+    + [Automatizar via fluxos de trabalho](delivery/automating-via-workflows.md)
 + Perfis e públicos {#audience}
   + [Introdução a perfis e públicos-alvo](audiences/gs-audiences.md)
   + [Trabalhar com públicos-alvo](start/audiences.md)
