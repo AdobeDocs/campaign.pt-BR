@@ -25,16 +25,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 43%
+source-wordcount: '576'
+ht-degree: 38%
 ---
 # Documentação do Adobe Campaign v8 (console) {#campaign-documentation}
 
 ## Novidades
 
 Dê uma olhada nos últimos aprimoramentos do produto e da documentação do Adobe Campaign v8 (console do cliente). Para obter uma lista de todos os recursos, melhorias e correções, confira as [Notas de versão](start/release-notes.md) detalhadas. Mantenha-se atualizado com as alterações mais recentes em nossa documentação, acessando a [página de atualizações da documentação](start/documentation-updates.md).
+
+Para saber mais sobre implantações locais e híbridas do Campaign Classic v7, consulte a [documentação do Campaign Classic v7](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/campaign-classic-home){target="_blank"}.
 
 >[!BEGINTABS]
 
@@ -43,6 +45,13 @@ Dê uma olhada nos últimos aprimoramentos do produto e da documentação do Ado
 A versão mais recente do Adobe Campaign agora está disponível. Leia as notas de versão para obter mais detalhes.
 
 [![imagem](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
+
+
+>[!TAB Colaborador no Campaign v8]
+
+Agora você pode usar o **Adobe Co-worker** com o Campaign v8. Peça na linguagem do dia a dia para encontrar campanhas, workflows e deliveries, criar e monitorar workflows, criar e atualizar deliveries e explorar seu modelo de dados, com sua aprovação antes de qualquer alteração.
+
+[![imagem](assets/do-not-localize/learn-more-button.svg)](start/coworker.md)
 
 
 >[!TAB Nova interface de usuário do Adobe Campaign Web]
