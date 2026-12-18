@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '533'
-ht-degree: 94%
+source-wordcount: '566'
+ht-degree: 88%
 ---
 # Práticas recomendadas de importação e exportação {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como usar modelos de fluxo de trabalho, formatos de arquivo simples, compactação e modo delta e manter a consistência, para manter a consistência dos dados no banco de dados e evitar erros comuns.
+
+>[!ENDSHADEBOX]
 
 Ser cuidadoso e seguir as regras simples detalhadas abaixo ajudará a garantir a consistência dos dados dentro do banco de dados e evitar erros comuns durante a atualização ou exportação de dados.
 
@@ -52,7 +56,7 @@ A maioria dos fluxos de trabalho destinados à importação de dados deve conter
 
 É muito conveniente usar modelos de fluxo de trabalho para preparar importações semelhantes e garantir a consistência dos dados no banco de dados.
 
-Em muitos projetos, as importações são criadas sem a atividade **[!UICONTROL Deduplication]** porque os arquivos usados no projeto não têm duplicados. Os duplicados às vezes surgem da importação de arquivos diferentes. A eliminação de duplicatas é difícil. Portanto, a etapa de eliminação de duplicatas é uma boa precaução em todos os fluxos de trabalho de importação.
+Em muitos projetos, as importações são criadas sem a atividade **[!UICONTROL Deduplication]** porque os arquivos usados no projeto não têm duplicados. Os duplicados às vezes surgem da importação de arquivos diferentes. A eliminação de duplicatas é difícil. Portanto, a etapa de desduplicação é uma boa precaução em todos os fluxos de trabalho de importação.
 
 Não confie na suposição de que os dados de entrada são consistentes e corretos, ou que o departamento de TI ou o supervisor do Adobe Campaign irá resolver isso. Durante o projeto, mantenha a limpeza dos dados em mente. Elimine duplicados, reconcilie e mantenha de consistência ao importar dados.
 

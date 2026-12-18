@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1729'
-ht-degree: 75%
+source-wordcount: '1768'
+ht-degree: 73%
 ---
 # Enriquecimento{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Aprenda a adicionar dados, criar um link, configurar a reconciliação de dados e inserir apresentações de oferta com a atividade de Enriquecimento para poder adicionar informações a uma lista de perfis e vinculá-las a uma tabela existente.
+
+>[!ENDSHADEBOX]
 
 A atividade **[!UICONTROL Enrichment]** permite adicionar informações a uma lista de perfis e a vincula a uma tabela existente (criar uma nova associação). Os critérios de reconciliação com perfis no banco de dados também podem ser definidos.
 
