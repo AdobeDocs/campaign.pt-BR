@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3051'
-ht-degree: 74%
+source-wordcount: '3088'
+ht-degree: 73%
 ---
 # Controlar custos{#controlling-costs}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um orçamento, adicionar categorias de despesas e seguir como os custos são confirmados, calculados e cobrados para poder monitorar os valores alocados, reservados, confirmados e gastos na mesma exibição.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign permite controlar os custos de marketing programados, confirmados e faturados e separá-los por categoria usando o módulo Gerenciamento de recursos de marketing.
 

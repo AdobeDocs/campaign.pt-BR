@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2496'
-ht-degree: 74%
+source-wordcount: '2529'
+ht-degree: 73%
 ---
 # Definir o conteúdo do email {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como definir o conteúdo do remetente, do assunto e da mensagem, inserir emoticons e imagens, adicionar um código de barras personalizado e verificar o conteúdo na guia Visualizar para evitar erros.
+
+>[!ENDSHADEBOX]
 
 ## Remetente {#sender}
 
@@ -179,7 +185,7 @@ As entregas de email em formato HTML podem conter imagens. No assistente de entr
 
 Para evitar problemas de desempenho, as imagens incluídas nos emails não podem exceder 100 KB. Esse limite, definido por padrão, pode ser alterado na opção `NmsDelivery_MaxDownloadedImageSize`. No entanto, a Adobe recomenda fortemente evitar imagens grandes em entregas por email.
 
-Saiba mais sobre a lista de opções do Campaign na [documentação do Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=pt-BR#delivery).
+Saiba mais sobre a lista de opções do Campaign na [documentação do Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery).
 
 ### Tipos de imagens {#img-types}
 

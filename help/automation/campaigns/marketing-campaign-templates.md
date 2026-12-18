@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1331'
-ht-degree: 37%
+source-wordcount: '1364'
+ht-degree: 36%
 ---
 # Criar e configurar modelos de campanha {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar um modelo de campanha, selecionar módulos e inserir propriedades de modelo para poder habilitar os recursos desejados nas campanhas criadas com base nesse modelo.
+
+>[!ENDSHADEBOX]
 
 Todas as campanhas de marketing são baseadas em um modelo, que armazena as principais características e recursos. O Campaign vem com um template incorporado para criar campanhas. Esse template tem todas as funcionalidades ativadas: Documentos, Seed addresses, Aprovações, Delivery outlines etc.
 
@@ -159,7 +165,7 @@ Além disso, os atalhos para as janelas de configuração são adicionados ao pa
 
 * **Aprovações**
 
-  Se você habilitar o **[!UICONTROL Approvals]**, poderá selecionar os processos a serem aprovados e os operadores de aprovação. Saiba mais sobre aprovações em [Selecionar revisores](marketing-campaign-approval.md#select-reviewers).
+  Se você habilitar o **[!UICONTROL Approvals]**, poderá selecionar os processos a serem aprovados e os operadores de aprovação. Saiba mais sobre aprovações em [revisores do Select](marketing-campaign-approval.md#select-reviewers).
 
   ![Guia Aprovações de configurações avançadas com aprovações de conteúdo, destino, orçamento e extração habilitadas e revisores atribuídos.](assets/template-activate-6.png)
 

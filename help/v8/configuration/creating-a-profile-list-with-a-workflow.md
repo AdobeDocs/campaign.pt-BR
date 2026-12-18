@@ -25,13 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 14%
+source-wordcount: '222'
+ht-degree: 12%
 ---
 # Criação de uma lista de perfis com base em um fluxo de trabalho{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Aprenda a criar um fluxo de trabalho de direcionamento com uma atividade de Query e uma atividade de List update, e depois a execute para poder criar uma lista tipo List com base na nova tabela de destinatários.
+
+>[!ENDSHADEBOX]
 
 Para criar uma lista do tipo **[!UICONTROL List]** com base na nova tabela de destinatários, é necessário criar um fluxo de trabalho de direcionamento que gerará a lista.
 

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 # Target mapping{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar os esquemas vinculados à tabela personalizada, executar o assistente de criação de target mapping e usar o mapeamento como destino de uma entrega para poder usar sua tabela personalizada.
+
+>[!ENDSHADEBOX]
 
 A criação do target mapping é necessária em dois casos:
 
@@ -50,7 +56,7 @@ Para fazer isso, siga as etapas abaixo:
 
 1. Crie um novo esquema de dados que integre os campos da tabela personalizada que você deseja usar.
 
-   Para obter mais informações, consulte [Referência de esquema (xtk:srcSchema)](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
+   Para obter mais informações, consulte [Referência de esquema (xtk:srcSchema)](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
 
    Em nosso exemplo, criaremos um schema de cliente, uma tabela muito simples contendo os seguintes campos: ID, nome, sobrenome, endereço de email, número do telefone celular. O objetivo é poder enviar alertas de email ou SMS para as pessoas armazenadas nessa tabela.
 

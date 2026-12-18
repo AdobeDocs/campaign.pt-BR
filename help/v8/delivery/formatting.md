@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1473'
-ht-degree: 98%
+source-wordcount: '1504'
+ht-degree: 96%
 ---
 # Formatação{#formatting}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar modelos do JavaScript e folhas de estilos XSL, imagens de referência e datas de formato para poder gerar uma visualização do documento de saída a qualquer momento.
+
+>[!ENDSHADEBOX]
 
 ## Modelos JavaScript {#javascript-templates}
 
@@ -590,7 +596,7 @@ No formulário, o campo para selecionar a imagem será adicionado através da se
 
 >[!NOTE]
 >
->Para obter mais informações sobre **[!UICONTROL Public resources]** e como configurar e usá-los, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}.
+>Para obter mais informações sobre **[!UICONTROL Public resources]** e como configurar e usá-los, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}.
 
 ## Exibição de data {#date-display}
 

@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '684'
-ht-degree: 75%
+source-wordcount: '724'
+ht-degree: 71%
 ---
 # Propriedades do fluxo de trabalho{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como agendar fluxos de trabalho de campanha por prioridade ou períodos de baixa atividade, registrar consultas SQL no diário e configurar o gerenciamento de erros para que você possa notificar supervisores por email quando o status de um fluxo de trabalho mudar para Falha.
+
+>[!ENDSHADEBOX]
 
 ## Guia Execution {#execution-tab}
 

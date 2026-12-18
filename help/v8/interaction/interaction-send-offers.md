@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: d39b1768-4c39-4d64-b9b6-d9c9424a2b0d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/K-eSL7fzZ0mPQgyumhnWSDBPbvkEml80n0aGrJWazd8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1565'
-ht-degree: 47%
+source-wordcount: '1606'
+ht-degree: 46%
 ---
 # Enviar uma oferta{#send}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como inserir ofertas em uma entrega, selecionar uma categoria ou temas para poder refinar as opções de ofertas do mecanismo e apresentar ofertas em fluxos de trabalho com as atividades Enriquecimento, Mecanismo de oferta e Ofertas por célula.
+
+>[!ENDSHADEBOX]
 
 Para que uma oferta seja selecionada pelo Mecanismo de oferta, ela deve ser aprovada e estar disponível em um ambiente **Live**. [Saiba mais](interaction-offer.md#approve-offers)
 
@@ -170,7 +177,7 @@ No entanto, é possível armazenar essas informações da seguinte maneira:
 
 1. Adicione as colunas **[!UICONTROL @rank]** para a classificação e **[!UICONTROL @weight]** para o peso da oferta.
 
-   ![Selecione a caixa de diálogo de colunas adicionais com as colunas de saída Peso e Classificação adicionadas na proposta](assets/ita_enrichment_rankweight_2.png)
+   ![Caixa de diálogo de colunas adicionais do Select com as colunas de saída Peso e Classificação adicionadas na proposta](assets/ita_enrichment_rankweight_2.png)
 
 1. Confirme sua adição e salve seu fluxo de trabalho.
 
@@ -180,7 +187,7 @@ A entrega armazena automaticamente a classificação e o peso das ofertas. Essas
 
 A atividade **[!UICONTROL Offer engine]** também permite especificar uma chamada para o mecanismo de oferta antes da entrega.
 
-Para obter mais informações sobre a atividade de **Mecanismo de oferta**, consulte [esta página](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offer-engine.html?lang=pt-BR){target="_blank"}.
+Para obter mais informações sobre a atividade de **Mecanismo de oferta**, consulte [esta página](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offer-engine.html){target="_blank"}.
 
 Esta atividade funciona de acordo com o mesmo princípio que a atividade **Enriquecimento** com uma chamada de mecanismo, enriquecendo os dados da população de entrada com uma oferta calculada pelo mecanismo, antes de uma entrega.
 
@@ -203,7 +210,7 @@ Após configurar sua atividade **Query**:
 
 A atividade **[!UICONTROL Offers by cell]** permite distribuir a população de entrada (de uma consulta, por exemplo) em vários segmentos e especificar uma oferta a ser apresentada para cada um desses segmentos.
 
-Para obter mais informações sobre a atividade **Oferecer por célula**, consulte [esta página](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html?lang=pt-BR){target="_blank"}.
+Para obter mais informações sobre a atividade **Oferecer por célula**, consulte [esta página](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html){target="_blank"}.
 
 Para fazer isso, realize o seguinte processo:
 

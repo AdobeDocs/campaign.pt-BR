@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '294'
-ht-degree: 94%
+source-wordcount: '326'
+ht-degree: 85%
 ---
 # Atualização da lista trimestral usando uma consulta incremental {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como definir um histórico em uma consulta incremental, agendar sua execução recorrente e atualizar uma lista para poder espaçar a frequência de qualificação dos destinatários.
+
+>[!ENDSHADEBOX]
 
 No exemplo a seguir, uma [consulta incremental](incremental-query.md) é usada para atualizar automaticamente uma lista de destinatários. Esses destinatários são alvos como parte das campanhas de marketing sazonais.
 

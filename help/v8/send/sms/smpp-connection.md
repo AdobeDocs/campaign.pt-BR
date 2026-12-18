@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4448'
+source-wordcount: '4484'
 ht-degree: 16%
 ---
 # Validação de uma conexão SMPP {#validate-smpp-connection}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como verificar se há conflitos em contas externas, executar testes reais e de PDU e solucionar problemas de conexão, codificação e desempenho, para poder validar a configuração do SMPP antes de entrar em funcionamento.
+
+>[!ENDSHADEBOX]
 
 Estas são algumas verificações para verificar se a conexão SMPP está OK.
 

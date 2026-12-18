@@ -23,14 +23,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '745'
-ht-degree: 77%
+source-wordcount: '785'
+ht-degree: 73%
 ---
 # Usar a funcionalidade de mesclagem da atividade de desduplicação {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como ativar a funcionalidade Mesclar, configurar as regras dos campos a serem mesclados e revisar o registro mesclado para poder definir um grupo de campos a serem mesclados em um único registro de dados resultante.
+
+>[!ENDSHADEBOX]
 
 ## Sobre este caso de uso {#about-this-use-case}
 

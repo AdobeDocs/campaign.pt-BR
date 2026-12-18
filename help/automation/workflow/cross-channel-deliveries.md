@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 56%
+source-wordcount: '378'
+ht-degree: 50%
 ---
 # Entregas entre canais{#cross-channel-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um fluxo de trabalho de campanha que segmente recipients com uma atividade de Query, os divide com uma atividade Split e seleciona deliveries, com uma atividade Wait, para que os recipients não recebam muitos deliveries de uma vez.
+
+>[!ENDSHADEBOX]
 
 Entregas entre canais estão disponíveis na guia **[!UICONTROL Deliveries]** de [atividades do fluxo de trabalho da campanha](campaign-workflows.md).
 

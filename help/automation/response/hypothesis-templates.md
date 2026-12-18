@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1828'
-ht-degree: 76%
+source-wordcount: '1864'
+ht-degree: 75%
 ---
 # Modelos de hipótese{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar um modelo de hipótese e definir suas configurações de execução, transações e escopo para poder definir o contexto para medir as reações, seja para uma entrega ou para uma oferta.
+
+>[!ENDSHADEBOX]
 
 ## Cria um modelo de hipótese {#creating-a-hypothesis-model}
 
@@ -134,7 +138,7 @@ A guia **[!UICONTROL General]** do modelo também permite especificar os parâme
 
 ### Transações {#transactions}
 
-Esta guia contém vários campos e tabelas que permitem salvar o histórico das reações do destinatário em termos de transações. Consulte esta [seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"} para obter mais informações sobre as tabelas dedicadas à gestão de resposta.
+Esta guia contém vários campos e tabelas que permitem salvar o histórico das reações do destinatário em termos de transações. Consulte esta [seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"} para obter mais informações sobre as tabelas dedicadas à gestão de resposta.
 
 * **[!UICONTROL Schema (reaction log storage)]**: selecione a tabela de reação de destinatário. A tabela pronta para uso no Adobe Campaign é a **NmsRemaMatchRcp**.
 * **[!UICONTROL Transaction schema]**: escolha a tabela relacionada à hipótese, ou seja, a tabela de transação ou a de compra.

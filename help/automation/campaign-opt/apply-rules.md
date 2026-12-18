@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: e3de776affbaac06f235dce8e03e6bdabbcfcd8a
 workflow-type: tm+mt
-source-wordcount: '1058'
-ht-degree: 77%
+source-wordcount: '1091'
+ht-degree: 74%
 ---
 # Aplicar regras de tipologia{#applying-rules}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como aplicar uma tipologia a uma entrega, restringir o campo de aplicação de uma regra e ajustar a frequência de cálculo para evitar recálculos diários desnecessários que sobrecarregam o banco de dados.
+
+>[!ENDSHADEBOX]
 
 ## Aplicar uma tipologia a uma entrega {#apply-a-typology-to-a-delivery}
 

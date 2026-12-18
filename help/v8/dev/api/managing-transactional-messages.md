@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '784'
 ht-degree: 0%
 ---
 # Gerenciamento de mensagens transacionais {#managing-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como enviar um evento transacional com a API de Mensagens Transacionais REST, definir o cabeçalho e o corpo da solicitação, além de verificar o status do evento para que você possa integrar o acionamento do evento ao seu site.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

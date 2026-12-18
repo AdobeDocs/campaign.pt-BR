@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1364'
-ht-degree: 76%
+source-wordcount: '1403'
+ht-degree: 74%
 ---
 # Elementos estáticos em um formulário web{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como inserir conteúdo, links e imagens do HTML, personalizar o conteúdo do HTML e usar variáveis de texto para definir o texto de formulários Web apenas uma vez e gerenciar traduções usando a ferramenta de tradução integrada.
+
+>[!ENDSHADEBOX]
 
 É possível incluir elementos com os quais o usuário não tem nenhuma interação nas páginas do formulário; trata-se de elementos estáticos, como imagens, conteúdo HTML, uma barra horizontal ou um link de hipertexto. Esses elementos são criados por meio do primeiro botão na barra de ferramentas, clicando em **[!UICONTROL Static elements]**.
 
@@ -77,7 +81,7 @@ Para adicionar um link de hipertexto, vá para **[!UICONTROL Static elements]** 
 ![Propriedades do link: Rótulo, Ação definida como URL, URL mailto, Janela, Dica de Ferramenta e configurações de exibição](assets/s_ncs_admin_survey_add_link.png)
 
 * O **[!UICONTROL Label]** é o conteúdo do link de hipertexto como ele será exibido na página do formulário.
-* O **[!UICONTROL URL]** é o endereço desejado, por exemplo: [https://www.adobe.com/br](https://www.adobe.com/br) no caso de um site ou [info@adobe.com](mailto:info@adobe.com) para enviar uma mensagem.
+* O **[!UICONTROL URL]** é o endereço desejado, por exemplo: [https://www.adobe.com](https://www.adobe.com) no caso de um site ou [info@adobe.com](mailto:info@adobe.com) para enviar uma mensagem.
 * O campo **[!UICONTROL Window]** permite selecionar o modo de exibição do link no caso de um site. Você pode optar por abrir o link em uma nova janela, a janela atual ou outra janela.
 * Você pode adicionar uma ToolTip, como mostrado abaixo:
 
@@ -152,7 +156,7 @@ No nosso exemplo, o nome e o sobrenome do destinatário são armazenados em um c
 
 Isso produz o seguinte resultado:
 
-![Página de formulário 2 de 2 saudando o destinatário por nome e marca, com as listas Selecionar modelo e Ano dos carros](assets/s_ncs_admin_survey_tag_ctx_2.png)
+![Página de formulário 2 de 2 cumprimentando o destinatário por nome e marca, com Select seu modelo e Ano de suas listas de carros](assets/s_ncs_admin_survey_tag_ctx_2.png)
 
 ### Usar variáveis de texto {#using-text-variables}
 

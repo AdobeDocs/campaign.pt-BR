@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User, Developer
 level: Beginner, Intermediate
 exl-id: 5256fc15-1878-4064-9c75-7876a3826b83
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ArJJi775HkzlpPOu-SoKg8UTcYTperTC1ySmXrHHpJg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 32%
+source-wordcount: '484'
+ht-degree: 29%
 ---
 # Trabalhar com target mappings{#gs-target-mappings}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como revisar os mapeamentos de destino internos e criar um mapeamento de destino personalizado para poder direcionar entregas em uma tabela de destinatários personalizada ou em uma dimensão de filtro diferente.
+
+>[!ENDSHADEBOX]
 
 Por padrão, os modelos de entrega de email e SMS têm como alvo **[!UICONTROL Recipients]**. O target mapping, portanto, usa os campos da tabela **nms:recipient**.
 
@@ -79,7 +86,7 @@ O assistente de criação de target mapping do Adobe Campaign ajuda a criar todo
 
 1. Crie um novo target mapping e selecione seu esquema personalizado como o targeting dimension.
 
-   ![Selecione a etapa de targeting dimension do novo assistente de target mapping, com Clientes de Rótulo e Contratos de Targeting dimension.](assets/new-target-mapping.png)
+   ![Etapa de dimensão de direcionamento do Select do novo assistente de mapeamento de destino, com Clientes de Rótulo e Contratos de Dimensão de Direcionamento.](assets/new-target-mapping.png)
 
 
 1. Indique os campos onde as informações do perfil são armazenadas: sobrenome, nome, email, endereço, etc.

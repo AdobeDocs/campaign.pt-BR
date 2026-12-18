@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
-ht-degree: 74%
+source-wordcount: '1411'
+ht-degree: 72%
 ---
 # Criar hipóteses{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar uma hipótese em uma entrega, referenciar uma em uma entrega de campanha para que ela seja iniciada automaticamente depois que a entrega for enviada e criar uma hipótese em uma oferta.
+
+>[!ENDSHADEBOX]
 
 Há várias possibilidades para criar/vincular hipóteses a uma oferta de campanha ou entrega:
 

@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: aac46a68179f8261bd6a985beee8eb9853e5ebca
 workflow-type: tm+mt
-source-wordcount: '659'
-ht-degree: 61%
+source-wordcount: '693'
+ht-degree: 58%
 ---
 # Regras de filtragem{#filtering-rules}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar uma regra de filtragem para excluir mensagens com base em critérios definidos em uma consulta, condicioná-la na entrega vinculada ou na estrutura de entrega e usar uma tipologia de filtragem.
+
+>[!ENDSHADEBOX]
 
 Use as regras de filtragem para selecionar as mensagens a serem excluídas com base nos critérios definidos em uma query. Essas regras estão vinculadas a uma dimensão de direcionamento.
 

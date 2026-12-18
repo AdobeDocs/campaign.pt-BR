@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1391'
-ht-degree: 80%
+source-wordcount: '1420'
+ht-degree: 79%
 ---
 # Práticas recomendadas de fluxos de trabalho{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como organizar, nomear e monitorar fluxos de trabalho, configurar atividades, atualizar fluxos de trabalho e planejar a execução, otimizar o desempenho do fluxo de trabalho do Campaign e melhorar o design do fluxo de trabalho.
+
+>[!ENDSHADEBOX]
 
 Abaixo estão listadas as diretrizes gerais para otimizar o desempenho do fluxo de trabalho do Campaign, melhorar o design do fluxo de trabalho e selecionar as configurações corretas.
 

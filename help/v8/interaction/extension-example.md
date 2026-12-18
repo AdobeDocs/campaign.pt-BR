@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 85%
+source-wordcount: '228'
+ht-degree: 72%
 ---
 # Exemplo de extensão{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como estender o esquema nms:interaction com novos atributos, usá-los em critérios de qualificação e referenciá-los em chamadas SOAP para enriquecer os critérios de qualificação de suas ofertas.
+
+>[!ENDSHADEBOX]
 
 No caso de um contato de entrada (call center ou site da Web), as ofertas mais relevantes são sugeridas para um determinado contato usando um conjunto de regras de elegibilidade. Para enriquecer os critérios de elegibilidade de suas ofertas, estenda o esquema **nms:interaction**.
 

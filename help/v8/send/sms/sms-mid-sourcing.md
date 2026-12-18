@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
-ht-degree: 11%
+source-wordcount: '801'
+ht-degree: 10%
 ---
 # SMS em uma infraestrutura de mid-sourcing {#sms-mid}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar o operador SMS, a conta externa SMS e a conta externa SMPP, além de configurar um modelo de entrega que faça referência à conta externa para simplificar o processo de envio em uma infraestrutura de mid-sourcing.
+
+>[!ENDSHADEBOX]
 
 O envio de deliveries de SMS com uma infraestrutura de mid-sourcing requer:
 

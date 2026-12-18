@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '110'
-ht-degree: 100%
+source-wordcount: '144'
+ht-degree: 76%
 ---
 # Teste A/B: definir a entrega final {#step-6--defining-the-final-delivery}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como conectar a atividade de código JavaScript à atividade de Entrega restante e finalizar o fluxo de trabalho com ela para poder aprovar a entrega preparada e iniciar o envio.
+
+>[!ENDSHADEBOX]
 
 Depois que o script for criado para selecionar o vencedor do teste A/B, será possível definir os parâmetros da entrega final.
 

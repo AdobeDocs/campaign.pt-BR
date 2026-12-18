@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1279'
-ht-degree: 58%
+source-wordcount: '1314'
+ht-degree: 57%
 ---
 # Monitorar seus deliveries na interface do Campaign {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como acessar a lista de entrega, usar as guias do painel de entrega e solucionar problemas de entregas lentas para que você possa monitorar as entregas e os problemas encontrados durante o envio de mensagens.
+
+>[!ENDSHADEBOX]
 
 O monitoramento de deliveries é essencial para garantir que suas campanhas sejam eficientes e atinjam os clientes. O Adobe Campaign fornece ferramentas para acessar seus deliveries e monitorar seu desempenho por meio da lista de delivery e do painel de delivery.
 

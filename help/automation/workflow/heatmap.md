@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1305'
-ht-degree: 81%
+source-wordcount: '1345'
+ht-degree: 78%
 ---
 # Mapa de calor de fluxos de trabalho {#workflow-heatmap}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como personalizar e interpretar o Workflow HeatMap como administrador do Campaign, para que você possa monitorar a carga na instância, planejar os fluxos de trabalho de acordo e encontrar os fluxos de trabalho mais longos que possam retardar a atividade.
+
+>[!ENDSHADEBOX]
 
 O Mapa de calor de fluxos de trabalho do Campaign consiste em uma representação gráfica colorida de todos os fluxos de trabalho que estão sendo executados no momento. Ele só está disponível para **Administradores do Campaign**.
 

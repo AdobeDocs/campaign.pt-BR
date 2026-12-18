@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
-ht-degree: 100%
+source-wordcount: '901'
+ht-degree: 96%
 ---
 # Caso de uso: selecionar seed addresses de acordo com critérios{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como estender o esquema de dados de seed addresses, atualizar o formulário de entrada e definir uma condição dinâmica para escolher seed addresses em critérios e economizar tempo na configuração e atualização de endereços.
+
+>[!ENDSHADEBOX]
 
 Na estrutura de uma entrega ou campanha, o link **[!UICONTROL Edit the dynamic condition...]** permite escolher seed addresses com base em critérios de seleção específicos.
 

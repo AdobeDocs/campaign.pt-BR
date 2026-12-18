@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 100%
+source-wordcount: '370'
+ht-degree: 90%
 ---
 # Teste A/B: criar o script {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar e implementar um script e adaptar seus critérios de seleção para que a entrega com a taxa mais alta de abertura seja recuperada e seu conteúdo seja copiado na entrega final.
+
+>[!ENDSHADEBOX]
 
 A escolha do conteúdo de entrega destinado à população restante é calculada por um script. Este script recupera as informações relacionadas à entrega com a mais alta taxa de abertura e copia o conteúdo para a entrega final.
 

@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1890'
-ht-degree: 20%
+source-wordcount: '1927'
+ht-degree: 19%
 ---
 # Configurar canal de notificação por push {#push-notification-configuration}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como configurar permissões, definir uma propriedade de marca de dispositivo móvel, configurar seus mobile services no Campaign e configurar a extensão Adobe Campaign para enviar notificações por push com o Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Para enviar notificações por push com o Adobe Campaign, primeiro você deve configurar o ambiente e o aplicativo conforme detalhado nesta página. No Adobe Campaign, o canal para enviar notificações por push é o canal de aplicativo móvel.
 
@@ -67,7 +73,7 @@ Para configurar seu aplicativo com SDKs do Adobe Experience Platform Mobile, sig
 
 ### Configurar permissões {#setup-permissions}
 
-Antes de criar um aplicativo para dispositivos móveis, primeiro verifique se você tem ou atribui as permissões de usuário corretas para as tags na Adobe Experience Platform. As permissões do usuário para tags na Adobe Experience Platform são atribuídas aos usuários por meio da Adobe Admin Console. Saiba mais em [Documentação de tags](https://experienceleague.adobe.com/docs/experience-platform/tags/admin/user-permissions.html?lang=pt-BR){target="_blank"}.
+Antes de criar um aplicativo para dispositivos móveis, primeiro verifique se você tem ou atribui as permissões de usuário corretas para as tags na Adobe Experience Platform. As permissões do usuário para tags na Adobe Experience Platform são atribuídas aos usuários por meio da Adobe Admin Console. Saiba mais em [Documentação de tags](https://experienceleague.adobe.com/docs/experience-platform/tags/admin/user-permissions.html){target="_blank"}.
 
 >[!CAUTION]
 >
@@ -77,7 +83,7 @@ Para atribuir direitos de **Propriedade** e **Empresa**, siga as etapas abaixo:
 
 1. Acesse o **[!DNL Admin Console]**.
 1. Na guia **[!UICONTROL Products]**, selecione o cartão **[!UICONTROL Adobe Experience Platform Data Collection]**.
-1. Selecione um **[!UICONTROL Product Profile]** existente ou crie um novo com o botão **[!UICONTROL New profile]**. Saiba como criar um novo **[!UICONTROL New profile]** na [documentação do Admin Console](https://experienceleague.adobe.com/docs/experience-platform/access-control/ui/create-profile.html?lang=pt-BR#ui){target="_blank"}.
+1. Select um **[!UICONTROL Product Profile]** existente ou crie um novo com o botão **[!UICONTROL New profile]**. Saiba como criar um novo **[!UICONTROL New profile]** na [documentação do Admin Console](https://experienceleague.adobe.com/docs/experience-platform/access-control/ui/create-profile.html#ui){target="_blank"}.
 1. Na guia **[!UICONTROL Permissions]**, selecione **[!UICONTROL Property Rights]**.
 1. Clique em **[!UICONTROL Add all]**. Isso adicionará os seguintes direitos ao perfil de produto:
    * **[!UICONTROL Approve]**
@@ -109,7 +115,7 @@ Para atribuir este **[!UICONTROL Product profile]** a usuários, siga as etapas 
 
    >[!NOTE]
    >
-   >Se o usuário não tiver sido criado anteriormente no Admin Console, consulte a [documentação Adicionar usuários](https://helpx.adobe.com/br/enterprise/using/manage-users-individually.html#add-users){target="_blank"}.
+   >Se o usuário não tiver sido criado anteriormente no Admin Console, consulte a [documentação Adicionar usuários](https://helpx.adobe.com/enterprise/using/manage-users-individually.html#add-users){target="_blank"}.
 
 ### Configurar seu aplicativo {#configure-app}
 
@@ -171,14 +177,14 @@ To get the SDKs needed for push notification to work you will need the following
 * **[!UICONTROL Adobe Experience Platform Assurance]**, optional but recommended to debug the mobile implementation.
 -->
 
-Saiba mais sobre [!DNL Adobe Experience Platform Data Collection] tags na [documentação do Adobe Experience Platform](https://experienceleague.adobe.com/docs/platform-learn/implement-mobile-sdk/initial-configuration/configure-tags.html?lang=pt-BR){target="_blank"}.
+Saiba mais sobre [!DNL Adobe Experience Platform Data Collection] tags na [documentação do Adobe Experience Platform](https://experienceleague.adobe.com/docs/platform-learn/implement-mobile-sdk/initial-configuration/configure-tags.html){target="_blank"}.
 
 Depois de criada, abra a nova propriedade de tag e crie uma biblioteca. Para isso:
 
 1. Navegue até **Fluxo de Publicação** na navegação à esquerda e selecione **Adicionar Biblioteca**.
 1. Insira o nome da biblioteca e selecione o ambiente.
-1. Selecione **Adicionar todos os recursos alterados** e **Salvar e criar no desenvolvimento**.
-1. Finalmente, defina esta biblioteca como sua biblioteca de trabalho a partir do botão **Selecionar uma biblioteca de trabalho**.
+1. Select **Adicionar todos os recursos alterados** e **Salvar e criar no desenvolvimento**.
+1. Finalmente, defina esta biblioteca como sua biblioteca de trabalho no botão **Select uma biblioteca de trabalho**.
 
 ## Configurar os serviços móveis no Campaign {#push-service}
 
@@ -236,7 +242,7 @@ Para criar um aplicativo para dispositivos iOS, siga estas etapas:
    >
    > Não é possível usar o mesmo certificado para a versão de desenvolvimento (sandbox) e a versão de produção do aplicativo.
 
-1. Selecione o ícone do campo **[!UICONTROL Application icon]** para personalizar o aplicativo para dispositivos móveis em seu serviço.
+1. Select o ícone do campo **[!UICONTROL Application icon]** para personalizar o aplicativo para dispositivos móveis em seu serviço.
 
 1. Selecione o **[!UICONTROL Authentication mode]**. Dois modos estão disponíveis:
 
@@ -273,8 +279,8 @@ Para criar um aplicativo para dispositivos Android, siga estas etapas:
    > A **[!UICONTROL Integration key]** é totalmente personalizável com o valor da string, mas precisa ser exatamente a mesma especificada no SDK.
    >
 
-1. Selecione o ícone do campo **[!UICONTROL Application icon]** para personalizar o aplicativo para dispositivos móveis em seu serviço.
-1. Selecione **HTTP v1** na lista suspensa **[!UICONTROL API version]**.
+1. Select o ícone do campo **[!UICONTROL Application icon]** para personalizar o aplicativo para dispositivos móveis em seu serviço.
+1. Select **HTTP v1** na lista suspensa **[!UICONTROL API version]**.
 1. Clique no link **[!UICONTROL Load project json file to extract project details...]** para carregar o arquivo de chave JSON. Para obter mais informações sobre como extrair o arquivo JSON, consulte a [documentação do Google Firebase](https://firebase.google.com/docs/admin/setup#initialize-sdk){target="_blank"}.
 
    Você também pode inserir manualmente os seguintes detalhes:

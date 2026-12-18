@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1201'
-ht-degree: 83%
+source-wordcount: '1238'
+ht-degree: 80%
 ---
 # Gestão de apresentação de ofertas{#managing-offer-presentation}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar e fazer referência a uma regra de apresentação de oferta e definir seus critérios de aplicativo, período e propostas para contagem, de modo que você possa excluir ofertas com base no histórico de propostas já feitas.
+
+>[!ENDSHADEBOX]
 
 ## Visão geral das regras de apresentação {#presentation-rules-overview}
 

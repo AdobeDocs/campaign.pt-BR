@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '557'
 ht-degree: 0%
 ---
 # Criar um novo esquema {#create-new-schema}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como abrir o nó de esquemas de dados, revisar um esquema nas guias Editar, Visualizar e Documentação e criar um esquema para uma nova tabela para poder gerar a tabela correspondente atualizando a estrutura do banco de dados.
+
+>[!ENDSHADEBOX]
 
 Para editar, criar e configurar os esquemas, clique no nó **[!UICONTROL Administration > Configuration > Data schemas]** do Console do Cliente do Adobe Campaign.
 

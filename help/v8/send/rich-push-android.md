@@ -30,16 +30,22 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2484'
+source-wordcount: '2521'
 ht-degree: 8%
 ---
 # Criar uma entrega de push avançada para Android {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como definir conteúdo de push avançado do Android com modelos como Carrossel, Caixa de entrada e Timer, além de definir opções de Notificação e opções adicionais de HTTPv1 para personalizar ainda mais sua notificação de push.
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->Antes de criar uma Notificação por push avançada, primeiro é necessário configurar o conector V2. Consulte [esta página](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android) para obter o procedimento detalhado.
+>Antes de criar uma Notificação por push avançada, primeiro é necessário configurar o conector V2. Consulte [esta página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android) para obter o procedimento detalhado.
 
 Com o Firebase Cloud Messaging, você pode escolher entre dois tipos de mensagens:
 
@@ -120,7 +126,7 @@ Depois de definir o conteúdo da mensagem, você pode usar assinantes de teste p
 
    Você tem a opção de incluir até três botões na sua notificação por push. Se você optar por **[!UICONTROL Remind later button]**, poderá incluir apenas um máximo de dois botões.
 
-1. Selecione o **[!UICONTROL Link type]** da URL vinculada do seu botão:
+1. Select o **[!UICONTROL Link type]** da URL vinculada do seu botão:
 
    * **[!UICONTROL Web URL]**: as URLs da Web direcionam os usuários para o conteúdo online. Ao clicar em, eles solicitam que o navegador da Web padrão do dispositivo abra e navegue até o URL designado.
 

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 82%
+source-wordcount: '379'
+ht-degree: 75%
 ---
 # Criar um aplicativo web{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como usar a subguia Visualizar para verificar erros durante a criação do aplicativo Web, inserir gráficos e tabelas e reconhecer o tipo de visão geral e editar aplicativos Web do tipo formulários.
+
+>[!ENDSHADEBOX]
 
 Os aplicativos Web são criados e gerenciados de acordo com o mesmo princípio que [formulários Web](about-web-forms.md).
 

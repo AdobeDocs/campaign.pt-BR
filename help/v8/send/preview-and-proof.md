@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 5b9fa90c-c23e-47a7-b2ca-de75da4da2ab
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uVVmB-6U7nTrC0ypEHAINNtp5tcE0gr8ambKwDK56ls'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -23,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 18%
+source-wordcount: '862'
+ht-degree: 17%
 ---
 # Pré-visualizar e testar o email {#preview-test}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como pré-visualizar conteúdo de email, definir recipients de prova, enviar provas e definir propriedades de prova para poder detectar possíveis erros no conteúdo da mensagem ou nas configurações de personalização.
+
+>[!ENDSHADEBOX]
 
 Depois que o conteúdo da mensagem for definido, você poderá usar perfis de teste para pré-visualizá-la e testá-la. Se você inseriu [conteúdo personalizado](personalize.md), é possível verificar como esse conteúdo é exibido na mensagem, usando os dados do perfil de teste. Além disso, para detectar possíveis erros no conteúdo da mensagem ou nas configurações de personalização, envie provas para perfis de teste. Uma prova deve ser enviada sempre que uma alteração for feita, para validar o conteúdo mais recente.
 
@@ -47,7 +54,7 @@ Para visualizar o conteúdo da mensagem, siga as etapas abaixo:
 
    ![Visualização de email com o assunto e cabeçalho personalizados com o nome do perfil de teste selecionado](assets/test-personalization-with-a-recipient.png)
 
-1. Selecione outros perfis de teste para visualizar a renderização de email para cada variante da mensagem.
+1. Select outros perfis de teste para pré-visualizar a renderização de email para cada variante da mensagem.
 
 ## Enviar provas {#send-proofs}
 
@@ -59,7 +66,7 @@ Uma prova é uma mensagem específica que permite testar uma mensagem antes de e
 
 O target de prova pode ser definido no template de delivery ou específico para um delivery. Em ambos os casos, navegue até a tela de definição de destino no link **[!UICONTROL To]** e selecione a guia **[!UICONTROL Target of the proofs]**.
 
-![Caixa de diálogo Selecionar destino, Target da guia Provas, com o menu suspenso Modo de direcionamento e o botão Adicionar](assets/target-of-proofs.png)
+![Caixa de diálogo de destino do Select, Guia Target da prova, com o menu suspenso Modo de direcionamento e o botão Adicionar](assets/target-of-proofs.png)
 
 O tipo de destino de prova está selecionado na lista suspensa **[!UICONTROL Targeting mode]**.
 
@@ -72,7 +79,7 @@ O tipo de destino de prova está selecionado na lista suspensa **[!UICONTROL Tar
 
   Escolha a opção **[!UICONTROL Select a profile (must be included in the target)]** e selecione um recipient.
 
-  ![Caixa de diálogo de destinatário de prova stand-in com a opção Selecionar um perfil e um destinatário escolhido da lista](assets/target-of-proofs-substitution.png){width="800"}
+  ![Caixa de diálogo de destinatário de prova stand-in com a Select: uma opção de perfil e um destinatário escolhido da lista](assets/target-of-proofs-substitution.png){width="800"}
 
 
 * Use a opção **[!UICONTROL Seed addresses]** para usar seed addresses como target de prova. Esses endereços podem ser importados de um arquivo ou inseridos manualmente.
@@ -122,4 +129,4 @@ Por padrão, as mensagens de prova são identificadas pela menção `Proof #N` n
 
 Saiba como enviar e validar uma prova para uma entrega de email.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447004?captions=por_br)
+>[!VIDEO](https://video.tv.adobe.com/v/333404)

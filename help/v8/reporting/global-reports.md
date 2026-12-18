@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1984'
-ht-degree: 56%
+source-wordcount: '2020'
+ht-degree: 55%
 ---
 # Relatórios globais {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como abrir os relatórios globais na guia Relatórios, ler relatórios como Taxa de transferência de entrega e Atividades do usuário e usar o Rastreamento de assinatura para monitorar a atividade de entrega e as assinaturas.
+
+>[!ENDSHADEBOX]
 
 Esses relatórios dizem respeito à atividade dos dados no banco de dados inteiro. Para exibir o painel de relatórios, vá para a guia **[!UICONTROL Reports]**.
 

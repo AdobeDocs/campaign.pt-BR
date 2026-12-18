@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '469'
-ht-degree: 100%
+source-wordcount: '498'
+ht-degree: 94%
 ---
 # Caso de uso: configurar a substituição de campo{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como configurar a substituição de campo aleatório para seed addresses editando o esquema de dados e configurando a personalização para economizar tempo ao criar a entrega.
+
+>[!ENDSHADEBOX]
 
 A substituição de campo aleatório permite atribuir um valor a partir da lista de destinatário para os seed addresses que estão vazios quando o usuário usa esse valor em uma entrega (exemplo: nome, cidade, etc.).
 

@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 62%
+source-wordcount: '733'
+ht-degree: 59%
 ---
 # Regras de apresentação{#presentation-rules}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar uma regra do tipo Offer presentation e aplicá-la para que uma oferta rejeitada por um recipient não seja oferecida novamente a esse recipient.
+
+>[!ENDSHADEBOX]
 
 ## Criação de uma regra de apresentação {#creating-a-presentation-rule}
 
@@ -54,7 +58,7 @@ Vamos configurar nossa regra para que a viagem ao Canadá seja oferecida apenas 
 
 1. Clique no link **[!UICONTROL Edit expression]** e escolha o nó **[!UICONTROL Category]** como uma expressão.
 
-   ![Janela de consulta com a caixa de diálogo Selecionar uma expressão aberta para escolher o campo Categoria](assets/offer_typology_example_004.png)
+   ![Janela de consulta com o Select uma caixa de diálogo de expressão aberta para escolher o campo Categoria](assets/offer_typology_example_004.png)
 
 1. Escolha a categoria que corresponde à oferta de viagem para o Canadá e clique em **[!UICONTROL OK]** para fechar a janela de consulta.
 

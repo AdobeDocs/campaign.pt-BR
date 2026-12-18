@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 11%
+source-wordcount: '173'
+ht-degree: 8%
 ---
 # Gerenciamento de fluxos de trabalho{#managing-workflows}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar um modelo de fluxo de trabalho com base na tabela de destinatários personalizada para que todas as atividades usadas nos novos fluxos de trabalho com base no modelo usem sua tabela personalizada sem precisar de configuração manual adicional.
+
+>[!ENDSHADEBOX]
 
 Por padrão, seus novos fluxos de trabalho são baseados em um modelo de fluxo de trabalho pré-configurado e baseado em uma tabela de destinatários (nms:recipient). Para que eles sejam baseados automaticamente na tabela personalizada de destinatários referenciados na opção **Nms_DefaultRcpSchema** (consulte a seção [Configuração da interface](configuring-the-interface.md)), você deve criar um novo modelo de fluxo de trabalho.
 

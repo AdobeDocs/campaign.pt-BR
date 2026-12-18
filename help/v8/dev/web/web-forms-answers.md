@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1069'
-ht-degree: 76%
+source-wordcount: '1107'
+ht-degree: 73%
 ---
 # Respostas dos formulários web{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como armazenar respostas em um campo de banco de dados ou em uma variável local, reutilizar informações coletadas em campos e rótulos e salvar respostas com uma caixa de armazenamento para poder usar dados de formulário entre páginas.
+
+>[!ENDSHADEBOX]
 
 ## Campos de armazenamento de respostas {#response-storage-fields}
 
@@ -85,7 +90,7 @@ No exemplo acima, o container que inclui dados relativos aos veículos privados 
 
 Se o usuário selecionar um veículo privado, o formulário web oferecerá as seguintes opções:
 
-![Página do formulário de reserva de carro mostrando a lista suspensa Tipo de carro com Selecionar, Compacto, Intermediário e Padrão.](assets/s_ncs_admin_survey_no_storage_conda.png)
+![Página do formulário de reserva de carro mostrando a lista suspensa Tipo de carro com Select, Compacto, Intermediário e Padrão.](assets/s_ncs_admin_survey_no_storage_conda.png)
 
 O container que mantém os dados relativos aos veículos comerciais será exibido se a opção Profissional estiver selecionada, conforme expresso na condição de visibilidade:
 
@@ -153,4 +158,4 @@ Você pode selecionar uma pasta de pesquisa para a reconciliação e a pasta de 
 >
 >As possíveis operações são: **[!UICONTROL Simple reconciliation]**, **[!UICONTROL Update or insertion]**, **[!UICONTROL Insertion]**, **[!UICONTROL Update]**, **[!UICONTROL Deletion]**.\
 >A pasta padrão de um operador é a primeira pasta a que o operador tem permissão de gravação.\
->Consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
+>Consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.

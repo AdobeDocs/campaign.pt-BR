@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '260'
-ht-degree: 93%
+source-wordcount: '298'
+ht-degree: 81%
 ---
 # Delivery outline{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como selecionar uma estrutura de entrega e uma data de contato planejada, adicionar regras de tipologia e chamar o mecanismo de oferta para poder apresentar as ofertas mencionadas em uma estrutura de entrega da campanha atual.
+
+>[!ENDSHADEBOX]
 
 A **descrição da entrega** permite usar uma descrição em um fluxo de trabalho de campanha. O outline deve ter sido criado antecipadamente na campanha.
 

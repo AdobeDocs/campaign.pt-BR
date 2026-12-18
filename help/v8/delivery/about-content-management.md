@@ -36,12 +36,18 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
-ht-degree: 91%
+source-wordcount: '295'
+ht-degree: 81%
 ---
 # Sobre gerenciamento de conteúdo{#about-content-management}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba o que o módulo de gerenciamento de conteúdo oferece, incluindo edição de mensagens estruturadas e geração de documentos em vários formatos, e suas restrições, para que você possa criar, validar e publicar suas mensagens.
+
+>[!ENDSHADEBOX]
 
 O módulo Adobe Campaign Content Manager é um [pacote interno](../architecture/built-in-packages.md) específico que você pode instalar para criar informativos periódicos ou site. Ele pode ajudá-lo a criar, validar e publicar suas mensagens.
 

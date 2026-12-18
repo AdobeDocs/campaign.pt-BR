@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 82%
+source-wordcount: '546'
+ht-degree: 77%
 ---
 # Monitorar fluxos de trabalho técnicos {#monitoring-technical-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar o painel de monitoramento da instância, verificar fluxos de trabalho técnicos, configurar a supervisão do fluxo de trabalho e planejar e automatizar o monitoramento para que você possa melhorar a eficiência e reduzir a sobrecarga dos recursos.
+
+>[!ENDSHADEBOX]
 
 Os fluxos de trabalho técnicos precisam ser monitorados e ações precisam ser realizas quando falharem.
 

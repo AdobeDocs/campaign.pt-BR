@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 54%
+source-wordcount: '858'
+ht-degree: 52%
 ---
 # Otimização de tempo de envio e pontuação preditiva de engajamento{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba o que os modelos de Otimização Preditiva do Tempo de Envio e de Pontuação Preditiva de Engajamento oferecem aos clientes da Managed Cloud Services para que você possa prever os tempos de envio ideais e a probabilidade de um destinatário se envolver com uma mensagem ou recusar.
+
+>[!ENDSHADEBOX]
 
 Alimentada por IA e aprendizado de máquina, a Otimização de tempo de envio e a Pontuação preditiva de engajamento da Adobe Campaign podem analisar e prever taxas abertas, tempos de envio ideais e churn provável de acordo com métricas de engajamento histórico.
 

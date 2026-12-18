@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1128'
-ht-degree: 81%
+source-wordcount: '1162'
+ht-degree: 79%
 ---
 # Entrega{#delivery}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como configurar a atividade de entrega escolhendo a entrega, os destinatários, o conteúdo e a ação a serem executados para que você possa criar, preparar, iniciar ou enviar uma prova de entrega.
+
+>[!ENDSHADEBOX]
 
 Uma atividade do tipo **Entrega** permite criar uma ação de entrega. Ele pode ser construído usando elementos de entrada.
 

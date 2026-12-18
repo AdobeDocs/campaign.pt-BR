@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '430'
-ht-degree: 93%
+source-wordcount: '468'
+ht-degree: 86%
 ---
 # Serviços de assinatura{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como configurar a atividade de Serviços de Assinatura, selecionar a ação Assinatura ou Cancelar Assinatura e enviar uma mensagem de confirmação para notificar os destinatários que a assinatura de um serviço foi realizada ou cancelada.
+
+>[!ENDSHADEBOX]
 
 Uma atividade tipo **Subscription services** permite criar ou excluir uma subscrição para um serviço de informações para a população especificada na transição.
 

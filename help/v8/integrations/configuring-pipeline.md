@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
-ht-degree: 94%
+source-wordcount: '916'
+ht-degree: 92%
 ---
 # Configurar o pipeline {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um projeto do Adobe Developer, configurar a opção de pipeline e o parâmetro Consumer e validar a configuração para que os acionadores sejam usados para direcionamento por um fluxo de trabalho de campanha que envia emails.
+
+>[!ENDSHADEBOX]
 
 Parâmetros de autenticação, como a ID do cliente, chave privada e ponto de acesso de autenticação são configurados nos arquivos de configuração da instância.
 
@@ -66,7 +72,7 @@ A autenticação é necessária, pois o pipeline está hospedado no [!DNL Adobe 
 
 Você deve habilitar sua organização com tokens de conta do Adobe Developer para a integração de acionadores.
 
-Saiba como criar sua conta técnica da Adobe [nesta página](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. Observe que é necessário selecionar **[!UICONTROL Adobe Analytics]** ao adicionar a API à credencial do Adobe Developer.
+Saiba como criar sua conta técnica da Adobe [nesta página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. Observe que é necessário selecionar **[!UICONTROL Adobe Analytics]** ao adicionar a API à credencial do Adobe Developer.
 
 ## Etapa 2: configurar a opção de pipeline {#configuring-nmspipeline}
 

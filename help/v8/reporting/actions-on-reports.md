@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '572'
-ht-degree: 95%
+source-wordcount: '606'
+ht-degree: 89%
 ---
 # Ações em relatórios{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como exportar um relatório no formato Excel, PDF ou OpenOffice, imprimi-lo e criar arquivos de relatório para que você possa manter uma exibição do relatório em vários períodos.
+
+>[!ENDSHADEBOX]
 
 Quando estiver exibindo um relatório, a barra de ferramentas permite executar determinado número de ações. Veja os detalhes abaixo.
 
@@ -102,9 +106,9 @@ Em determinadas instâncias, o valor padrão **maxMB** (**SKMS** para instância
 
 Para aplicar alterações feitas na configuração, o serviço **nlserver** precisa ser reiniciado.
 
-Para saber mais sobre o arquivo **serverConf.xml**, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
+Para saber mais sobre o arquivo **serverConf.xml**, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
 
-Para saber mais sobre o serviço **nlserver**, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
+Para saber mais sobre o serviço **nlserver**, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
 
 ## Imprimir um relatório {#printing-a-report}
 

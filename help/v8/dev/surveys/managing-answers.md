@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
-ht-degree: 73%
+source-wordcount: '1205'
+ht-degree: 71%
 ---
 # Gerenciar respostas{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como armazenar respostas coletadas em campos arquivados, arquivar respostas brutas e atribuir pontuações para poder salvar uma cópia bruta das respostas coletadas e usar pontuações em testes ou scripts.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

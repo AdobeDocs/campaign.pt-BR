@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '881'
-ht-degree: 55%
+source-wordcount: '917'
+ht-degree: 53%
 ---
 # Gerenciar ativos e documentos {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como associar documentos a uma campanha e criar delivery outlines para correspondência direta para agrupar elementos como documentos e cupons promocionais e anexá-los a uma entrega.
+
+>[!ENDSHADEBOX]
 
 Você pode associar vários documentos a uma campanha: relatórios, fotos, páginas da Web, diagramas etc. Esses documentos podem estar em qualquer formato.
 

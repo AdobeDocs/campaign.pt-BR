@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 77%
+source-wordcount: '1743'
+ht-degree: 76%
 ---
 # Definição das propriedades dos formulários web{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como definir o armazenamento de dados de formulário, uma página de erro, renderização, controle de acesso e parâmetros de URL para poder configurar e personalizar totalmente os formulários web para atender aos seus requisitos.
+
+>[!ENDSHADEBOX]
 
 Você pode configurar e personalizar totalmente os formulários web para atender aos seus requisitos. Os parâmetros devem ser inseridos na janela de propriedades.
 
@@ -159,7 +163,7 @@ Quando a página for acessada, o seguinte formulário de autenticação será ex
 
 ![Formulário de autenticação com campos de Logon e Senha e um botão de Logon, exibido quando o controle de acesso está habilitado](assets/s_ncs_admin_survey_access_login.png)
 
-O login e a senha são aqueles usados pelos operadores do Adobe Campaign. Para obter mais informações, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
+O login e a senha são aqueles usados pelos operadores do Adobe Campaign. Para obter mais informações, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
 
 A opção **[!UICONTROL Use a specific account]** permite limitar a permissão de leitura ou gravação do operador que acessa o formulário. Use a caixa suspensa para selecionar um operador ou grupo de operadores que estará encarregado de conceder essas permissões.
 

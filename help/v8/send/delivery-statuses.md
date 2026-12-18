@@ -35,12 +35,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 59%
+source-wordcount: '606'
+ht-degree: 56%
 ---
 # Status de entrega {#delivery-statuses}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como ler os status de entrega e descobrir por que uma entrega permanece no status Pendente, para que você possa monitorar se o envio foi bem-sucedido.
+
+>[!ENDSHADEBOX]
 
 Depois que uma entrega é enviada, o painel da entrega exibe um status que permite monitorar se o envio foi bem sucedido. Os possíveis status estão detalhados na seção abaixo.
 
@@ -122,7 +128,7 @@ Se a entrega não estiver sendo enviada e o status permanecer **[!UICONTROL Pend
 
   O limite de campanhas simultâneas é definido na opção **[!UICONTROL NmsOperation_LimitConcurrency]**. O valor padrão é 10.
 
-  Como usuário do Managed Cloud Services, você pode trabalhar com a Adobe para ajustar esse limite, se necessário. Saiba mais sobre opções na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=pt-BR){target="_blank"}.
+  Como usuário do Managed Cloud Services, você pode trabalhar com o Adobe para ajustar esse limite, se necessário. Saiba mais sobre opções na [documentação do Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html){target="_blank"}.
 
 * **Problemas de disponibilidade de recursos**
 

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 18%
+source-wordcount: '825'
+ht-degree: 17%
 ---
 # Configurações de entrega de SMS {#sms-settings}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como configurar os campos da guia SMS, como endereço do remetente, modo de transmissão e número máximo de SMS por mensagem, em um modelo de entrega para evitar a repetição das configurações para cada entrega de SMS.
+
+>[!ENDSHADEBOX]
 
 As configurações técnicas necessárias para um delivery de SMS são:
 

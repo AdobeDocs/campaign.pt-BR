@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '849'
-ht-degree: 75%
+source-wordcount: '886'
+ht-degree: 72%
 ---
 # Enviar emails em dispositivos móveis japoneses {#sending-emails-on-japanese-mobiles}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como selecionar formatos de email móveis japoneses, seguir limites de tamanho e imagem e fazer testes com o diagnóstico de Deco-mail, regra de tipologia e provas para poder entregar mensagens que os destinatários recebam corretamente.
+
+>[!ENDSHADEBOX]
 
 ## Formatos de email para celulares japoneses {#email-formats-for-japanese-mobiles}
 
@@ -40,7 +46,7 @@ Para que o destinatário receba corretamente mensagens em um desses formatos, re
 
 No entanto, se você deixar a opção **[!UICONTROL Email format]** como **[!UICONTROL Unknown]**, **[!UICONTROL HTML]** ou **[!UICONTROL Text]**, o Adobe Campaign detectará automaticamente (ao enviar o email) o formato japonês a ser usado para que a mensagem seja exibida corretamente.
 
-Esse sistema de detecção automática baseia-se na lista de domínios predefinidos no conjunto de regras de email **[!UICONTROL Management of Email Formats]**. Para obter mais informações sobre gerenciamento de formatos de email, consulte a [documentação do Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/email-deliverability.html?lang=pt-BR#managing-email-formats).
+Esse sistema de detecção automática baseia-se na lista de domínios predefinidos no conjunto de regras de email **[!UICONTROL Management of Email Formats]**. Para obter mais informações sobre gerenciamento de formatos de email, consulte a [documentação do Campaign Classic](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/email-deliverability.html#managing-email-formats).
 
 ## Limitações e recomendações {#limitations-and-recommendations}
 

@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2514'
-ht-degree: 100%
+source-wordcount: '2556'
+ht-degree: 98%
 ---
 # Criar uma tabela{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como criar uma Lista com tabela de grupo, adicionar linhas e colunas, definir o conteúdo e o formato da célula e criar um detalhamento ou tabela dinâmica para poder agrupar dados na tabela e produzir estatísticas nela.
+
+>[!ENDSHADEBOX]
 
 É possível adicionar uma tabela a um relatório para exibir dados. Pode ser uma tabela dinâmica criada com base em medições de cubo, uma lista com grupo ou uma tabela contendo um detalhamento de valores.
 

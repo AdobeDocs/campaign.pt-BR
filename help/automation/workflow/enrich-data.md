@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1067'
-ht-degree: 57%
+source-wordcount: '1101'
+ht-degree: 55%
 ---
 # Enriquecer dados{#enriching-data}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como direcionar destinatários, adicionar sua pontuação mais alta na competição com a atividade de Enriquecimento e dividi-los por pontuação para que você possa enviar entregas personalizadas dependendo de suas pontuações mais altas.
+
+>[!ENDSHADEBOX]
 
 ## Sobre o enriquecimento de dados {#about-enriching-data}
 

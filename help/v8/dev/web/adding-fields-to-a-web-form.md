@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3138'
-ht-degree: 74%
+source-wordcount: '3171'
+ht-degree: 73%
 ---
 # Adicionar campos a um formulário web{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como adicionar campos de entrada, listas suspensas, caixas de seleção, botões de opção, grades e captchas a um formulário Web para permitir que os usuários insiram informações e selecionem opções.
+
+>[!ENDSHADEBOX]
 
 Em um formulário Web, os campos permitem que os usuários insiram informações e selecionem opções. Os formulários web podem oferecer campos de entrada, campos de seleção, conteúdo estático e avançado (captchas, subscrições, etc.).
 

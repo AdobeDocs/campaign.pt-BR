@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '373'
-ht-degree: 81%
+source-wordcount: '414'
+ht-degree: 73%
 ---
 # Carregar conteúdo da entrega{#loading-delivery-content}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como definir uma conta externa, baixar um arquivo HTML de um servidor S3, FTP ou SFTP e carregá-lo com um script de atividade Delivery para poder carregar facilmente esse conteúdo nos deliveries do Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Se o conteúdo de entrega estiver disponível em um arquivo HTML localizado em servidores Amazon S3, FTP ou SFTP, é possível carregar facilmente esse conteúdo nas entregas do Adobe Campaign.
 

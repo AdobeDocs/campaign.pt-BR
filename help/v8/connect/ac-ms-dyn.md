@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1472'
-ht-degree: 34%
+source-wordcount: '1509'
+ht-degree: 33%
 ---
 # Trabalhar com o Campaign e o Microsoft Dynamics 365{#crm-ms-dynamics}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como configurar o Microsoft Dynamics 365, criar a conta externa do Campaign, selecionar tabelas para sincronizar e sincronizar enumerações para poder passar contatos para o Adobe Campaign e compartilhar dados de desempenho da campanha de volta.
+
+>[!ENDSHADEBOX]
 
 Ative seus dados do CRM na comunicação entre canais: saiba como transmitir contatos do **Microsoft Dynamics 365** para o Adobe Campaign e compartilhar dados de desempenho da campanha (envios, aberturas, cliques e rejeições) do Adobe Campaign para o Microsoft Dynamics 365.
 
@@ -89,7 +95,7 @@ Para obter o **Identificador de chave de certificado (customKeyIdentifier)** e a
 Siga as etapas abaixo:
 
 1. Navegue até **Azure Ative Diretory > Registros de Aplicativo** e selecione o Aplicativo que foi criado anteriormente.
-1. Selecione em **Certificados e Segredo**.
+1. Select em **Certificados e Segredo**.
 1. Na guia **Certificados**, clique em **Carregar certificado**
 1. Faça upload do seu certificado público.
 1. Navegue até o link **Manifesto** para obter o **Identificador de chave de certificado (customKeyIdentifier)** e a **ID de chave (keyId)**.
@@ -170,8 +176,8 @@ O usuário do aplicativo é o usuário que o aplicativo registrado acima usará.
 Primeiro, você deve criar a conta externa do Microsoft Dynamics 365.
 
 1. Navegue pelo nó **[!UICONTROL Administration > Platform > External accounts]** do explorador do Campaign e crie uma conta externa.
-1. Selecione a conta externa **[!UICONTROL Microsoft Dynamics CRM]** na seção **Type**.
-1. Selecione o método de autenticação na lista suspensa **[!UICONTROL CRM O-Auth type]**.
+1. Conta externa do Select **[!UICONTROL Microsoft Dynamics CRM]** na seção **Type**.
+1. Select o método de autenticação na lista suspensa **[!UICONTROL CRM O-Auth type]**.
 
    ![Conta externa do Microsoft Dynamics CRM com servidor, conta, tipo O-Auth do CRM, senha e versão do CRM](assets/ms-dyn-external-account.png)
 
@@ -192,18 +198,18 @@ Primeiro, você deve criar a conta externa do Microsoft Dynamics 365.
       * **Identificador do cliente**: a ID do aplicativo (cliente) que pode ser encontrada no portal de gerenciamento do Microsoft Azure como explicado em [Obter ID do Cliente do Dynamics 365](#get-client-id-microsoft).
       * **Versão do CRM**: escolha a versão do Dynamics CRM 365 CRM.
 
-1. Selecione a opção **Habilitar** para ativar a conta no Campaign.
+1. Select a opção **Habilitar** para ativar a conta no Campaign.
 
 >[!NOTE]
 >
 >Para aprovar a configuração, faça logoff e logon novamente no Console do cliente do Adobe Campaign.
 
-### Selecionar tabelas para sincronizar{#ms-dyn-create-tables}
+### Tabelas do Select a serem sincronizadas{#ms-dyn-create-tables}
 
 Agora você pode configurar tabelas para sincronizar.
 
 1. Clique no **[!UICONTROL Microsoft CRM configuration wizard...]**.
-1. Selecione as tabelas para sincronizar e iniciar o processo.
+1. Select as tabelas para sincronizar e iniciar o processo.
 1. Verifique o esquema gerado no Adobe Campaign no nó **[!UICONTROL Administration > Configuration > Data schemas]**.
 
 >[!NOTE]
@@ -215,7 +221,7 @@ Agora você pode configurar tabelas para sincronizar.
 Depois que o esquema for criado, você poderá sincronizar enumerações automaticamente do Dynamics 365 para o Adobe Campaign.
 
 1. Abra o assistente no link **[!UICONTROL Synchronizing enumerations...]**.
-1. Selecione a enumeração do Adobe Campaign que corresponde à enumeração do Dynamics 365.
+1. O Select lista discriminada do Adobe Campaign que corresponde à lista discriminada do Dynamics 365.
 É possível substituir todos os valores de uma enumeração do Adobe Campaign pelos valores do CRM: para fazer isso, selecione **[!UICONTROL Yes]** na coluna **[!UICONTROL Replace]**.
 1. Clique em **[!UICONTROL Next]** e depois em **[!UICONTROL Start]** para começar a importar as listas discriminadas.
 1. Navegue pelo nó **[!UICONTROL Administration > Platform > Enumerations]** para verificar os valores importados.

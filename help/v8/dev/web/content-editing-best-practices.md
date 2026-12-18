@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '599'
-ht-degree: 87%
+source-wordcount: '634'
+ht-degree: 82%
 ---
 # Práticas recomendadas de edição de conteúdo{#content-editing-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba quais diretrizes seguir para modelos do HTML, quais formatos e páginas de código o Editor de Conteúdo Digital aceita e o que significam as mensagens de status para que você possa manter o editor funcionando de forma ideal.
+
+>[!ENDSHADEBOX]
 
 Para garantir a operação ideal do editor, recomendamos observar as seguintes diretrizes:
 

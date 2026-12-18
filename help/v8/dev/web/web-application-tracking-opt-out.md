@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 82%
+source-wordcount: '781'
+ht-degree: 78%
 ---
 # Recusa de rastreamento de aplicativo web{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como configurar o banner de recusa e definir o cookie de recusa usando a API para que você possa interromper o rastreamento de comportamentos da Web de usuários finais que recusam o rastreamento comportamental por meio de cookies ou web beacons.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign permite que você interrompa o rastreamento de comportamentos da Web de usuários finais que optam por não participar do rastreamento comportamental por meio de cookies ou web beacons. O recurso inclui a habilidade de exibir um banner para apresentar ao usuário final essa opção; você pode adicionar esses banners em aplicações web ou páginas de destino.
 

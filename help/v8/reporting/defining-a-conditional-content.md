@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 100%
+source-wordcount: '322'
+ht-degree: 88%
 ---
 # Definir um conteúdo condicional{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como definir condições de visibilidade para itens de relatório e usar uma atividade Test para alterar a sequência de páginas para controlar quais itens e páginas são exibidos, dependendo das condições.
+
+>[!ENDSHADEBOX]
 
 É possível documentar a exibição de itens ou páginas de relatório específicos.
 

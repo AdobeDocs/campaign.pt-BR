@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2149'
-ht-degree: 76%
+source-wordcount: '2189'
+ht-degree: 75%
 ---
 # Divisão{#split}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar subconjuntos, limitar o número de registros de subconjunto por amostragem aleatória, agrupamento de dados ou, com o complemento Marketing Distribuído, distribuição de dados e gerar um complemento para poder usar a população restante.
+
+>[!ENDSHADEBOX]
 
 Uma atividade do tipo **Split** permite dividir um target em vários subconjuntos. O target é construído com todos os resultados recebidos: todas as atividades anteriores devem ter sido concluídas para que essa atividade seja executada.
 

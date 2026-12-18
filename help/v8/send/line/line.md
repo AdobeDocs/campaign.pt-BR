@@ -33,16 +33,22 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1578'
-ht-degree: 65%
+source-wordcount: '1613'
+ht-degree: 64%
 ---
 # Criar entregas LINE
 
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Aprenda a configurar o canal LINE, criar uma entrega, definir o tipo de conteúdo e acessar relatórios para enviar mensagens LINE e medir a eficácia da sua entrega.
+
+>[!ENDSHADEBOX]
+
 O LINE é um aplicativo para mensagens instantâneas, chamadas de voz e vídeo gratuitas, disponível em todos os dispositivos móveis e para PC. Você pode usar o Adobe Campaign para enviar mensagens LINE.
 
-O [!DNL LINE] também pode ser combinado com o módulo de mensagem transacional para enviar mensagens em tempo real no aplicativo [!DNL LINE] instalado nos dispositivos móveis do consumidor. Para obter mais informações, consulte esta [página](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) na documentação do Campaign Classic v7.
+O [!DNL LINE] também pode ser combinado com o módulo de mensagem transacional para enviar mensagens em tempo real no aplicativo [!DNL LINE] instalado nos dispositivos móveis do consumidor. Para obter mais informações, consulte esta [página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) na documentação do Campaign Classic v7.
 
 ![Conversação com o aplicativo LINE mostrando uma mensagem de texto recebida de uma conta de loja](assets/line_message.png)
 
@@ -136,7 +142,7 @@ Para criar uma entrega [!DNL LINE], é necessário seguir estas etapas:
 
 1. Clique em **[!UICONTROL Add]** para selecionar **[!UICONTROL Delivery target population]**.
 
-   ![Caixa de diálogo Selecionar destino, guia Destino principal, com o botão Adicionar para a população do destino de entrega](assets/line_message_09.png)
+   ![Caixa de diálogo de destino do Select, guia Destino principal, com o botão Adicionar para a população do destino de entrega](assets/line_message_09.png)
 
 1. Escolha se deseja direcionar assinantes [!DNL LINE] diretamente ou se deseja direcionar usuários dependendo da subscrição [!DNL LINE] e clique em **[!UICONTROL Next]**. Neste exemplo, selecionamos **[!UICONTROL By LINE V2 subscription]**.
 
@@ -182,7 +188,7 @@ A configuração desse tipo de mensagem é semelhante à configuração do **[!U
 
 ### Configuração de uma entrega de imagem e link {#configuring-an-image-and-link-delivery}
 
-Uma entrega **[!UICONTROL Image and link]**&#x200B;[!DNL LINE] é uma mensagem enviada aos recipients no formato de uma imagem que pode conter um ou vários URLs.
+Uma entrega **[!UICONTROL Image and link]**[!DNL LINE] é uma mensagem enviada aos recipients no formato de uma imagem que pode conter um ou vários URLs.
 
 É possível usar:
 
@@ -262,7 +268,7 @@ Neste exemplo, vamos criar e configurar uma mensagem de texto e uma imagem conte
 
    Para obter mais informações, consulte [Identificação das populações de destino](../../start/create-message.md#target-population).
 
-   ![Entrega com o link Para e a caixa de diálogo Selecionar destino mostrando o botão Adicionar para definir a população do destino](assets/line_usecase_02.png)
+   ![Entrega com o link Para e a caixa de diálogo de destino do Select mostrando o botão Adicionar para definir a população de destino](assets/line_usecase_02.png)
 
 1. Clique em **[!UICONTROL Add]** para criar a mensagem e selecione o **[!UICONTROL Content type]**.
 

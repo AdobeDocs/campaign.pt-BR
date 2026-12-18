@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2026'
-ht-degree: 45%
+source-wordcount: '2060'
+ht-degree: 44%
 ---
 # Trabalhar com pacotes de dados{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como escolher um tipo de pacote, exportar pacotes, gerenciar definições de pacote e importar pacotes para poder exportar uma configuração de dados e integrá-la a outro ambiente do Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Introdução a pacotes {#gs-data-packages}
 
@@ -126,7 +132,7 @@ Depois que um pacote é exportado, você pode importá-lo e todas as entidades a
 Para exportar um conjunto de objetos em um pacote de dados, siga estas etapas:
 
 1. Navegue até o assistente de exportação de pacotes por meio do menu **[!UICONTROL Tools > Advanced > Export package...]** do explorador.
-1. Selecione os [tipos de pacotes](#types-of-packages).
+1. Select os [tipos de pacotes](#types-of-packages).
 
    ![Assistente de Exportação de Pacote com Pacote do usuário, Pacote da plataforma e Opções de Pacote do administrador, Pacote do usuário selecionado](assets/package_type.png)
 
@@ -134,7 +140,7 @@ Para exportar um conjunto de objetos em um pacote de dados, siga estas etapas:
 
    >[!CAUTION]
    >
-   >Se exportar um **[!UICONTROL Offer category]**, **[!UICONTROL Offer environment]**, **[!UICONTROL Program]** ou **[!UICONTROL Plan]** tipo de pasta, nunca selecione o **xtk:folder**, pois alguns dados poderão ser perdidos. Selecione a entidade que corresponde à pasta: **nms:offerCategory** para categorias de ofertas, **nms:offerEnv** para ambientes de ofertas, **nms:program** para programas e **nms:plan** para planos.
+   >Se exportar um **[!UICONTROL Offer category]**, **[!UICONTROL Offer environment]**, **[!UICONTROL Program]** ou **[!UICONTROL Plan]** tipo de pasta, nunca selecione o **xtk:folder**, pois alguns dados poderão ser perdidos. O Select identificou a entidade que corresponde à pasta: **nms:offerCategory** para categorias de ofertas, **nms:offerEnv** para ambientes de ofertas, **nms:program** para programas e **nms:plan** para planos.
 
    O mecanismo de dependência controla a sequência de exportação da entidade. Para obter mais informações, consulte [Gerenciamento de dependências](#manage-dependencies).
 
@@ -285,7 +291,7 @@ A criação de pacote pode ser configurada na guia **[!UICONTROL Content]** de d
 
 Siga as etapas abaixo para exportar um pacote de uma definição de pacote:
 
-1. Selecione a definição de pacote para exportar, clique no botão **[!UICONTROL Actions]** e selecione **[!UICONTROL Export the package]**.
+1. Select a definição de pacote para exportar, clique no botão **[!UICONTROL Actions]** e selecione **[!UICONTROL Export the package]**.
 1. Verifique o nome e o local do arquivo exportado.
 1. Clique no botão **[!UICONTROL Start]** para iniciar a exportação.
 
@@ -298,7 +304,7 @@ O assistente de importação de pacotes pode ser acessado pelo menu principal **
 Para importar um pacote de dados existente, siga estas etapas:
 
 1. Acesse o assistente de importação pelo menu principal **[!UICONTROL Tools > Advanced > Import package]** do console do cliente.
-1. Selecione o arquivo XML e clique em **[!UICONTROL Open]**.
+1. Select o arquivo XML e clique em **[!UICONTROL Open]**.
 
 O conteúdo do pacote a ser importado é exibido na seção intermediária do editor.
 

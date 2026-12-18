@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 2%
+source-wordcount: '710'
+ht-degree: 1%
 ---
 # Trilha de auditoria{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como acessar a Trilha de auditoria, verificar as últimas modificações feitas em suas entidades e habilitá-la ou desabilitá-la para uma atividade específica, para economizar espaço no banco de dados.
+
+>[!ENDSHADEBOX]
 
 A funcionalidade **[!UICONTROL Audit trail]** no Adobe Campaign oferece um registro granular de todas as modificações feitas em entidades importantes na sua instância, normalmente aquelas que afetam significativamente uma operação suave da instância. Funcionando como um registro em tempo real, captura uma lista detalhada de ações e eventos à medida que ocorrem.
 
@@ -69,7 +75,7 @@ A funcionalidade **[!UICONTROL Audit trail]** no Adobe Campaign oferece um regis
 
 * **A opção trilha de auditoria** permite que você verifique as atividades e as últimas modificações feitas em suas opções.
 
-  Para obter mais informações sobre opções, consulte esta [página](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options).
+  Para obter mais informações sobre opções, consulte esta [página](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options).
 
 * **Trilha de auditoria de entrega** permite que você verifique as atividades e as últimas modificações feitas em suas entregas.
 
@@ -109,7 +115,7 @@ Para acessar o **[!UICONTROL Audit trail]** da sua instância:
 
 1. A janela **[!UICONTROL Audit trail]** é aberta com a lista de suas entidades. O Adobe Campaign auditará as ações de criação, edição e exclusão de suas diferentes entidades.
 
-   Selecione uma das entidades para saber mais sobre as últimas modificações.
+   Select uma das entidades para saber mais sobre as últimas modificações.
 
 1. A janela **[!UICONTROL Audit entity]** fornece informações mais detalhadas sobre a entidade escolhida, como:
 
@@ -135,7 +141,7 @@ Para fazer isso:
 
 1. No menu **[!UICONTROL Administration]**, selecione **[!UICONTROL Platform]** e depois **[!UICONTROL Options]**.
 
-1. Selecione uma das seguintes opções dependendo da entidade que você deseja ativar/desativar:
+1. O Select tem uma das seguintes opções, dependendo da entidade que você deseja ativar/desativar:
 
    * Para Fluxo de Trabalho: **[!UICONTROL XtkAudit_Workflows]**
    * Para esquemas: **[!UICONTROL XtkAudit_DataSchema]**

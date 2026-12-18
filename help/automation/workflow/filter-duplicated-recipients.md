@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '206'
-ht-degree: 71%
+source-wordcount: '245'
+ht-degree: 60%
 ---
 # Filtrar destinatários duplicados {#filtering-duplicated-recipients}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como consultar o log de entrega do destinatário com o operador existe, por exemplo, e combinar uma condição por entrega com AND para recuperar os destinatários que aparecem duas vezes ou mais em uma entrega.
+
+>[!ENDSHADEBOX]
 
 Neste exemplo, queremos filtrar os destinatários que aparecem duas vezes ou mais em uma entrega para recuperar perfis duplicados.
 

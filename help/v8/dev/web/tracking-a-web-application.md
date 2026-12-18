@@ -32,14 +32,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '511'
-ht-degree: 76%
+source-wordcount: '548'
+ht-degree: 70%
 ---
 # Rastrear visitas em um aplicativo Web{#tracking-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como rastrear visitas com marcas de rastreamento, identificar a fonte de tráfego e inserir marcas em páginas criadas com o Editor de Conteúdo Digital para que você possa definir vários caminhos de navegação e avaliar seu sucesso.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign permite rastrear e medir visitas em páginas de aplicativos Web inserindo tags de rastreamento. Essa funcionalidade pode ser usada para todos os tipos de aplicativos Web (formulários, páginas da Web etc.).
 

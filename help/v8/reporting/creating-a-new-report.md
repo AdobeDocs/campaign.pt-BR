@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '983'
-ht-degree: 100%
+source-wordcount: '1018'
+ht-degree: 96%
 ---
 # Criar um novo relatório{#creating-a-new-report}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar um relatório a partir de um modelo, modelar seu gráfico com atividades e criar páginas para que você possa inserir tabelas, gráficos, campos de entrada e condicionar a exibição de páginas.
+
+>[!ENDSHADEBOX]
 
 Para criar um relatório, siga as etapas abaixo:
 

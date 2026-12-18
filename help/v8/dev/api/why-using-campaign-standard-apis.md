@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '491'
+source-wordcount: '528'
 ht-degree: 0%
 ---
 # Por que usar APIs do Campaign Standard {#why-using-campaign-standard-apis}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como as APIs do Campaign Standard permitem que os sistemas existentes se integrem à plataforma do Campaign para que você possa resolver problemas reais em tempo real e como importar solicitações de API pré-projetadas para o Postman.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign Standard fornece APIs que permitem que os sistemas existentes se integrem à plataforma do Campaign para resolver problemas do mundo real em tempo real.
 
@@ -72,7 +78,7 @@ As etapas abaixo descrevem um caso de uso passo a passo para importar e usar a c
 
    ![alt texto](assets/postman_collection.png)
 
-1. Selecione a solicitação **Criação de um perfil** e atualize a solicitação POST e a guia **Cabeçalhos** com suas próprias informações (&lt;ORGANIZATION>, &lt;API_KEY>, &lt;ACCESS_TOKEN>). Para obter mais informações, consulte [Configuração do acesso à API](setting-up-api-access.md).
+1. Select a solicitação **Criação de um perfil**, em seguida atualize a solicitação POST e a guia **Cabeçalhos** com suas próprias informações (&lt;ORGANIZAÇÃO>, &lt;API_KEY>, &lt;ACCESS_TOKEN>). Para obter mais informações, consulte [Configuração do acesso à API](setting-up-api-access.md).
 
    ![alt texto](assets/postman_uc1.png)
 

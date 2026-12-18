@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '796'
-ht-degree: 32%
+source-wordcount: '834'
+ht-degree: 30%
 ---
 # Enviar um relatório a uma lista{#send-a-report-to-a-list}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar uma lista de destinatários, um modelo de entrega e um fluxo de trabalho para poder gerar o relatório de Indicadores de rastreamento no formato PDF a cada mês e enviá-lo para uma lista de destinatários.
+
+>[!ENDSHADEBOX]
 
 Esse caso de uso detalha como gerar um relatório mensal imediato **[!UICONTROL Tracking indicators]** em formato PDF e como enviá-lo para uma lista de destinatários.
 

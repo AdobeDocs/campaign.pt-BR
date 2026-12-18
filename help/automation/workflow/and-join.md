@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '212'
-ht-degree: 83%
+source-wordcount: '250'
+ht-degree: 71%
 ---
 # AND-join{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Entenda como um AND-join dispara sua transição de saída quando todas as transições de entrada são ativadas e como seu conjunto principal é escolhido, para que você possa confirmar que determinadas atividades foram concluídas antes que o fluxo de trabalho continue.
+
+>[!ENDSHADEBOX]
 
 Um join aciona sua transição de saída somente quando todas as transições de entrada são ativadas, ou seja, quando todas as atividades anteriores são concluídas. Isso permite verificar se determinadas atividades foram concluídas antes de continuar a executar o fluxo de trabalho.
 

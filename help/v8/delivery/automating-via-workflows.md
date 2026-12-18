@@ -37,12 +37,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '841'
-ht-degree: 100%
+source-wordcount: '881'
+ht-degree: 95%
 ---
 # Automatizar com fluxos de trabalho{#automating-via-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como automatizar a criação e a entrega de conteúdo, criar conteúdo para publicação posterior e criar a entrega e seu conteúdo com fluxos de trabalho, para que você possa iniciar a entrega quando a consulta do público-alvo e as atualizações de conteúdo forem concluídas.
+
+>[!ENDSHADEBOX]
 
 É possível automatizar a criação, edição e publicação de conteúdo do Gerenciamento de conteúdo usando um fluxo de trabalho.
 

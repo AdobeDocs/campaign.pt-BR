@@ -5,6 +5,7 @@ feature: Analytics Integration, Reporting
 role: Admin, User
 level: Beginner
 exl-id: 11370fb6-e192-4626-944e-b80a7496e50d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/AdMAot4jNWYNIbQVxEYvvodsffQ-kc405Dk8D5FwHFk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1833'
-ht-degree: 45%
+source-wordcount: '1873'
+ht-degree: 44%
 ---
 # Trabalhar com o Campaign e o Adobe Analytics {#ac-aa}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um conjunto de relatórios, variáveis de conversão, eventos de sucesso e um conjunto de classificações no Adobe Analytics e, em seguida, configure a conta externa do Campaign para enviar indicadores e atributos de campanha de email para o Adobe Analytics.
+
+>[!ENDSHADEBOX]
 
 Você pode configurar o Adobe Analytics para integrar o Campaign e o Analytics.
 
@@ -85,7 +92,7 @@ Para criar seu **[!UICONTROL Report suite]** em [!DNL Adobe Analytics], siga as 
 
 1. Na página **[!UICONTROL Report suite manager]**, clique em **[!UICONTROL Create new]** e depois em **[!UICONTROL Report suite]**.
 
-   Para obter o procedimento detalhado sobre a criação de **[!UICONTROL Report suite]**, consulte a [Documentação do Adobe Analytics](https://experienceleague.adobe.com/pt-br/docs/analytics/admin/admin-tools/manage-report-suites/c-new-report-suite/t-create-a-report-suite#prerequisites){target="_blank"}.
+   Para obter o procedimento detalhado sobre a criação de **[!UICONTROL Report suite]**, consulte a [Documentação do Adobe Analytics](https://experienceleague.adobe.com/en/docs/analytics/admin/admin-tools/manage-report-suites/c-new-report-suite/t-create-a-report-suite#prerequisites){target="_blank"}.
 
    ![Gerenciador de Conjunto de Relatórios com a opção Criar novo menu abrir e Conjunto de Relatórios](assets/analytics_connnector_3.png)
 
@@ -138,7 +145,7 @@ Depois de criar o **[!UICONTROL Report suite]**, você precisa configurar as **[
    * **[!UICONTROL Unique Opens]**
    * **[!UICONTROL Unsubscribed]**
 
-   Para saber como configurar o **[!UICONTROL Success events]**, consulte esta [Documentação do Adobe Analytics](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/conversion-variables/success-event.html?lang=pt-BR)
+   Para saber como configurar o **[!UICONTROL Success events]**, consulte esta [Documentação do Adobe Analytics](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/conversion-variables/success-event.html)
 
    ![Lista de Eventos Bem-sucedidos Personalizados com eventos de 7 a 16 habilitados: Clicados, Abertos, Enviados, Cancelamentos de Inscrição](assets/analytics_connnector_8.png)
 
@@ -165,7 +172,7 @@ Para criar seu conjunto de classificações:
 
 1. Clique em **[!UICONTROL Save]**.
 
-Para obter mais informações sobre conjuntos de classificações, consulte a [documentação do Adobe Analytics](https://experienceleague.adobe.com/pt-br/docs/analytics/components/classifications/sets/create-set){target="_blank"}.
+Para obter mais informações sobre conjuntos de classificações, consulte a [documentação do Adobe Analytics](https://experienceleague.adobe.com/en/docs/analytics/components/classifications/sets/create-set){target="_blank"}.
 
 Quando o conjunto de relatórios, as variáveis de conversão, os eventos bem-sucedidos e o conjunto de classificações estiverem configurados, será necessário configurar o **[!UICONTROL External accounts]** no Adobe Campaign.
 
@@ -199,7 +206,7 @@ Para obter mais informações, consulte a página [Perfis de produto do Adobe An
 
    >[!NOTE]
    >
-   >Os campos ID da campanha e ID de transmissão são coletados por meio do JavaScript na página de aterrissagem ou por meio de regras de processamento. [Saiba mais sobre as regras de processamento](https://experienceleague.adobe.com/pt-br/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/report-suite-general/c-processing-rules/processing-rules)
+   >Os campos ID da campanha e ID de transmissão são coletados por meio do JavaScript na página de aterrissagem ou por meio de regras de processamento. [Saiba mais sobre as regras de processamento](https://experienceleague.adobe.com/en/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/report-suite-general/c-processing-rules/processing-rules)
 
    ![Configurar a integração com o conjunto de relatórios de mapeamento de guia do Adobe Analytics, eVars e eventos de sucesso](assets/analytics_connnector_11.png)
 
@@ -315,7 +322,7 @@ O Adobe Campaign fornece templates do delivery personalizados que você pode usa
 1. Personalize o modelo para atender às suas necessidades e salve.
 1. Crie uma nova campanha e selecione o modelo **[!UICONTROL Re-marketing campaign]** na lista suspensa.
 1. Clique no link **[!UICONTROL Configure...]** para especificar o segmento e o modelo de entrega vinculados à campanha.
-1. Selecione a [conta externa](#external-account-ac) do Analytics e o segmento relacionado.
+1. Select a [conta externa](#external-account-ac) do Analytics e o segmento relacionado.
 1. Selecione o modelo de entrega a ser usado para essa campanha de re-marketing e clique em **[!UICONTROL Finish]** para fechar a janela.
 1. Clique em **[!UICONTROL OK]** para fechar a janela do Campaign.
 

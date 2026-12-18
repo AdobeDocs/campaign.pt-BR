@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 1%
+source-wordcount: '411'
+ht-degree: 0%
 ---
 # Mapeamento de banco de dados{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como os nomes SQL e as restrições de campo de um esquema são gerados e como armazenar campos em XML para poder adicionar campos sem precisar modificar a estrutura física do banco de dados.
+
+>[!ENDSHADEBOX]
 
 O mapeamento SQL do nosso schema de exemplo fornece o seguinte documento XML:
 

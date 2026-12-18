@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
-ht-degree: 78%
+source-wordcount: '568'
+ht-degree: 73%
 ---
 # Personalizar a lista de emoticons {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como adicionar um novo emoticon à lista discriminada Emoticon e escolher sua ordem de exibição para disponibilizar emoticons adicionais na janela Inserir emoticon de suas entregas.
+
+>[!ENDSHADEBOX]
 
 A lista de emoticons exibida na janela pop-up é regida por uma enumeração que permite exibir valores em uma lista para restringir as opções que o usuário tem para um determinado campo.
 A ordem da lista de emoticons pode ser personalizada. Também é possível adicionar outros emoticons à lista.

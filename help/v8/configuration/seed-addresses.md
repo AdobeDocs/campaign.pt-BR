@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '320'
-ht-degree: 7%
+source-wordcount: '350'
+ht-degree: 6%
 ---
 # Seed addresses{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como estender o esquema nms:seedMember e modificar o formulário seedMember para poder referenciar os campos da tabela de destinatários personalizada em seed addresses.
+
+>[!ENDSHADEBOX]
 
 Se a tabela do recipient for uma tabela personalizada, configurações adicionais serão necessárias. O esquema **[!UICONTROL nms:seedMember]** deve ser estendido. Uma guia adicional é adicionada aos seed addresses para definir os campos adequados, conforme mostrado abaixo:
 

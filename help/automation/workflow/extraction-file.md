@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '407'
-ht-degree: 77%
+source-wordcount: '450'
+ht-degree: 70%
 ---
 # Extração de dados (arquivo){#extraction-file}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como nomear o arquivo de saída, selecionar os dados e adicionar colunas com funções de agregação e adicionar um pós-processo para compactar ou criptografar arquivos, para poder extrair dados de uma tabela de fluxo de trabalho em um arquivo externo.
+
+>[!ENDSHADEBOX]
 
 Você pode extrair dados de uma tabela de fluxo de trabalho em um arquivo externo usando a atividade **[!UICONTROL Data extraction (file)]**.
 

@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '968'
-ht-degree: 55%
+source-wordcount: '1007'
+ht-degree: 53%
 ---
 # Criar entregas de correspondência direta
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar uma entrega de correspondência direta, definir seu público-alvo e conteúdo de arquivo e validá-lo para compartilhar um arquivo de extração com o provedor que entregará mensagens para as populações do público-alvo.
+
+>[!ENDSHADEBOX]
 
 Os deliveries de correspondência direta permitem gerar um arquivo de extração que contém dados sobre a população do target. Você pode compartilhar esse arquivo com o provedor que fornecerá mensagens para as populações do target.
 

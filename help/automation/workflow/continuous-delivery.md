@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 90%
+source-wordcount: '423'
+ht-degree: 83%
 ---
 # Entrega contínua{#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como adicionar novos destinatários a uma entrega existente com uma ação de entrega Contínua, erros de processamento e configuração para evitar a criação de uma nova entrega a cada vez.
+
+>[!ENDSHADEBOX]
 
 Uma ação do tipo **Entrega contínua** permite adicionar novos destinatários a uma entrega existente. Esse tipo de entrega evita que você tenha que criar uma nova entrega toda vez: este modo é frequentemente mais eficiente, em especial para alertas de baixo volume ou notificações enviadas quando necessário.
 
@@ -79,6 +83,6 @@ Uma entrega contínua criará uma ÚNICA entrega. Logs da entrega (broadLog) e l
 
 Este vídeo mostra como configurar uma entrega contínua com uma consulta incremental.
 
->[!VIDEO](https://video.tv.adobe.com/v/31845?captions=por_br&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/25039?quality=12)
 
-Vídeos explicativos extras sobre o Campaign estão disponíveis [aqui](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=pt-BR){target="_blank"}.
+Vídeos explicativos extras sobre o Campaign estão disponíveis [aqui](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}.

@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1786'
-ht-degree: 66%
+source-wordcount: '1820'
+ht-degree: 65%
 ---
 # Personalizar os seus cubos{#cube-custom}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como agrupar valores com compartimentalização de dados, usar agregações e definir e personalizar medidas nos cubos para simplificar a exibição de dados e manipular grandes volumes de dados.
+
+>[!ENDSHADEBOX]
 
 ## Compartimentalização de dados {#data-binning}
 

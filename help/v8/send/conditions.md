@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '429'
-ht-degree: 47%
+source-wordcount: '457'
+ht-degree: 44%
 ---
 # Criação de conteúdo condicional{#conditional-content}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar conteúdo condicional com expressões if, else e else if e crie um email multilíngue para poder criar personalização avançada.
+
+>[!ENDSHADEBOX]
 
 Ao configurar campos de conteúdo condicional, você pode criar personalização avançada. Quando uma determinada condição é atendida, blocos de texto e/ou imagens completas são substituídas.
 
@@ -48,13 +54,13 @@ Para criar conteúdo condicional de acordo com o valor de um campo, siga as segu
 
 1. Preencha os parâmetros da expressão **if**.
 
-   * Selecione o primeiro elemento da expressão, **`<FIELD>`**, e clique no ícone de personalização para substituí-lo pelo campo de teste.
+   * Select o primeiro elemento da expressão, **`<FIELD>`**, e clique no ícone de personalização para substituí-lo pelo campo de teste.
    * Substitua **`<VALUE>`** pelo valor do campo para o qual a condição será atendida. Esse valor deve estar entre aspas.
    * Especifique o conteúdo a ser inserido quando a condição for atendida. Pode ser um texto, uma imagem, um formulário, um link de hipertexto etc.
 
    ![Condição em um email](assets/condition-in-email.png)
 
-1. Clique na guia **[!UICONTROL Preview]** para exibir o conteúdo da mensagem de acordo com o recipient do delivery. Selecione um recipient para o qual a condição seja verdadeira para verificar o conteúdo. Em seguida, selecione outro recipient para o qual ele é falso e verifique novamente.
+1. Clique na guia **[!UICONTROL Preview]** para exibir o conteúdo da mensagem de acordo com o recipient do delivery. O Select é um recipient para o qual a condição é verdadeira para verificar o conteúdo. Em seguida, selecione outro recipient para o qual ele é falso e verifique novamente.
 
 Você pode adicionar outros casos e definir outro conteúdo de acordo com os valores de um ou mais campos. Para fazer isso, use **[!UICONTROL Conditional content > Else]** e **[!UICONTROL Conditional content > Else if]**. Essas expressões são configuradas da mesma maneira que a expressão **se**.
 
@@ -99,4 +105,4 @@ No exemplo abaixo, saiba como criar um email multilíngue. O conteúdo é exibid
 
 Saiba como adicionar conteúdo condicional a uma entrega no caso de um informativo multilíngue.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446716?captions=por_br&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/335682?quality=12)

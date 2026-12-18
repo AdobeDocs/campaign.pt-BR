@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2173'
-ht-degree: 65%
+source-wordcount: '2211'
+ht-degree: 64%
 ---
 # Provedores, estoques e orçamentos{#providers-stocks-and-budgets}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar provedores de serviços e suas estruturas de custo, configurar o gerenciamento de estoque e pedidos e calcular orçamentos para poder determinar os custos associados a uma entrega e gerenciar o estoque.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign permite que você defina provedores de serviços que estarão envolvidos nos processos realizados nas campanhas. As informações relacionadas aos provedores de serviços e as estruturas de custo relacionadas são definidas pelo administrador do Adobe Campaign a partir da visualização principal. O provedor de serviços é referenciado a partir da entrega e suas estruturas de custo permitem o cálculo de custos associados a essa entrega, bem como o gerenciamento do estoque.
 

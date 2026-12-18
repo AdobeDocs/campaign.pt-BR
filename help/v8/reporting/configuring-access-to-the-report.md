@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '777'
-ht-degree: 100%
+source-wordcount: '819'
+ht-degree: 94%
 ---
 # Configurar acesso ao relatório{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como definir o contexto de exibição e acessar a autorização, criar um link para um relatório, visualizá-lo e publicá-lo para poder compartilhá-lo com outros operadores e exibi-lo na lista de relatórios disponíveis.
+
+>[!ENDSHADEBOX]
 
 ## Contexto de exibição do relatório {#report-display-context}
 

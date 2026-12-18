@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 12%
+source-wordcount: '113'
+ht-degree: 8%
 ---
 # Controle de um fluxo de trabalho {#controlling-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como iniciar, pausar, retomar e parar um fluxo de trabalho com uma solicitação POST contendo a ID do fluxo de trabalho, para que você possa controlar um fluxo de trabalho diretamente da API REST.
+
+>[!ENDSHADEBOX]
 
 Você pode controlar um workflow diretamente da API REST, por meio de uma solicitação POST contendo a ID do workflow e o comando de execução necessário:
 

@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
-ht-degree: 91%
+source-wordcount: '1214'
+ht-degree: 88%
 ---
 # Iniciar, pausar, parar um fluxo de trabalho {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como iniciar, pausar, parar e reiniciar um fluxo de trabalho na barra de ferramentas Ações, siga as práticas recomendadas de execução de fluxo de trabalho para melhorar a estabilidade da instância e use o menu de contexto.
+
+>[!ENDSHADEBOX]
 
 Um fluxo de trabalho é sempre iniciado manualmente. Ao ser iniciado, ele pode permanecer inativo dependendo das informações especificadas por meio de um scheduler (consulte [Scheduler](scheduler.md)) ou de um agendamento de atividade.
 

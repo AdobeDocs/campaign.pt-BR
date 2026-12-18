@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 90%
+source-wordcount: '482'
+ht-degree: 82%
 ---
 # Interseção{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como configurar a atividade de interseção, gerar um complemento para a população restante e criar uma lista com base nos resultados de várias consultas para poder extrair a população que é comum a todos os resultados da atividade de entrada.
+
+>[!ENDSHADEBOX]
 
 Uma atividade do tipo **intersecção** cria um público alvo a partir da intersecção dos targets recebidos.
 

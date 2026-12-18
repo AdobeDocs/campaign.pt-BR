@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 76%
+source-wordcount: '1331'
+ht-degree: 74%
 ---
 # Renderização do formulário{#form-rendering}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como selecionar um modelo de renderização, personalizar o layout, cabeçalhos e rodapés, definir configurações de controle e importar elementos de um formulário existente para criar uma biblioteca de blocos reutilizáveis.
+
+>[!ENDSHADEBOX]
 
 ## Seleção do modelo de renderização do formulário {#selecting-the-form-rendering-template}
 
@@ -118,7 +122,7 @@ Isso permite que você faça referência a um ícone que será exibido na barra 
 
 ## Definição das configurações de controle {#defining-control-settings}
 
-Quando o usuário preenche o formulário, uma verificação é automaticamente executada em determinados campos, dependendo do formato ou da configuração. Isso permite que você torne determinados campos obrigatórios (consulte [Definição de campos obrigatórios](#defining-mandatory-fields)) ou verifique o formato dos dados inseridos (consulte [Verificação do formato de dados &#x200B;](#checking-data-format)). As verificações são realizadas durante a aprovação da página (clicando em um link ou botão que permite uma transição de saída).
+Quando o usuário preenche o formulário, uma verificação é automaticamente executada em determinados campos, dependendo do formato ou da configuração. Isso permite que você torne determinados campos obrigatórios (consulte [Definição de campos obrigatórios](#defining-mandatory-fields)) ou verifique o formato dos dados inseridos (consulte [Verificação do formato de dados ](#checking-data-format)). As verificações são realizadas durante a aprovação da página (clicando em um link ou botão que permite uma transição de saída).
 
 ### Definição de campos obrigatórios {#defining-mandatory-fields}
 
@@ -162,7 +166,7 @@ As condições podem se referir ao valor dos campos ou variáveis do banco de da
 
 Na janela de seleção de campo, você pode escolher entre os seguintes dados:
 
-![Selecione uma caixa de diálogo de campo que mostre a Árvore de contexto com Identificador, Idioma, Origem, Destinatários e Variáveis.](assets/s_ncs_admin_survey_condition_select.png)
+![Select uma caixa de diálogo de campo que mostra a Árvore de contexto com Identificador, Idioma, Origem, Destinatários e Variáveis.](assets/s_ncs_admin_survey_condition_select.png)
 
 * A árvore principal contém os parâmetros do contexto de formulário. Os parâmetros padrão incluem o Identificador (que corresponde ao identificador criptografado do destinatário), Idioma e Origem.
 

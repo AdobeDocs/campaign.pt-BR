@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
-ht-degree: 90%
+source-wordcount: '721'
+ht-degree: 85%
 ---
 # Usar agregações{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como calcular a última data de criação conhecida com uma agregação, vinculá-la a cada destinatário e filtrar com uma atividade de divisão para identificar automaticamente os últimos destinatários adicionados ao banco de dados.
+
+>[!ENDSHADEBOX]
 
 Esse caso de uso detalha como identificar automaticamente os últimos destinatários adicionados ao banco de dados.
 

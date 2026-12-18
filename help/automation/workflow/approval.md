@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '609'
-ht-degree: 87%
+source-wordcount: '646'
+ht-degree: 82%
 ---
 # Aprovação{#approval}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como atribuir uma tarefa Aprovação aos operadores, personalizar a mensagem que eles recebem e definir as respostas possíveis para permitir que o fluxo de trabalho execute outras tarefas enquanto aguarda uma resposta.
+
+>[!ENDSHADEBOX]
 
 Uma tarefa **Aprovação** necessita da participação de um operador. O operador é atribuído a uma tarefa e pode responder por e-mail, usando a página da Web vinculada na mensagem de e-mail ou através do console.
 

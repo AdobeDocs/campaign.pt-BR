@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1246'
-ht-degree: 77%
+source-wordcount: '1288'
+ht-degree: 75%
 ---
 # Criar uma lista de resumo{#creating-a-summary-list}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como carregar um arquivo, enriquecer os dados por meio de um link para uma tabela de referência, atualizar o banco de dados após uma reconciliação e criar uma lista de resumo para poder criar uma exibição global dos dados enriquecidos.
+
+>[!ENDSHADEBOX]
 
 Esse caso de uso detalha a criação de um fluxo de trabalho, que, após coletar arquivos e a passar por vários enriquecimentos, permite criar uma lista de resumo. O exemplo é baseado em uma lista de contatos que compraram em uma loja.
 

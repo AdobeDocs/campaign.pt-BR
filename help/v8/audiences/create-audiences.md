@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '987'
-ht-degree: 29%
+source-wordcount: '1026'
+ht-degree: 28%
 ---
 # Criar um público-alvo em uma lista {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Aprenda a criar uma lista de contatos, converter contatos filtrados em uma lista e criar uma lista com um fluxo de trabalho para criar um conjunto estático de contatos para segmentar nas ações de entrega.
+
+>[!ENDSHADEBOX]
 
 Use listas do Campaign para criar e organizar seus públicos.
 
@@ -44,7 +51,7 @@ Você pode criar uma lista usando a atividade **Atualizar lista** em um fluxo de
 
 Assista a este vídeo para saber mais sobre o Gerenciamento de listas no Adobe Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3426464?captions=por_br&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/334909?quality=12)
 
 
 ## Criar uma lista de contatos {#create-a-list-of-contacts}
@@ -85,15 +92,15 @@ Para criar uma lista de contatos, siga as etapas abaixo:
 
    ![Menu de ações com a opção Associar seleção a uma lista para destinatários selecionados](assets/add-selection-to-a-list.png)
 
-1. Selecione uma lista existente ou crie uma nova lista e clique em **[!UICONTROL Next]**.
+1. Select uma lista existente ou crie uma nova lista e clique em **[!UICONTROL Next]**.
 
-   ![Selecione a etapa de lista do Assistente de Destinatários e Listas com uma lista selecionada e o botão Avançar](assets/select-the-list.png)
+   ![Etapa de lista do Select do Assistente de Destinatários e Listas com uma lista selecionada e o botão Avançar](assets/select-the-list.png)
 
 1. Clique no botão **[!UICONTROL Start]**.
 
    ![Grave em uma etapa de lista do assistente com a opção Recriar a lista e o botão Iniciar](assets/record-a-list.png)
 
-Selecione a opção **[!UICONTROL Recreate the list]** para excluir o conteúdo existente da lista e otimizar a criação da lista (nenhuma consulta é necessária para verificar se os perfis já estão vinculados à lista).
+Select a opção **[!UICONTROL Recreate the list]** para excluir o conteúdo existente da lista e otimizar a criação da lista (nenhuma consulta é necessária para verificar se os perfis já estão vinculados à lista).
 
 Se você desmarcar a opção **[!UICONTROL No trace of this job is saved in the database]**, será possível selecionar (ou criar) a pasta de execução onde as informações vinculadas a esse processo serão armazenadas.
 
@@ -108,7 +115,7 @@ Você pode usar a atividade **[!UICONTROL List update]** para criar uma lista ou
 
 No exemplo abaixo, você cria uma lista de todos os recipients entre 25 e 40.
 
-1. Selecione **[!UICONTROL Profiles and targets]** e **[!UICONTROL Targeting workflows]** e crie um novo fluxo de trabalho pelo botão **[!UICONTROL Create]**.
+1. Select **[!UICONTROL Profiles and targets]** e **[!UICONTROL Targeting workflows]**, em seguida, crie um novo fluxo de trabalho pelo botão **[!UICONTROL Create]**.
 1. Insira um rótulo para este fluxo de trabalho, por exemplo, &quot;25-40 contatos&quot;, adicione uma descrição e clique em **[!UICONTROL Next]**.
 
    ![Caixa de diálogo Novo fluxo de trabalho em fluxos de trabalho de Direcionamento com o Rótulo e a Descrição preenchidos para 25-40 contatos](assets/targeting-wf-sample.png)
@@ -130,8 +137,8 @@ No exemplo abaixo, você cria uma lista de todos os recipients entre 25 e 40.
 
 1. Insira um rótulo para a atividade.
 1. Selecione a opção **[!UICONTROL Create the list if necessary (Computed name)]** para mostrar que a lista é criada quando o primeiro fluxo de trabalho é executado e, em seguida, atualizada com as execuções seguintes.
-1. Selecione uma pasta e insira um rótulo para a lista.
-1. Selecione o **[!UICONTROL Database of the targeting dimension]** para armazenar a tabela.
+1. Select uma pasta e insira um rótulo para a lista.
+1. Select o **[!UICONTROL Database of the targeting dimension]** para armazenar a tabela.
 1. Deixe a opção **[!UICONTROL Purge the list if it exists (otherwise add to the list)]** marcada para excluir os recipients que não correspondem aos critérios de direcionamento e para inserir os novos na lista.
 1. Deixe a opção **[!UICONTROL Create or use a list with its own table]** também marcada.
 1. Deixe a opção **[!UICONTROL Generate an outbound transition]** desmarcada.

@@ -5,6 +5,7 @@ feature: Audiences, Profiles, Seed Address, Proofs
 role: User
 level: Beginner
 exl-id: 878b5963-100c-4dd7-97a0-c59a62c493b1
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/nyvDFDlFE4SS0MQrYlynmBvDcOQHL8U6Bed606p6mpE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -42,12 +43,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '920'
-ht-degree: 56%
+source-wordcount: '955'
+ht-degree: 54%
 ---
 # Criar e gerenciar perfis de teste {#create-test-profiles}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar seed addresses e templates de seed address e adicioná-los a deliveries e campanhas para que possa visualizar e testar a personalização e renderização antes de enviar a entrega.
+
+>[!ENDSHADEBOX]
 
 ## O que é um seed address? {#gs-seeds}
 

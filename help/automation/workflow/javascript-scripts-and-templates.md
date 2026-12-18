@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 90%
+source-wordcount: '1415'
+ht-degree: 87%
 ---
 # Modelos e scripts JavaScript{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como usar os objetos globais, a instância, as variáveis de tarefa e de evento e o script de inicialização no fluxo de trabalho do JavaScript para que você possa calcular valores e trocar dados entre tarefas diferentes no processo.
+
+>[!ENDSHADEBOX]
 
 Os scripts permitem o cálculo de valores, a troca de dados entre tarefas diferentes em andamento e a execução de operações específicas usando chamadas SOAP.
 

@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1240'
-ht-degree: 77%
+source-wordcount: '1281'
+ht-degree: 75%
 ---
 
 # Compactar e criptografar arquivos {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como compactar ou criptografar arquivos antes de exportar e descompactar ou descriptografar antes de importar, para poder exportar dados para um servidor SFTP em um arquivo criptografado e importar dados criptografados em um sistema externo.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign permite exportar arquivos compactados ou criptografados e importar arquivos compactados ou criptografados. Você aplica um pós-processamento ao arquivo ao exportá-lo ou um pré-processamento antes de carregá-lo.
 
@@ -126,7 +132,7 @@ As etapas para executar esse caso de uso são as seguintes:
 
 Este vídeo mostra como usar uma chave GPG para criptografar dados.
 
->[!VIDEO](https://video.tv.adobe.com/v/41332?captions=por_br&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
 
 ## Descompactar ou descriptografar um arquivo antes da importação {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +209,4 @@ As etapas para executar esse caso de uso são as seguintes:
 
 Este vídeo mostra como usar uma chave GPG para descriptografar dados.
 
->[!VIDEO](https://video.tv.adobe.com/v/41363?captions=por_br&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)

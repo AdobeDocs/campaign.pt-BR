@@ -26,18 +26,24 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1044'
-ht-degree: 68%
+source-wordcount: '1082'
+ht-degree: 66%
 ---
 # Criar uma página de destino{#creating-a-landing-page}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um aplicativo Web de página de aterrissagem no console do Adobe Campaign, carregar modelos do HTML, vincular campos de formulário a campos de banco de dados e publicar o conteúdo para poder salvar as informações fornecidas.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
 >Para os casos de uso mais comuns, crie suas landing pages na interface da Web do Campaign, onde você pode facilmente projetá-las e publicá-las. As landing pages criadas no console do cliente, conforme descrito nesta seção, oferecem mais configurações e abordam casos de uso mais avançados.
 >
->[Saiba mais sobre landing pages na interface da Web do Campaign](https://experienceleague.adobe.com/pt-br/docs/campaign-web/v8/landing-pages/get-started-lp){target="_blank"}
+>[Saiba mais sobre landing pages na interface da Web do Campaign](https://experienceleague.adobe.com/en/docs/campaign-web/v8/landing-pages/get-started-lp){target="_blank"}
 
 
 

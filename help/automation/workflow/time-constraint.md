@@ -17,12 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '117'
-ht-degree: 52%
+source-wordcount: '155'
+ht-degree: 40%
 ---
 # Restrição de tempo{#time-constraint}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como definir o período de uma atividade de Restrição de tempo e escolha se deseja reiniciar a tarefa fora dela para adiar a execução de uma tarefa ou abandoná-la.
+
+>[!ENDSHADEBOX]
 
 A atividade de **Restrição de tempo** permite adiar a execução de uma tarefa ou abandoná-la.
 

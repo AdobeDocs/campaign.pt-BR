@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '528'
-ht-degree: 73%
+source-wordcount: '564'
+ht-degree: 69%
 ---
 # Consultar a tabela de destinatários {#querying-recipient-table}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como escolher colunas de saída, classificar os resultados, combinar condições de filtragem e visualizar o resultado da consulta no Editor de consultas genéricas para que você possa recuperar os destinatários que atendem a várias condições.
+
+>[!ENDSHADEBOX]
 
 Neste exemplo, queremos recuperar os nomes e e-mails dos destinatários cujos domínios de e-mail são &quot;orange.co.uk&quot; e que não estão em Londres.
 

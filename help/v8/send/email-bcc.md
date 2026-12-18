@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '423'
 ht-degree: 1%
 ---
 # Enviar uma cópia de suas mensagens para um endereço CCo {#bcc}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como habilitar o email Cco em um modelo de entrega e siga as medidas de proteção para que você possa manter uma cópia dos emails enviados em um endereço CCO, onde um sistema externo possa processá-los e arquivá-los.
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!NOTE]
@@ -51,7 +57,7 @@ O destino do arquivamento é o endereço de email CCO de sua escolha, que perman
 
 >[!NOTE]
 >
->Como usuário do Managed Cloud Services, [contate a Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"} para informar o endereço de email CCO a ser usado para arquivamento.
+>Como usuário do Managed Cloud Services, [contate a Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"} para comunicar o endereço de email CCO a ser usado para arquivamento.
 
 ## Habilitar email Cco {#enable-bcc}
 

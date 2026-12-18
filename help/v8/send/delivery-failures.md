@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3478'
+source-wordcount: '3512'
 ht-degree: 53%
 ---
 # Entender as falhas de entrega {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como distinguir rejeições permanentes de rejeições temporárias, ler erros síncronos e assíncronos, gerenciar tentativas e solucionar problemas de entregas com falha para poder diagnosticar e resolver problemas comuns de falha de entrega.
+
+>[!ENDSHADEBOX]
 
 As rejeições são o resultado de uma tentativa de entrega e falha em que o ISP fornece avisos de falha. O processamento do tratamento de rejeição é uma parte essencial da higiene das listas. Depois que um determinado email é rejeitado várias vezes consecutivas, esse processo o sinaliza para supressão.
 
@@ -159,7 +165,7 @@ Quando uma mensagem estiver na fila do MTA por 3,5 dias e não for entregue, o t
 
 Uma mensagem pode expirar antes do fim de seu período de validade, quando a próxima tentativa cair após o tempo de expiração. O log de delivery mostra a falha da última tentativa de delivery.
 
-<!--For more on the validity period, see the [Adobe Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html?lang=pt-BR#defining-validity-period){target="_blank"}.-->
+<!--For more on the validity period, see the [Adobe Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html#defining-validity-period){target="_blank"}.-->
 
 
 ## Tipos de erro de email {#email-error-types}

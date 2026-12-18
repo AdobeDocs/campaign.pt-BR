@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '793'
-ht-degree: 83%
+source-wordcount: '834'
+ht-degree: 79%
 ---
 # Renderização da caixa de entrada{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar a renderização da Caixa de Entrada, entender os tokens Litmus e ler o relatório de renderização da Caixa de Entrada para que você possa verificar se a sua mensagem é exibida de maneira ideal em diversos clientes Web, emails da Web e dispositivos.
+
+>[!ENDSHADEBOX]
 
 ## Sobre renderização da caixa de entrada {#about-inbox-rendering}
 
