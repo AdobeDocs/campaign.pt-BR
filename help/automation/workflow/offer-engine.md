@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 80%
+source-wordcount: '213'
+ht-degree: 64%
 ---
 # Mecanismo de oferta{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como definir uma chamada para o mecanismo de oferta com o espaço de oferta, a data de contato e o número de ofertas a serem mantidas para poder enriquecer os dados da população de entrada com uma oferta calculada pelo mecanismo antes de uma entrega.
+
+>[!ENDSHADEBOX]
 
 A atividade **[!UICONTROL Offer engine]** permite definir uma chamada para o mecanismo de oferta antes de uma entrega.
 

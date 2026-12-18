@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
-ht-degree: 73%
+source-wordcount: '861'
+ht-degree: 69%
 ---
 # Aprovação local{#local-approval}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como configurar a atividade de aprovação Local para notificações de aprovação de público-alvo e relatórios de feedback de entrega e aprovar uma entrega de fluxo de trabalho, para que você possa configurar um processo de aprovação de destinatário antes que a entrega seja enviada.
+
+>[!ENDSHADEBOX]
 
 Quando integrado em um fluxo de trabalho de segmentação, a atividade **[!UICONTROL Local approval]** permite configurar um processo de aprovação de destinatário antes do envio da entrega.
 

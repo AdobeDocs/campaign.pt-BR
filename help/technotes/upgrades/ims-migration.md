@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1763'
+source-wordcount: '1794'
 ht-degree: 0%
 ---
 # Migração de operadores técnicos do Campaign para o Adobe Developer Console {#migrate-tech-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um projeto do Adobe Developer Console, adicionar a API do Adobe Campaign, selecionar perfis de produto e atualizar integrações de API de terceiros para reforçar a segurança e a autenticação.
+
+>[!ENDSHADEBOX]
 
 Como parte do esforço para reforçar a segurança e o processo de autenticação, a partir do Campaign v8.5, o processo de autenticação para o Campaign v8 está sendo aprimorado. Os operadores técnicos agora podem usar o [Adobe Identity Management System (IMS)](https://helpx.adobe.com/br/enterprise/using/identity.html){target="_blank"} para se conectar ao Campaign. Saiba mais sobre o novo processo de autenticação de servidor para servidor na [documentação do Adobe Developer Console](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/){target="_blank"}.
 

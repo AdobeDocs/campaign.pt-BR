@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 20%
+source-wordcount: '937'
+ht-degree: 19%
 ---
 # Postar mensagens no X (Twitter) com o Adobe Campaign {#post-tw-messages}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar e publicar uma publicação X, verificá-la com uma prova, enviar mensagens diretas aos seguidores e acessar dados de rastreamento para obter uma renderização exata em uma página de teste X privada antes de publicar.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign vem com um módulo de **Marketing Social** que permite interagir com seus clientes e clientes potenciais via X (anteriormente conhecido como Twitter).
 
@@ -54,9 +60,9 @@ Siga as etapas abaixo para postar uma mensagem em sua conta X:
 
 1. Seleção do público alvo principal
 
-   Selecione as contas para as quais deseja enviar publicações.
+   Select as contas para as quais você deseja enviar publicações.
 
-   ![Caixa de diálogo Selecionar destino na guia Destino principal com o destino de conta do Twitter e o botão Adicionar realçado](assets/tw-define-target.png)
+   ![Caixa de diálogo de destino do Select na guia Destino principal com o destino de conta do Twitter e o botão Adicionar realçado](assets/tw-define-target.png)
 
    1. Clique no link **[!UICONTROL To]**.
    1. Clique no botão **[!UICONTROL Add]**.
@@ -118,17 +124,17 @@ Para enviar mensagens diretas aos seus seguidores, siga as etapas abaixo:
 
 1. Seleção do público alvo principal
 
-   ![Selecione a caixa de diálogo de destino com o mapeamento de assinaturas do visitante e o botão Adicionar realçado para uma mensagem direta](assets/tw-dm-define-target.png)
+   ![Caixa de diálogo de destino do Select com mapeamento de assinaturas do visitante e o botão Adicionar destacado para mensagem direta](assets/tw-dm-define-target.png)
 
-   1. Selecione o link **[!UICONTROL To]** e o botão **[!UICONTROL Add]**.
+   1. Select o link **[!UICONTROL To]** e o botão **[!UICONTROL Add]**.
 
    1. Escolha um tipo de direcionamento
 
-      * Selecione **[!UICONTROL Twitter subscribers]** para enviar uma mensagem direta a todos os seus seguidores.
+      * Select **[!UICONTROL Twitter subscribers]** para enviar uma mensagem direta a todos os seus seguidores.
 
       * Selecione **[!UICONTROL Filter conditions]** para definir uma consulta e visualizar seu resultado. Saiba como criar um filtro em [Filtros avançados](../audiences/create-filters.md#advanced-filters).
 
-1. Selecione o público alvo da prova na guia **[!UICONTROL Target of the proofs]**: essa conta receberá a prova da sua mensagem direta.
+1. Select o público alvo da prova da guia **[!UICONTROL Target of the proofs]**: esta conta receberá a prova da sua mensagem direta.
 
    Conforme detalhado nas [etapas de configuração](../connect/ac-tw.md#tw-test-account), você deve criar uma conta X de teste privada dedicada ao envio de provas.
 

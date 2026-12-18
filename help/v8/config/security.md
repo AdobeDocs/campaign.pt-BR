@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3322'
+source-wordcount: '3354'
 ht-degree: 48%
 ---
 # Práticas recomendadas de segurança do Campaign {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar a lista de verificação de segurança, manipular a privacidade e o rastreamento e aplicar o gerenciamento de acesso e as diretrizes de codificação para alinhar sua configuração aos padrões seguros recomendados.
+
+>[!ENDSHADEBOX]
 
 Na Adobe, levamos a segurança da sua experiência digital muito a sério. As práticas de segurança estão profundamente enraizadas em nossos processos e ferramentas internos de desenvolvimento e operações de software e são rigorosamente seguidas por nossas equipes multifuncionais para evitar, detectar e responder a incidentes de maneira adequada.
 

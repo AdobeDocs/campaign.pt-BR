@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 83%
+source-wordcount: '314'
+ht-degree: 73%
 ---
 # Ciclo de vida do fluxo de trabalho {#workflow-life-cycle}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba o que significam os status Being edited, Started e Finished e como ler a exibição do fluxo de trabalho para identificar quais atividades foram executadas e quais estão em andamento.
+
+>[!ENDSHADEBOX]
 
 O ciclo do fluxo de trabalho tem três etapas principais.
 

@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '790'
-ht-degree: 65%
+source-wordcount: '831'
+ht-degree: 62%
 ---
 # Enriquecimento de email com campos de data personalizados{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como direcionar destinatários com uma atividade Split, adicionar campos de data personalizados com a atividade Enrichment e criar uma entrega de email para usá-los como datas de validade no email para uma oferta especial.
+
+>[!ENDSHADEBOX]
 
 Neste exemplo, queremos enviar um e-mail com campos de dados personalizados para os destinatários que celebram seus aniversários nesse mês. O e-mail incluirá um cupom válido por uma semana antes e depois de seus aniversários.
 

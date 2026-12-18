@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
+source-wordcount: '180'
 ht-degree: 0%
 ---
 # Interação com recursos personalizados {#interacting-with-custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar o endpoint customResources para expor recursos personalizados do Campaign em REST para poder integrar entidades personalizadas a endpoints externos e como executar criação, atualização ou exclusão.
+
+>[!ENDSHADEBOX]
 
 O ponto de extremidade **/customResources** permite expor os recursos personalizados do Campaign em REST. Com base nessa API, uma integração entre entidades personalizadas e endpoints externos está disponível.
 

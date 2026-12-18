@@ -15,12 +15,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '996'
-ht-degree: 76%
+source-wordcount: '1033'
+ht-degree: 73%
 ---
 # Criar uma pesquisa{#building-a-survey}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar uma pesquisa, adicionar campos e configurar controles de múltipla escolha e contêineres de perguntas para disponibilizar a pesquisa aos usuários e coletar e arquivar respostas no banco de dados.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

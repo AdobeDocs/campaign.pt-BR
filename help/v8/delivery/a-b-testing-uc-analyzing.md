@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
-ht-degree: 100%
+source-wordcount: '144'
+ht-degree: 72%
 ---
 # Teste A/B: analisar o resultado {#step-8--analyzing-the-result}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como verificar a quais recipients cada entrega de teste foi direcionada, ver se foi aberta e compará-la com a outra entrega para que você possa descobrir qual conteúdo é usado para a entrega final.
+
+>[!ENDSHADEBOX]
 
 Depois que as entregas de teste forem enviadas, será possível verificar a quais destinatários elas foram enviadas e se foram abertas ou não.
 

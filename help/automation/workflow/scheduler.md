@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 35%
+source-wordcount: '509'
+ht-degree: 33%
 ---
 # Scheduler {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como aplicar as práticas recomendadas do Agendador, como limitar a frequência para evitar desempenho degradado do sistema e congestionamento do banco de dados, e configurar a frequência de ativação e o período de validade da atividade do Agendador.
+
+>[!ENDSHADEBOX]
 
 O **Scheduler** é uma tarefa persistente que ativa a transição nos momentos especificados por seu cronograma.
 

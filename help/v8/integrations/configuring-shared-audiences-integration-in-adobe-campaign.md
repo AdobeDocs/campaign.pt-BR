@@ -39,13 +39,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 100%
+source-wordcount: '644'
+ht-degree: 94%
 ---
 # Configuração da integração de públicos-alvos compartilhados no Adobe Campaign{#configuring-shared-audiences-integration-in-adobe-campaign}
 
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como configurar as contas externas, a fonte de dados, o servidor de rastreamento de campanha e o serviço de ID de visitante para que você possa usar a integração para importar e exportar públicos ou segmentos.
+
+>[!ENDSHADEBOX]
 
 Depois do envio dessa solicitação, a Adobe continuará a provisionar a integração e entrará em contato para fornecer detalhes e informações para você finalizar a configuração:
 

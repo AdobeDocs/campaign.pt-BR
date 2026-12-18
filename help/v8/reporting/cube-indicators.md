@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1000'
-ht-degree: 24%
+source-wordcount: '1037'
+ht-degree: 23%
 ---
 # Criar um cubo{#create-a-cube}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como selecionar a tabela de trabalho, definir dimensões e criar indicadores para um cubo para poder exportar dados diretamente em um relatório ou inserir uma tabela dinâmica com base em um cubo.
+
+>[!ENDSHADEBOX]
 
 ## Espaço de trabalho do cubo {#cube-workspace}
 
@@ -96,7 +102,7 @@ Para criar um cubo, siga as etapas abaixo:
 
    ![Caixa de diálogo Novo cubo com as opções de fonte de fatos, o campo Esquema de fatos, um rótulo e o botão Salvar](assets/create-a-cube.png)
 
-1. Selecione o schema que contém os elementos que deseja explorar (também conhecido como &quot;schema de fatos&quot;). Neste exemplo, selecione a tabela padrão **Recipient**.
+1. Select o schema que contém os elementos que você deseja explorar (também conhecido como &quot;schema de fatos&quot;). Neste exemplo, selecione a tabela padrão **Recipient**.
 1. Clique em **[!UICONTROL Save]** para criar o cubo: ele é adicionado à lista de cubos. Agora você pode usar as guias para configurá-lo.
 
 1. Clique no link **[!UICONTROL Filter the source data...]** para aplicar os cálculos desse cubo aos dados no banco de dados.
@@ -129,7 +135,7 @@ No nosso exemplo, queremos exibir apenas anos, meses e dias. Observe que você n
 
 Você pode habilitar a compartimentalização para facilitar a leitura das informações e vincular os valores a uma [enumeração](../config/enumerations.md).
 
-Selecione a enumeração na lista suspensa. Observe que essa enumeração deve ser definida como **[!UICONTROL Reserved for binning]**.
+Select a enumeração na lista suspensa. Observe que essa enumeração deve ser definida como **[!UICONTROL Reserved for binning]**.
 
 ![Dimensão da cidade com Habilitar compartimentalização, vincular dinamicamente os valores a uma enumeração e Etiqueta dos outros valores](assets/cube-dimension-with-enum.png)
 

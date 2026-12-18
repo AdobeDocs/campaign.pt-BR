@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '97'
-ht-degree: 8%
+source-wordcount: '130'
+ht-degree: 6%
 ---
 # Criar filtros{#creating-filters}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um filtro predefinido para sua nova tabela de destinatários para que ela fique disponível na janela de seleção de destino com as mesmas funcionalidades que os segmentos para destinatários.
+
+>[!ENDSHADEBOX]
 
 Assim como a tabela de recipients integrada fornecida com o Adobe Campaign, a nova tabela de recipients pode receber um lote de filtros predefinidos.
 

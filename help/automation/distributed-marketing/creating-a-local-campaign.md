@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2232'
-ht-degree: 64%
+source-wordcount: '2272'
+ht-degree: 63%
 ---
 # Criar uma campanha local{#creating-a-local-campaign}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar um modelo de campanha local, criar o pacote de campanha e solicitar uma campanha para atender a uma necessidade de comunicação local usando um modelo de campanha configurado e configurado pela entidade central.
+
+>[!ENDSHADEBOX]
 
 Uma campanha local é uma instância criada a partir de um modelo referenciado da lista de **[!UICONTROL campaign packages]** com um **cronograma de execução específico**. Seu objetivo é atender a uma comunicação local usando um modelo de campanha que foi criado e configurado pela entidade central. Os principais estágios para a implementação de uma operação local são:
 

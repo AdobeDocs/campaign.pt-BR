@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1435'
-ht-degree: 58%
+source-wordcount: '1469'
+ht-degree: 57%
 ---
 # Casos de uso: formulários web{#use-cases-web-forms}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar um formulário de assinatura com aceitação dupla para evitar comunicações inadequadas e verificar se o destinatário se inscreveu intencionalmente e exibir opções diferentes dependendo dos valores selecionados.
+
+>[!ENDSHADEBOX]
 
 ## Criar um formulário de assinatura com aceitação dupla {#create-a-subscription--form-with-double-opt-in}
 

@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '704'
-ht-degree: 22%
+source-wordcount: '740'
+ht-degree: 21%
 ---
 # Criar e enviar emails
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar uma entrega de email com dados personalizados, um link rastreado e uma mirror page e, em seguida, testá-la e validá-la para poder enviar emails personalizados para a população do público-alvo.
+
+>[!ENDSHADEBOX]
 
 Com o Adobe Campaign, é possível criar entregas de email para enviar emails personalizados para a população do público-alvo. [Saiba mais](../send/send.md)
 
@@ -59,7 +65,7 @@ No exemplo a seguir, você aprenderá as etapas para criar um delivery de email 
 
    ![Lista de entregas na guia Campanhas com o nó Entregas e o botão Criar realçado](assets/delivery_step_1.png)
 
-1. **Selecione o modelo**
+1. **Select o modelo**
 
    Selecione um modelo da entrega e nomeie a entrega. Esse nome só será visível para os usuários do console do Adobe Campaign e não por seus destinatários, no entanto, esse título será exibido na lista de entregas. Clique em **[!UICONTROL Continue]**.
 
@@ -117,7 +123,7 @@ Saiba como criar um fluxo de trabalho para importar um conteúdo de email neste 
 >
 >* [Criar uma entrega](../start/create-message.md)
 >* [Criar e usar um modelo de email](create-templates.md)
->* [Selecione a audiência do seu email](../audiences/gs-audiences.md)
+>* [Select a audiência do seu email](../audiences/gs-audiences.md)
 >* [Validar uma entrega e enviar provas](preview-and-proof.md)
 >* [Configurar e enviar a entrega](configure-and-send.md)
 >* [Práticas recomendadas de entrega](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/delivery-best-practices.html?lang=pt-BR){target="_blank"}

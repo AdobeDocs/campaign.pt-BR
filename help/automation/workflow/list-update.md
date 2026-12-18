@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
-ht-degree: 84%
+source-wordcount: '573'
+ht-degree: 78%
 ---
 # Atualizar lista{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como armazenar uma população em uma lista de destinatários, criar a lista com um nome calculado e removê-la ou adicioná-la para poder controlar o conteúdo da lista em cada atualização.
+
+>[!ENDSHADEBOX]
 
 Uma atividade **List update** armazena a população especificada na transição em uma lista de destinatários.
 

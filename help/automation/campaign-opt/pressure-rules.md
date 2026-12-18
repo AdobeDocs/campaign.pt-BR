@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3612'
-ht-degree: 82%
+source-wordcount: '3647'
+ht-degree: 81%
 ---
 # Regras de pressão{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar uma regra de pressão, definir limites e pesos e definir o período para que você possa evitar o excesso de solicitações de população no banco de dados, também conhecido como fadiga da marca.
+
+>[!ENDSHADEBOX]
 
 A implementação do gerenciamento de regras de pressão permite evitar o excesso de solicitações de população no banco de dados, também conhecido como fadiga da marca. Para fazer isso, você pode definir um número máximo de mensagens por destinatário. Também permite implementar regras de arbitragem entre campanhas, para enviar a melhor mensagem para o público-alvo.
 
@@ -156,7 +162,7 @@ No exemplo a seguir, queremos vincular o peso das newsletters sobre música ao e
 1. Crie um novo campo para armazenar escores de propensão do destinatário. O campo, **@Music** neste caso, será enriquecido com respostas de pesquisas e questionários on-line, dados de rastreamento coletados, etc.
 1. Crie uma regra de tipologia para calcular o peso da mensagem com base nesse campo.
 
-   ![Selecione uma caixa de diálogo de expressão aberta a partir da fórmula Peso, com o campo Música selecionado nos campos disponíveis.](assets/campaign_opt_pressure_weight_sample.png)
+   ![Select uma caixa de diálogo de expressão aberta a partir da fórmula Peso, com o campo Música selecionado nos campos disponíveis.](assets/campaign_opt_pressure_weight_sample.png)
 
 1. Aplique esta regra a mensagens com os seguintes tópicos: newsletters, ofertas especiais etc. O peso dessas entregas e, portanto, o nível de prioridade, dependerão do escore de propensão de cada destinatário.
 
@@ -244,7 +250,7 @@ Para criar a regra, aplique as seguintes etapas:
 
    Clique no botão **[!UICONTROL Advanced parameters]** para definir a fórmula de cálculo.
 
-   ![Selecione uma caixa de diálogo de expressão aberta no campo Fórmula, com o campo Status selecionado.](assets/campaign_opt_pressure_sample_1_1.png)
+   ![Crie uma caixa de diálogo de expressão aberta no campo Fórmula, com o campo Status selecionado.](assets/campaign_opt_pressure_sample_1_1.png)
 
 1. Selecione a opção **[!UICONTROL Edit the formula using an expression]** e clique em **[!UICONTROL Next]**.
 

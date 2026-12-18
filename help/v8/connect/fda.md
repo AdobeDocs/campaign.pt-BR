@@ -5,6 +5,7 @@ feature: Federated Data Access
 role: Admin
 level: Beginner
 exl-id: 0259b3bd-9dc2-44f9-a426-c4af46b00a4e
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lM7a0NhOPSZsHW4X60S3-TTlnnuTMb1Ip30uRpBctEQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '734'
-ht-degree: 37%
+source-wordcount: '767'
+ht-degree: 35%
 ---
 # Federated Data Access (FDA){#gs-fda}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como conectar o Campaign a bancos de dados externos com o Conector FDA, aplicar práticas recomendadas e limitações e usar dados externos em fluxos de trabalho sem afetar os dados do Banco de Dados da Nuvem do Campaign.
+
+>[!ENDSHADEBOX]
 
 Use o conector FDA (Federated Data Access) para conectar o Campaign a um ou mais **bancos de dados externos** e processar as informações armazenadas neles sem afetar os dados do banco de dados da nuvem do Campaign. Em seguida, é possível acessar dados externos sem alterar a estrutura dos dados do Adobe Campaign.
 
@@ -41,7 +48,7 @@ Use o conector FDA (Federated Data Access) para conectar o Campaign a um ou mais
 >
 >* No contexto de uma [implantação corporativa (FFDA)](../../v8/architecture/enterprise-deployment.md), uma conta externa específica está disponível para gerenciar a comunicação entre o banco de dados local do Campaign e o banco de dados da nuvem do Snowflake. Esta conta externa foi configurada para você pela Adobe e **não deve** ser modificado.
 >
->* Como usuário do Managed Cloud Services, [contate a Adobe](../start/campaign-faq-comprehensive.md#support) para conectar o(s) banco(s) de dados externo(s) com o Campaign.
+>* Como usuário do Managed Cloud Services, [contate a Adobe](../start/campaign-faq-comprehensive.md#support) para conectar seu(s) banco(s) de dados externo(s) com o Campaign.
 
 
 ## Práticas recomendadas e limitações
@@ -86,8 +93,8 @@ Você também pode definir diretamente uma conexão com um banco de dados extern
 Por exemplo, na atividade **[!UICONTROL Query]**, é possível definir uma conexão temporária com um banco de dados externo da seguinte maneira:
 
 1. Abra a atividade e clique no link **[!UICONTROL Add data...]**
-1. Selecione as opções de **[!UICONTROL External data]**
-1. Selecione a opção **[!UICONTROL Locally defining the data source]**
+1. Select as opções **[!UICONTROL External data]**
+1. Select a opção **[!UICONTROL Locally defining the data source]**
 1. Selecione o mecanismo de banco de dados do Target na lista suspensa. Digite o nome do servidor e forneça os parâmetros de autenticação. Especifique também o nome do banco de dados externo.
 1. Selecione a tabela onde os dados estão armazenados. Você pode inserir o nome da tabela diretamente no campo correspondente ou clicar no ícone edição para acessar a lista das tabelas do banco de dados.
 1. Clique no botão **[!UICONTROL Add]** para definir um ou vários campos de reconciliação entre os dados do banco de dados externo e os do banco de dados do Adobe Campaign. Os ícones **[!UICONTROL Edit expression]** do **[!UICONTROL Remote field]** e **[!UICONTROL Local field]** fornecem acesso à lista de campos de cada uma das tabelas.

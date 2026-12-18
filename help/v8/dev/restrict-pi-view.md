@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '435'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # Restringir visualização de IP{#restricting-pii-view}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como aplicar o atributo accessibleIf aos campos de esquema e proteger as tabelas de log para ocultar as informações pessoais dos destinatários dos usuários de marketing e evitar o uso indevido dos dados.
+
+>[!ENDSHADEBOX]
 
 ## Visão geral {#overview}
 

@@ -5,6 +5,7 @@ feature: Analytics Integration, Reporting
 role: Admin, User
 level: Beginner
 exl-id: 11370fb6-e192-4626-944e-b80a7496e50d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/AdMAot4jNWYNIbQVxEYvvodsffQ-kc405Dk8D5FwHFk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1833'
-ht-degree: 45%
+source-wordcount: '1873'
+ht-degree: 44%
 ---
 # Trabalhar com o Campaign e o Adobe Analytics {#ac-aa}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um conjunto de relatórios, variáveis de conversão, eventos de sucesso e um conjunto de classificações no Adobe Analytics e, em seguida, configure a conta externa do Campaign para enviar indicadores e atributos de campanha de email para o Adobe Analytics.
+
+>[!ENDSHADEBOX]
 
 Você pode configurar o Adobe Analytics para integrar o Campaign e o Analytics.
 
@@ -315,7 +322,7 @@ O Adobe Campaign fornece templates do delivery personalizados que você pode usa
 1. Personalize o modelo para atender às suas necessidades e salve.
 1. Crie uma nova campanha e selecione o modelo **[!UICONTROL Re-marketing campaign]** na lista suspensa.
 1. Clique no link **[!UICONTROL Configure...]** para especificar o segmento e o modelo de entrega vinculados à campanha.
-1. Selecione a [conta externa](#external-account-ac) do Analytics e o segmento relacionado.
+1. Select a [conta externa](#external-account-ac) do Analytics e o segmento relacionado.
 1. Selecione o modelo de entrega a ser usado para essa campanha de re-marketing e clique em **[!UICONTROL Finish]** para fechar a janela.
 1. Clique em **[!UICONTROL OK]** para fechar a janela do Campaign.
 

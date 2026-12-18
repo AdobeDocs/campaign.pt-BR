@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
-ht-degree: 96%
+source-wordcount: '899'
+ht-degree: 93%
 ---
 # Práticas recomendadas para relatórios{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como analisar as necessidades de relatórios e otimizar o volume de dados, as consultas e o desempenho, para poder melhorar a criação, o uso e a durabilidade de um relatório.
+
+>[!ENDSHADEBOX]
 
 ## Analisar suas necessidades{#analyzing-needs}
 

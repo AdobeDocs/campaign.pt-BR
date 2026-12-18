@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1119'
-ht-degree: 45%
+source-wordcount: '1151'
+ht-degree: 44%
 ---
 # Criar uma oferta
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar uma oferta, definir seu período de qualificação e filtros, atribuir pesos para permitir que o mecanismo decida entre várias ofertas, defina seu conteúdo e visualize-o.
+
+>[!ENDSHADEBOX]
 
 Para criar uma oferta, siga as etapas abaixo:
 
@@ -70,7 +77,7 @@ Na guia **[!UICONTROL Eligibility]** da oferta, aplique filtros ao destino da of
 
 Para fazer isso, clique no link **[!UICONTROL Edit query]** e selecione o filtro que deseja aplicar.
 
-![Selecione o assistente de condições de filtragem de direcionamento, aberto a partir do link Editar consulta na guia Qualificação.](assets/offer_eligibility_create_003.png)
+![Assistente de condições de filtragem de direcionamento do Select, aberto a partir do link Editar consulta na guia Qualificação.](assets/offer_eligibility_create_003.png)
 
 Se os filtros predefinidos já tiverem sido criados, é possível selecioná-los na lista de filtros de usuário. [Saiba mais](interaction-predefined-filters.md)
 

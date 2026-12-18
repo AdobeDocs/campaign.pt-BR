@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
-ht-degree: 8%
+source-wordcount: '178'
+ht-degree: 6%
 ---
 # Atualizar agregado{#update-aggregate}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como selecionar o cubo e a agregação para atualizar, configurar uma atualização completa ou parcial e adicionar uma atividade do Agendador para poder configurar a frequência de atualizações de cálculo.
+
+>[!ENDSHADEBOX]
 
 As agregações definidas em [cubos](../../v8/reporting/gs-cubes.md) para fins de relatório podem ser atualizadas com uma atividade específica. Uma guia **[!UICONTROL Workflow]** está disponível ao configurar a agregação.
 

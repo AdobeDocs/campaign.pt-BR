@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 71%
+source-wordcount: '737'
+ht-degree: 68%
 ---
 # Definir o layout de formulários web{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar contêineres, posicionar campos em colunas e células e definir a posição de rótulos para que você possa combinar os campos de uma página e configurar seu layout.
+
+>[!ENDSHADEBOX]
 
 ## Criação de containers {#creating-containers}
 

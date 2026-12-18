@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '345'
+source-wordcount: '383'
 ht-degree: 2%
 ---
 # Mecanismo de preparo da API do Campaign
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um esquema personalizado, habilitar o mecanismo de preparo e atualizar a estrutura do banco de dados para melhorar o desempenho, redirecionando APIs de assimilação para o banco de dados local em uma implantação Corporativa (FFDA).
+
+>[!ENDSHADEBOX]
 
 No contexto de uma [implantação corporativa (FFDA)](enterprise-deployment.md), a geração de chamadas unitárias não é recomendada em relação a desempenhos (latência e simultaneidade). A menos que você esteja enviando um volume extremamente baixo, as operações em lote **devem** ser usadas. Para melhorar o desempenho, as APIs de assimilação são redirecionadas para o banco de dados local.
 

@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 89%
+source-wordcount: '419'
+ht-degree: 81%
 ---
 # Emails de entrada{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como inserir os parâmetros do servidor POP3, criar script do processamento de cada mensagem e definir um agendamento e uma expiração para poder baixar e processar mensagens de email de um servidor de email POP3.
+
+>[!ENDSHADEBOX]
 
 A atividade de **emails de entrada** permite baixar e processar mensagens de email de um servidor de email POP3.
 

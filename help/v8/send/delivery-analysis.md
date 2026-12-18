@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '748'
-ht-degree: 48%
+source-wordcount: '779'
+ht-degree: 46%
 ---
 # Análise de entrega {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como iniciar a análise de entrega, ler seus resultados e definir as configurações de análise e os modos de aprovação para que você possa iniciar ou cancelar a análise sem riscos.
+
+>[!ENDSHADEBOX]
 
 A análise é a etapa de preparação do delivery. Ele pode ser iniciado assim que o público-alvo for definido e o conteúdo da mensagem estiver pronto e testado. Durante a análise de delivery, a população do target é calculada e o conteúdo do delivery é preparado. Uma vez concluído, a entrega estará pronta para ser enviada.
 
@@ -39,7 +46,7 @@ A análise é a etapa de preparação do delivery. Ele pode ser iniciado assim q
 Para preparar o delivery, verifique se o conteúdo e o target do delivery foram definidos e siga as etapas abaixo:
 
 1. Nas janelas de entrega, clique no botão **[!UICONTROL Send]**.
-1. Selecione **[!UICONTROL Deliver as soon as possible]** para executar o cálculo de público-alvo e a preparação de conteúdo para um envio imediato. Você também pode adiar o delivery para uma data posterior ou obter uma estimativa da população sem preparar o conteúdo.
+1. Select **[!UICONTROL Deliver as soon as possible]** para realizar o cálculo de público-alvo e a preparação de conteúdo para um envio imediato. Você também pode adiar o delivery para uma data posterior ou obter uma estimativa da população sem preparar o conteúdo.
 
    ![Enviar para a caixa de diálogo principal do destino de entrega com a opção Entregar assim que possível selecionada, além do botão Analisar](assets/delivery-analysis-start.png)
 

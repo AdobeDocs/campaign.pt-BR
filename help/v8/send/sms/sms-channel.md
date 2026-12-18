@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7b0f2882114b0d5c88e438af5018a962deeb141
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1354'
-ht-degree: 22%
+source-wordcount: '1389'
+ht-degree: 21%
 ---
 # Características do canal de SMS {#sms-channel}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba o que são SMS MT, MO e SR, quais informações um SMS transporta e como a codificação de texto e o SMS multiparte funcionam para que você possa solucionar erros diferenciando confirmações do SR.
+
+>[!ENDSHADEBOX]
 
 ## Tipos de SMS {#sms-types}
 

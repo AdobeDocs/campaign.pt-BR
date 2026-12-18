@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 30%
+source-wordcount: '1456'
+ht-degree: 29%
 ---
 # Quarentena {#quarantine-management}
+
+>[!BEGINSHADEBOX]
+
+**Na página:** saiba como a quarentena difere da inclui na lista de bloqueios, por que um email, telefone ou dispositivo está em quarentena e como acessar e remover endereços em quarentena para evitar que você seja adicionado à pesquisa por provedores de acesso à Internet.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign gerencia uma lista de endereços em quarentena para canais online (email, SMS, notificação por push). Alguns provedores de acesso à Internet consideram automaticamente emails como spam se a taxa de endereços inválidos for muito alta. A quarentena, portanto, evita que você seja adicionado ao arquivo por esses provedores. Além disso, a quarentena ajuda a reduzir os custos de envio de SMS, excluindo números de telefone incorretos das entregas.
 

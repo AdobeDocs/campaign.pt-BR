@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 58%
+source-wordcount: '919'
+ht-degree: 56%
 ---
 # Usar dados de fluxo de trabalho{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como exibir e analisar a tabela de trabalho temporária do fluxo de trabalho, usar campos targetData em uma entrega e atualizar listas e o banco de dados para poder personalizar mensagens com dados de fluxo de trabalho.
+
+>[!ENDSHADEBOX]
 
 Você pode usar atividades de workflow para executar várias tarefas. Encontre abaixo exemplos de uso para atualizar o banco de dados criando listas, gerenciar assinaturas, enviar mensagens por meio de um fluxo de trabalho ou enriquecer seus deliveries e seus públicos.
 

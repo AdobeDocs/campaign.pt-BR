@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1161'
+source-wordcount: '1201'
 ht-degree: 1%
 ---
 # Atualizar perfis do Adobe Experience Platform a partir de páginas de aterrissagem do Adobe Campaign {#ac-aep-lp}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como configurar uma conexão OAuth, uma conexão HTTP API Source, opções de autenticação, códigos JavaScript e fluxo de trabalho da página de aterrissagem para sincronizar facilmente os dados do perfil entre as páginas de aterrissagem e o Adobe Experience Platform.
+
+>[!ENDSHADEBOX]
 
 A integração entre o Adobe Campaign e o Adobe Experience Platform permite sincronizar facilmente os dados do perfil entre as páginas de aterrissagem do Adobe Campaign e o Adobe Experience Platform. Com essa integração, você pode:
 

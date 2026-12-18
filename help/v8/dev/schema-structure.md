@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1524'
-ht-degree: 11%
+source-wordcount: '1558'
+ht-degree: 10%
 ---
 # Estrutura de esquema{#schema-structure}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como descrever elementos e atributos, definir tipos de dados, rótulos e valores padrão, e usar enumerações para fornecer listas suspensas para dados consistentes e de entrada mais fáceis.
+
+>[!ENDSHADEBOX]
 
 A estrutura básica de um `<srcschema>` é a seguinte:
 

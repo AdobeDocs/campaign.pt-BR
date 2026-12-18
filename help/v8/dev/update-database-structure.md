@@ -5,6 +5,7 @@ feature: Configuration
 role: Developer
 level: Intermediate, Experienced
 exl-id: fc64f3ca-67f1-47b7-b154-9c9dd044192c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/1UBvvvkN-05BqOe4aOMpYFtKEMp0Yf-q9ECtbtmHzb0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '153'
+source-wordcount: '184'
 ht-degree: 0%
 ---
 # Atualizar a estrutura do banco de dados {#updating-the-database-structure}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como iniciar o assistente de atualização de Banco de Dados, revisar o script de atualização SQL e iniciar a atualização para poder aplicar as modificações feitas aos esquemas.
+
+>[!ENDSHADEBOX]
 
 Para aplicar as modificações feitas nos esquemas, inicie o assistente de atualização do banco de dados. Este assistente pode ser acessado via **[!UICONTROL Tools > Advanced > Update database structure]**. Ele verifica se a estrutura física do banco de dados corresponde à sua descrição lógica e executa os scripts de atualização SQL.
 

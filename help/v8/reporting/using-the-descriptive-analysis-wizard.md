@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1578'
-ht-degree: 100%
+source-wordcount: '1611'
+ht-degree: 97%
 ---
 # Crie seu primeiro relatório de análise descritiva {#using-the-descriptive-analysis-wizard}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como iniciar o assistente de análise descritiva, definir um filtro para produzir estatísticas sobre parte dos dados e configurar os modelos de distribuição qualitativa e quantitativa.
+
+>[!ENDSHADEBOX]
 
 Para criar um relatório de análise descritiva, use o assistente dedicado. A configuração depende dos dados a serem analisados e da renderização desejada.
 

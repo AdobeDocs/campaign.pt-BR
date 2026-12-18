@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '292'
-ht-degree: 79%
+source-wordcount: '333'
+ht-degree: 69%
 ---
 # Entrega recorrente{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como configurar a atividade de entrega recorrente a partir de um modelo de entrega, entenda que ela cria uma nova instância de entrega sempre que é executada e cancele a campanha ou interrompa o fluxo de trabalho para evitar que mais instâncias sejam criadas.
+
+>[!ENDSHADEBOX]
 
 Uma atividade **[!UICONTROL Recurring delivery]** permite configurar uma ocorrência de modelo de entrega específico para uma campanha.
 

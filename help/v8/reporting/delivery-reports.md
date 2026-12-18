@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1071'
-ht-degree: 55%
+source-wordcount: '1106'
+ht-degree: 54%
 ---
 # Relatórios de entrega {#delivery-reports}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como acessar relatórios de entrega da visão geral de entrega e ler os indicadores de Rastreamento, Resumo da entrega, Cliques ativos e relatórios de Estatísticas de rastreamento para poder acompanhar a execução de entregas.
+
+>[!ENDSHADEBOX]
 
 Você pode acompanhar a execução de entregas por meio de vários relatórios acessíveis a partir da visão geral de entrega.
 

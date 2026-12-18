@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 66%
+source-wordcount: '1172'
+ht-degree: 65%
 ---
 # Publicar, rastrear e usar dados coletados{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar o painel de pesquisa, acompanhar respostas em logs e relatórios e exportar respostas para poder processá-las posteriormente e recuperar os dados coletados em um fluxo de trabalho de direcionamento.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

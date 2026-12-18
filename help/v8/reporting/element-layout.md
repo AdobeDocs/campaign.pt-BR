@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '458'
-ht-degree: 100%
+source-wordcount: '497'
+ht-degree: 92%
 ---
 # Layout do elemento{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como definir as opções de cada página, adicionar um cabeçalho e um rodapé e usar a subguia Texts para centralizar os textos usados no relatório e gerenciar sua tradução.
+
+>[!ENDSHADEBOX]
 
 Além dos diversos gráficos detalhados [aqui](creating-a-chart.md#chart-types-and-variants), é possível adaptar a exibição e adicionar elementos à(s) página(s) do relatório.
 

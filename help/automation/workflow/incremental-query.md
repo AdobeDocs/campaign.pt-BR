@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '409'
-ht-degree: 86%
+source-wordcount: '443'
+ht-degree: 80%
 ---
 # Consulta incremental{#incremental-query}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como agendar uma consulta incremental e definir seu histórico em dias para poder selecionar periodicamente um público-alvo com base em um critério, enquanto exclui as pessoas já direcionadas.
+
+>[!ENDSHADEBOX]
 
 Uma consulta incremental permite selecionar periodicamente um target com base em um critério, enquanto exclui as pessoas já alvos desse critério.
 

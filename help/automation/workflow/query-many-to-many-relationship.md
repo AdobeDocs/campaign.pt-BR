@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '541'
-ht-degree: 73%
+source-wordcount: '583'
+ht-degree: 68%
 ---
 # Consultar usando uma relação muitos-para-muitos {#querying-using-a-many-to-many-relationship}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como filtrar em um elemento de coleção com operador não existe, alterar nomes para maiúsculas e adicionar um campo calculado para extrair perfis sem log de rastreamento por um período definido.
+
+>[!ENDSHADEBOX]
 
 Neste exemplo, queremos recuperar destinatários não foram contatados durante os últimos 7 dias. Esta consulta aborda todas as entregas.
 

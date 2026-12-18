@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '329'
-ht-degree: 74%
+source-wordcount: '367'
+ht-degree: 66%
 ---
 # Consultar usando gerenciamento de agrupamento {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como abrir o editor de consulta genérico, selecionar colunas de saída com uma contagem de chaves primárias e aplicar Group by + Having para agrupar dados e selecionar o que foi agrupado.
+
+>[!ENDSHADEBOX]
 
 Neste exemplo, devemos executar uma consulta para localizar todos os domínios de e-mail selecionados mais de 30 vezes durante as entregas anteriores.
 

@@ -18,12 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '563'
-ht-degree: 70%
+source-wordcount: '600'
+ht-degree: 66%
 ---
 # Publicar o pacote de campanha{#publishing-the-campaign-package}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como atribuir um revisor, adicionar outros revisores, definir a linha do tempo de aprovação com lembretes e aprová-los por meio do Console do Cliente, para que você possa publicar campanhas que deseja oferecer às entidades locais.
+
+>[!ENDSHADEBOX]
 
 Operadores de entidades centrais publicam campanhas que desejam oferecer às entidades locais na **[!UICONTROL list of campaign packages]**.
 

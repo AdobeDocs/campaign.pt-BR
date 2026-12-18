@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
-ht-degree: 100%
+source-wordcount: '549'
+ht-degree: 93%
 ---
 # Usar o contexto em seus relatórios{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como filtrar dados diretamente em tabelas e gráficos e usar dados do contexto do relatório para poder selecionar os dados a serem exibidos em um relatório sem usar outra consulta antecipadamente.
+
+>[!ENDSHADEBOX]
 
 Quando quiser representar dados na forma de **[!UICONTROL tables]** ou **[!UICONTROL charts]**, eles poderão ser obtidos a partir de duas fontes: uma nova consulta (consulte [Definir um filtro direto sobre os dados](#defining-a-direct-filter-on-data)) ou o contexto do relatório (consulte [Usar dados de contexto](#using-context-data)).
 

@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2989'
-ht-degree: 64%
+source-wordcount: '3032'
+ht-degree: 63%
 ---
 # Ofertas em um canal de entrada{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como apresentar uma oferta a um visitante anônimo e alternar para um ambiente anônimo para contatos não identificados, de modo que você possa exibir ofertas genéricas para navegadores anônimos e ofertas personalizadas para clientes assim que eles fizerem logon.
+
+>[!ENDSHADEBOX]
 
 ## Apresentação de uma oferta a um visitante anônimo {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -77,7 +81,7 @@ Siga o procedimento detalhado em [Criar um ambiente de oferta](https://experienc
    * URL da imagem,
    * URL de destino
 
-   ![Selecione uma caixa de diálogo de expressão com o campo Título escolhido como um campo de conteúdo de oferta do espaço de oferta](assets/offer_inbound_anonymous_example_030.png)
+   ![Select uma caixa de diálogo de expressão com o campo Título escolhido como um campo de conteúdo de oferta do espaço de oferta](assets/offer_inbound_anonymous_example_030.png)
 
 1. Edite a função de renderização HTML, por exemplo:
 

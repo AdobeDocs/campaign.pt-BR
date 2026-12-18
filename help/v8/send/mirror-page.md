@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '482'
-ht-degree: 50%
+source-wordcount: '525'
+ht-degree: 46%
 ---
 # Link para a mirror page {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como adicionar um link à mirror page, gerenciar sua geração e verificá-la para um destinatário, para que você possa permitir que os usuários vejam seu email online se tiverem problemas de renderização ou imagens corrompidas em sua caixa de entrada.
+
+>[!ENDSHADEBOX]
 
 ## Sobre a mirror page {#about-mirror-page}
 
@@ -81,7 +87,7 @@ Para acessar essa mirror page:
 
 1. Depois que a entrega for enviada, abra-a e navegue até a guia **[!UICONTROL Delivery]**.
 
-1. Selecione um destinatário e clique no link **[!UICONTROL Display the mirror page for this message...]**.
+1. Select um recipient e clique no link **[!UICONTROL Display the mirror page for this message...]**.
 
    ![Logs de entrega com um log selecionado e a opção Exibir a mirror page deste link de mensagem na parte inferior esquerda](assets/mirror-page-display.png){width="800"}
 

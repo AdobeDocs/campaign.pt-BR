@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
-ht-degree: 69%
+source-wordcount: '600'
+ht-degree: 65%
 ---
 # Gerenciamento de conteúdo{#content-management}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como selecionar conteúdo, atualizar seu assunto ou conteúdo XML e salvá-lo ou gerá-lo para poder criar e manipular conteúdo e gerar arquivos com base nesse conteúdo.
+
+>[!ENDSHADEBOX]
 
 Uma atividade de **Gerenciamento de conteúdo** permite criar e manipular um conteúdo e gerar arquivos com base nesse conteúdo. Esse conteúdo pode ser entregue por meio de uma atividade de &#39;Delivery&#39;.
 

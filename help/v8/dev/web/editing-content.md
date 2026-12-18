@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1581'
-ht-degree: 79%
+source-wordcount: '1612'
+ht-degree: 77%
 ---
 # Editar conteúdo{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como definir condições de visibilidade, vincular campos de formulário a campos de banco de dados e adicionar ações e links para exibir elementos da página dependendo de uma condição.
+
+>[!ENDSHADEBOX]
 
 ## Definição de uma condição de visibilidade {#defining-a-visibility-condition}
 

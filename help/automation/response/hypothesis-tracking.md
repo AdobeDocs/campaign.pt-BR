@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '534'
-ht-degree: 85%
+source-wordcount: '569'
+ht-degree: 80%
 ---
 # Rastreamento de hipótese{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como ler os indicadores de uma hipótese, exibir as reações do destinatário e abrir o relatório da Hipótese para poder exibir os resultados da hipótese executada em campanhas e entregas.
+
+>[!ENDSHADEBOX]
 
 O resultado dos cálculos da hipótese está disponível em vários níveis da plataforma Adobe Campaign: indicadores calculados pela hipótese e as reações da população de destino são visíveis por meio da hipótese real, assim como nos relatórios disponíveis por campanhas e entregas.
 

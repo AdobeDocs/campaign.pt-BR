@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1850'
-ht-degree: 62%
+source-wordcount: '1882'
+ht-degree: 61%
 ---
 # Selecionar o público-alvo das campanhas {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como enviar para um grupo, criar a audiência em um fluxo de trabalho de campanha e adicionar um grupo de controle para que você possa monitorar o comportamento dos destinatários após a entrega da mensagem.
+
+>[!ENDSHADEBOX]
 
 Em uma campanha de marketing, para cada entrega, é possível definir:
 
@@ -230,7 +236,7 @@ Por padrão, a configuração do grupo de controle definida no nível da campanh
 1. Edite a entrega relacionada e clique no link **[!UICONTROL To]**.
 1. Clique na guia **[!UICONTROL Control group]** e selecione **[!UICONTROL Enable and edit control group configuration]**.
 
-   ![Caixa de diálogo Selecionar destino, guia Grupo de controle, com Habilitar e editar configuração de grupo de controle selecionada e o link Editar](assets/enable-control-group-for-a-delivery.png)
+   ![Caixa de diálogo de destino do Select, guia Grupo de controle, com Habilitar e editar configuração de grupo de controle selecionada e o link Editar](assets/enable-control-group-for-a-delivery.png)
 
 1. Clique em **[!UICONTROL Edit...]** para configurar o grupo de controle.
 

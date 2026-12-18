@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '720'
 ht-degree: 2%
 ---
 # Gerenciamento de chaves e unicidade {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar o fluxo de trabalho de alertas de Unicidade, ler a tabela Unicidade de Auditoria e aplicar as medidas de proteção de entrega, atualização de dados e consulta para reduzir o risco de inserir chaves duplicadas em uma implantação Corporativa (FFDA).
+
+>[!ENDSHADEBOX]
 
 No contexto de uma [implantação corporativa (FFDA)](enterprise-deployment.md), a chave primária é um Identificador exclusivo universal (UUID), que é uma cadeia de caracteres. Para criar esta UUID, o elemento principal do esquema deve conter os atributos **autouuid** e **autopk** definidos como **true**.
 

@@ -33,12 +33,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1158'
-ht-degree: 46%
+source-wordcount: '1192'
+ht-degree: 45%
 ---
 # Criar e enviar notificações por push{#push-notifications-create}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar notificações por push do iOS e do Android a partir de modelos de entrega e inserir valores de variável do aplicativo para que você possa definir o comportamento da notificação e, em seguida, testar, enviar e monitorar suas entregas.
+
+>[!ENDSHADEBOX]
 
 Os deliveries por aplicativos móveis permitem enviar notificações para dispositivos iOS e Android.
 
@@ -76,9 +82,9 @@ Para enviar notificações em dispositivos iOS, siga estas etapas:
 
 1. Para definir o target da notificação, clique no link **[!UICONTROL To]** e, em seguida, clique em **[!UICONTROL Add]**.
 
-   ![Selecione a caixa de diálogo de destino com o mapeamento de aplicativos do assinante e o botão Adicionar na população do destino de entrega](assets/push_ios_2.png)
+   ![Caixa de diálogo de destino do Select com mapeamento de aplicativos do assinante e o botão Adicionar na população do destino de entrega](assets/push_ios_2.png)
 
-1. Selecione **[!UICONTROL Subscribers of an iOS mobile application (iPhone, iPad)]**, o serviço relevante para o aplicativo móvel e a versão iOS do aplicativo.
+1. Select **[!UICONTROL Subscribers of an iOS mobile application (iPhone, iPad)]**, selecione o serviço relevante para seu aplicativo móvel e selecione a versão iOS do aplicativo.
 
    ![Etapa de Tipo de Destino com Assinantes de um aplicativo iOS para dispositivos móveis (iPhone, iPad) selecionada](assets/push_ios_3.png)
 
@@ -169,7 +175,7 @@ Para enviar notificações em dispositivos Android, siga estas etapas:
 
 1. Para definir o target da notificação, clique no link **[!UICONTROL To]** e, em seguida, clique em **[!UICONTROL Add]**.
 
-   ![Selecione a caixa de diálogo de destino com o mapeamento de aplicativos do assinante e o botão Adicionar para a entrega do Android](assets/push-android-select-target.png)
+   ![Caixa de diálogo de destino do Select com mapeamento de aplicativos do assinante e o botão Adicionar para entrega do Android](assets/push-android-select-target.png)
 
 1. Selecione **[!UICONTROL Subscribers of an Android mobile application]**, escolha o serviço relevante para seu aplicativo móvel (Neotrips, neste caso) e selecione a versão Android do aplicativo.
 

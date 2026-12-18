@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '577'
-ht-degree: 100%
+source-wordcount: '606'
+ht-degree: 95%
 ---
 # Instruções de pré-processamento {#pre-processing-instructions}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar as instruções de inclusão, valor e para cada pré-processamento no conteúdo de entrega para poder criar scripts da URL do email rastreado.
+
+>[!ENDSHADEBOX]
 
 Você pode usar uma sintaxe específica no conteúdo da entrega para adicionar instruções e criar scripts para o URL do email rastreado. As instruções &lt;%@ não estão em JavaScript: essa sintaxe é específica do Adobe Campaign.
 

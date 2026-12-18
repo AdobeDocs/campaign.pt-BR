@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
-ht-degree: 42%
+source-wordcount: '308'
+ht-degree: 37%
 ---
 # Monitorar campanhas de marketing {#monitor-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como usar a guia Rastreamento e a lista de entregas para poder exibir todos os trabalhos e seus status e acessar indicadores-chave, como status e número de destinatários direcionados.
+
+>[!ENDSHADEBOX]
 
 ## Rastrear uma campanha {#tracking-a-campaign}
 

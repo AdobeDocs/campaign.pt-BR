@@ -17,15 +17,19 @@ feature_v2:
 subfeature_v2:
   - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
     internal-label: Triggers
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '373'
-ht-degree: 100%
+source-wordcount: '412'
+ht-degree: 90%
 ---
 
 # Opção de pipeline NmsPipeline_Config {#nmspipeline_config}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como configurar a opção NmsPipeline_Config com nomes de acionador ou um curinga e atribuir um parâmetro de consumidor exclusivo a cada ambiente para que você possa entregar uma cópia da mensagem para cada instância.
+
+>[!ENDSHADEBOX]
 
 Quando a autenticação funcionar, [!DNL pipelined] poderá recuperar os eventos e processá-los. Somente os acionadores configurados no Adobe Campaign são processados, os demais são ignorados. O acionador deve ter sido gerado pelo Analytics e enviado previamente para o pipeline.
 A opção também pode ser configurada com um curinga para capturar todos os acionadores independentemente do nome.

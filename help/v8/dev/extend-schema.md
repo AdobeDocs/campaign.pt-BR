@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '386'
 ht-degree: 1%
 ---
 # Estender um esquema{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um esquema de extensão, atualizar a estrutura do banco de dados e adaptar o formulário de entrada para poder personalizar o modelo de dados do Campaign de acordo com as necessidades da implementação.
+
+>[!ENDSHADEBOX]
 
 Como usuário técnico, você pode personalizar o modelo de dados do Campaign para atender às necessidades da sua implementação: adicionar elementos a um esquema existente, modificar um elemento em um esquema ou excluir elementos.
 

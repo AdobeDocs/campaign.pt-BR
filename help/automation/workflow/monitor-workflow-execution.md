@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2288'
-ht-degree: 80%
+source-wordcount: '2314'
+ht-degree: 79%
 ---
 # Monitorar a execução do fluxo de trabalho {#monitoring-workflow-execution}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como exibir progresso, ler logs, manipular erros, impedir execuções simultâneas e excluir dados obsoletos para evitar o crescimento exponencial do banco de dados.
+
+>[!ENDSHADEBOX]
 
 Esta seção apresenta informações sobre como monitorar a execução de fluxos de trabalho.
 

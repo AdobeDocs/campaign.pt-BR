@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '348'
 ht-degree: 0%
 ---
 # Monitorar e rastrear um SMS
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como ler as guias Resumo, Entrega, Exclusões, Rastreamento e Auditoria do painel de entrega de SMS e entender as falhas de SMS para que você possa descobrir o que acontece após o envio da entrega.
+
+>[!ENDSHADEBOX]
 
 É importante monitorar o delivery de SMS para garantir que suas campanhas de marketing sejam eficientes.
 

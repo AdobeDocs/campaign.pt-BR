@@ -27,14 +27,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1915'
-ht-degree: 78%
+source-wordcount: '1954'
+ht-degree: 77%
 ---
 # Consulta{#query}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar uma consulta que selecione um destino, adicionar dados a ele e aplicar práticas recomendadas para associações e índices para limitar a carga de trabalho no banco de dados e melhorar a experiência do usuário.
+
+>[!ENDSHADEBOX]
 
 ## Criar uma consulta {#creating-a-query}
 
@@ -97,7 +101,7 @@ Para adicionar dados do banco de dados do Adobe Campaign:
 
 1. Selecione o tipo de dados que deseja adicionar. Estes podem ser dados pertencentes à dimensão do filtro ou dados armazenados em tabelas vinculadas.
 
-   ![Selecione campos para adicionar etapa com Dados da dimensão de filtro selecionados e Dados vinculados à dimensão de filtro.](assets/query_add_columns.png){width="70%" align="center" zoomable="yes"}
+   ![Campos Select para adicionar etapa com Dados da dimensão do filtro selecionados e Dados vinculados à dimensão do filtro.](assets/query_add_columns.png){width="70%" align="center" zoomable="yes"}
 
 1. Se os dados pertencerem à dimensão de filtro da consulta, basta selecioná-la na lista de campos disponíveis para exibi-la nas colunas de output.
 
@@ -115,7 +119,7 @@ Para adicionar uma coleção de informações vinculadas a uma população direc
 1. Na primeira etapa do assistente, selecione a opção **[!UICONTROL Data linked to the filtering dimension]**:
 1. Selecione a tabela que contém as informações que você deseja coletar e clique em **[!UICONTROL Next]**.
 
-   ![Selecione campos para adicionar uma etapa com dados vinculados à dimensão do filtro selecionada e uma árvore de tabelas vinculadas.](assets/wf_add_data_linked_table.png){width="70%" align="center" zoomable="yes"}
+   ![Campos Select para adicionar etapa com Dados vinculados à dimensão do filtro selecionado e uma árvore de tabelas vinculadas.](assets/wf_add_data_linked_table.png){width="70%" align="center" zoomable="yes"}
 
 1. Se necessário, especifique o número de elementos da coleção que você deseja manter ao selecionar um dos valores no campo **[!UICONTROL Data collected]**. Por padrão, todas as linhas da coleção são recuperadas e filtradas de acordo com as condições especificadas na etapa a seguir.
 

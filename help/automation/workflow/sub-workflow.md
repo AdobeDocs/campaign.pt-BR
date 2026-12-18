@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '507'
-ht-degree: 84%
+source-wordcount: '546'
+ht-degree: 78%
 ---
 # Subfluxo de trabalho{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar um subfluxo de trabalho com atividades Jump, chamá-lo de um fluxo de trabalho primário e revisar o que acontece com ele depois de executado, para que você possa usar fluxos de trabalho complexos usando uma interface simplificada.
+
+>[!ENDSHADEBOX]
 
 A atividade **[!UICONTROL Sub-workflow]** permite acionar a execução de outro fluxo de trabalho e recuperar o resultado. Essa atividade permite usar fluxos de trabalho complexos ao usar uma interface simplificada.
 

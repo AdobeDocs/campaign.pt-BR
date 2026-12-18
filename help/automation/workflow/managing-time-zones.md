@@ -29,12 +29,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 93%
+source-wordcount: '320'
+ht-degree: 83%
 ---
 # Gerenciar fusos horários{#managing-time-zones}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como escolher o fuso horário de atividades agendadas e substituí-lo por uma atividade específica, como importação de dados, para vincular datas aos seus fusos horários corretos.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign permite a gestão do intervalo entre vários países relacionados à mesma instância. A configuração aplicada é aplicada durante a criação da instância.
 

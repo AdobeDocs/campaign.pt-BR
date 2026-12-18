@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '849'
+source-wordcount: '891'
 ht-degree: 2%
 ---
 # Replicação de dados {#wf-data-replication}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como os modos de replicação, as políticas e os fluxos de trabalho técnicos funcionam para manter o banco de dados local e o banco de dados na nuvem do Campaign sincronizados em uma implantação corporativa (FFDA), como forçar a replicação de dados em seus fluxos de trabalho e como as filas de replicação reduzem os problemas de desempenho.
+
+>[!ENDSHADEBOX]
 
 ## Princípio
 

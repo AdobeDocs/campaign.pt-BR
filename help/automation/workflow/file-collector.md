@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '559'
-ht-degree: 93%
+source-wordcount: '599'
+ht-degree: 87%
 ---
 # File collector{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como configurar a atividade File collector, manipular erros e processar arquivos sequencialmente em um loop, para que você possa monitorar a chegada de arquivos em um diretório e ativar uma transição para cada arquivo recebido.
+
+>[!ENDSHADEBOX]
 
 O **File collector** monitora a chegada de um ou mais arquivos em um diretório e ativa sua transição para cada arquivo recebido. Para cada evento, uma variável **[!UICONTROL filename]** contém o nome completo do arquivo recebido. Os arquivos coletados são movidos para outro diretório para fins de arquivamento e para garantir que eles sejam contados apenas uma vez.
 

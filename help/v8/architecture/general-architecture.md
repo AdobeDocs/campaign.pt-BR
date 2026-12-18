@@ -50,12 +50,18 @@ topic_v2:
     internal-label: Personalization
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1220'
 ht-degree: 7%
 ---
 # Arquitetura geral{#general-architecture}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba o que o Ambiente de cliente personalizado, o Ambiente de desenvolvimento e os Contêineres de banco de dados fazem e quais processos de servidor executam o Campaign para que você possa ver como a arquitetura distribuída fornece escalabilidade linear do sistema de milhares de mensagens para milhões.
+
+>[!ENDSHADEBOX]
 
 A implantação típica da solução Adobe Campaign consiste nos seguintes componentes:
 

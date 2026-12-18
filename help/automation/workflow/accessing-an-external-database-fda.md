@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
-ht-degree: 80%
+source-wordcount: '142'
+ht-degree: 59%
 ---
 # Acessar um banco de dados externo (FDA){#accessing-an-external-database-fda}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar a opção Federated Data Access para processar informações armazenadas em um ou mais bancos de dados externos e quais atividades interagem com esses dados, sem alterar a estrutura dos dados do Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign oferece a opção Federated Data Access (FDA) para processar informações armazenadas em um ou mais bancos de dados externos: é possível acessá-los sem alterar a estrutura dos dados do Adobe Campaign.
 

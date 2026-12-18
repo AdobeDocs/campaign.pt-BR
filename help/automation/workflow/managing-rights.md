@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
-ht-degree: 95%
+source-wordcount: '369'
+ht-degree: 84%
 ---
 # Gerenciar permissões de fluxo de trabalho{#managing-rights}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como usar os grupos de operadores de fluxo de trabalho e o direito nomeado WORKFLOW para criar, iniciar e parar fluxos de trabalho, além de definir uma conta de execução para poder mapear autorizações independentemente do operador que inicia a execução.
+
+>[!ENDSHADEBOX]
 
 Se não forem Administradores, os operadores do Adobe Campaign precisam de direitos de acesso para criar, executar ou modificar fluxos de trabalho.
 

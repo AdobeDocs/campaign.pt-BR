@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '303'
-ht-degree: 5%
+source-wordcount: '343'
+ht-degree: 4%
 ---
 # Enviar uma prova de entrega de SMS {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como enviar uma prova de entrega de SMS com um destino de prova, substituição de endereço ou seed addresses específico, e executar a análise para verificar se o conteúdo está aprovado antes de enviá-lo ao seu público.
+
+>[!ENDSHADEBOX]
 
 A Adobe recomenda configurar um ciclo de validação de delivery. Verifique se o conteúdo foi aprovado antes de enviá-lo para o público-alvo.
 

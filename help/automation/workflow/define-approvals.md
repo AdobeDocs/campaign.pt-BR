@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '885'
-ht-degree: 91%
+source-wordcount: '922'
+ht-degree: 88%
 ---
 # Definir aprovações {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como responder às aprovações por email ou no console, atribuir grupos de operadores e definir expirações para que você possa permitir que os operadores tomem decisões que regem um fluxo de trabalho ou confirmem sua execução contínua.
+
+>[!ENDSHADEBOX]
 
 As aprovações permitem que os operadores tomem decisões que regem um fluxo de trabalho ou confirmem sua execução contínua.
 

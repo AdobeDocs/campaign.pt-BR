@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '956'
-ht-degree: 64%
+source-wordcount: '988'
+ht-degree: 62%
 ---
 # Regras de consistência{#consistency-rules}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar regras de tipologia de capacidade, definir a carga máxima e excluir mensagens em excesso para evitar sobrecarga na plataforma relacionada à entrega de mensagens.
+
+>[!ENDSHADEBOX]
 
 O Adobe Campaign garante comunicações consistentes graças a um conjunto de regras contidas nas tipologias de campanha. Seu objetivo é controlar as entregas enviadas aos destinatários, como volume, natureza, relevância etc.
 

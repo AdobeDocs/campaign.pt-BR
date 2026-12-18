@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1828'
-ht-degree: 76%
+source-wordcount: '1864'
+ht-degree: 75%
 ---
 # Modelos de hipótese{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar um modelo de hipótese e definir suas configurações de execução, transações e escopo para poder definir o contexto para medir as reações, seja para uma entrega ou para uma oferta.
+
+>[!ENDSHADEBOX]
 
 ## Cria um modelo de hipótese {#creating-a-hypothesis-model}
 

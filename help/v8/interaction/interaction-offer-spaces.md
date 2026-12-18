@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1015'
-ht-degree: 39%
+source-wordcount: '1050'
+ht-degree: 37%
 ---
 # Criar espaços de oferta{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar espaços de oferta, configurar o status da apresentação na criação e na aceitação, e visualizar as ofertas por espaço para que os relatórios de oferta mostrem as informações que você deseja exibir.
+
+>[!ENDSHADEBOX]
 
 O conteúdo do catálogo de ofertas é configurado em espaços de oferta. Por padrão, o conteúdo pode incluir os seguintes campos: **[!UICONTROL Title]**, **[!UICONTROL Destination URL]**, **[!UICONTROL Image URL]**, **[!UICONTROL HTML content]** e **[!UICONTROL Text content]**. A sequência de campos é configurada no espaço de oferta.
 
@@ -57,7 +64,7 @@ Para criar um novo espaço de ofertas, siga as etapas abaixo:
 
 1. Vá para o nó **[!UICONTROL Content]** e selecione os campos na seguinte ordem: **[!UICONTROL Title]**, **[!UICONTROL Image URL]**, **[!UICONTROL HTML content]** e **[!UICONTROL Destination URL]**.
 
-   ![Selecione uma caixa de diálogo de expressão listando os campos Conteúdo, como URL da Imagem, Conteúdo de Texto e Título](assets/offer_space_create_004.png)
+   ![Select uma caixa de diálogo de expressão listando os campos de Conteúdo, como URL da Imagem, Conteúdo de Texto e Título](assets/offer_space_create_004.png)
 
 1. Marque a opção **[!UICONTROL Required]** para tornar cada campo obrigatório.
 
@@ -114,7 +121,7 @@ No ambiente **[!UICONTROL Design]**, para cada espaço de oferta, configure o st
 Para fazer isso, siga as etapas abaixo:
 
 1. Vá para a guia **[!UICONTROL Storage]** do espaço desejado.
-1. Selecione o status a ser aplicado à proposta quando ela for criada.
+1. Select exibe o status a ser aplicado à proposta quando ela é criada.
 
    ![Guia Armazenamento com a lista Status na apresentação aberta e o status Apresentado sendo selecionado](assets/offer_update_status_001.png)
 

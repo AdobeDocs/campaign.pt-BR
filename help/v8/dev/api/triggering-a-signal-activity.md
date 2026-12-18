@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '322'
+source-wordcount: '360'
 ht-degree: 2%
 ---
 # Acionamento de uma atividade de sinal {#triggering-a-signal-activity}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como executar uma solicitação GET para recuperar a URL do acionador e uma solicitação POST com os atributos de origem e parâmetros para integrar facilmente as automações do Campaign ao sistema externo.
+
+>[!ENDSHADEBOX]
 
 Em um fluxo de trabalho do Adobe Campaign Standard, pode haver uma ou mais **atividades de sinal externo**. Essas atividades são &quot;ouvintes&quot; que aguardam para serem acionados.
 

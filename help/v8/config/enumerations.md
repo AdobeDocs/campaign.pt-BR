@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
-ht-degree: 32%
+source-wordcount: '854'
+ht-degree: 31%
 ---
 # Trabalhar com enumerações {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como trabalhar com os tipos de enumerações e configurar a limpeza de alias para poder padronizar valores de campo, tornando a entrada de dados mais consistente e simplificando as consultas.
+
+>[!ENDSHADEBOX]
 
 Uma enumeração (também chamada de lista discriminada) é uma lista predefinida de valores que você pode usar para preencher determinados campos. As enumerações ajudam a padronizar valores de campos, tornando a inserção de dados mais consistente e simplificando as consultas.
 
@@ -102,14 +108,14 @@ Você também pode converter um valor de enumeração existente em um alias. Par
 
    ![Converter um valor em um alias](assets/convert-into-aliases.png)
 
-1. Selecione os valores a serem convertidos em aliases e clique em **[!UICONTROL Next]**.
+1. Select os valores a serem convertidos em aliases e clique em **[!UICONTROL Next]**.
 1. Clique em **[!UICONTROL Start]** para executar a conversão.
 
    Quando a execução for concluída, os aliases serão adicionados à lista, na guia **Alias**. Você pode associar um valor correto para substituir entradas incorretas. Para fazer isso:
 
-1. Selecione um valor a ser limpo.
+1. Select um valor a ser limpo.
 1. Clique no botão **Detail...**.
-1. Selecione o novo valor na lista suspensa.
+1. Select o novo valor na lista suspensa.
 
    ![Criar um novo alias](assets/define-new-alias.png)
 

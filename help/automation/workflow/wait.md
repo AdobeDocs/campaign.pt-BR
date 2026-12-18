@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '206'
-ht-degree: 93%
+source-wordcount: '241'
+ht-degree: 79%
 ---
 # Aguardar{#wait}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Aprenda a definir um atraso de atividade de espera de alguns segundos para vários meses e insira a duração na unidade de sua escolha, sem bloquear a execução de outras tarefas.
+
+>[!ENDSHADEBOX]
 
 Uma atividade **Wait** ativa sua transição após um atraso de tempo de qualquer valor entre alguns segundos até vários meses. Uma tarefa de espera não bloqueia a execução de outras tarefas; o fluxo de trabalho pode executar tarefas em paralelo enquanto esta tarefa está pendente.
 

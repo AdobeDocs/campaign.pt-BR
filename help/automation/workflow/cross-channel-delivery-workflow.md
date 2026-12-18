@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '797'
-ht-degree: 70%
+source-wordcount: '834'
+ht-degree: 67%
 ---
 # Fluxo de trabalho de entrega entre canais{#cross-channel-delivery-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um público-alvo, criar um email com uma oferta e segmentar os destinatários por comportamento, para poder enviar um email para um grupo e uma mensagem SMS para outro grupo.
+
+>[!ENDSHADEBOX]
 
 Esse caso de uso apresenta um exemplo envolvendo um fluxo de trabalho de entrega entre canais. O conceito geral de entregas entre canais é apresentado [nesta seção](cross-channel-deliveries.md).
 

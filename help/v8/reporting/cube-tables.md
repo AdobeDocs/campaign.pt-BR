@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 82ae202007873dab2324bfa4b13a6014efd19887
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1279'
-ht-degree: 48%
+source-wordcount: '1314'
+ht-degree: 47%
 ---
 # Usar cubos para explorar dados{#use-cubes-to-create-reports}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar relatórios com base em um cubo, criar uma população de destino a partir de células de relatório e inserir uma tabela dinâmica para poder identificar e selecionar dados do banco de dados.
+
+>[!ENDSHADEBOX]
 
 Use cubos para criar relatórios e identificar e selecionar dados do banco de dados. Você pode:
 
@@ -74,7 +80,7 @@ Os botões **[!UICONTROL Add]** em cada eixo permitem adicionar dimensões.
 
 ![Botão Adicionar no eixo das linhas do relatório Novo Perfil de Cliente para adicionar uma dimensão](assets/cube-switch.png)
 
-1. Selecione as dimensões a serem exibidas nas linhas e colunas da tabela. Para fazer isso, arraste e solte as dimensões disponíveis.
+1. Select as dimensões a serem exibidas nas linhas e colunas da tabela. Para fazer isso, arraste e solte as dimensões disponíveis.
 1. Selecione as dimensões que deseja adicionar à tabela na lista:
    ![Adicione uma dimensão à caixa de diálogo da coluna listando Cidade, País, Data da Última Compra e Valor de Compras](assets/cube-select-dimension.png)
 
@@ -196,4 +202,4 @@ Para criar uma tabela e explorar os dados em um cubo, siga as etapas abaixo:
 
    ![Guia Dados da tabela dinâmica com o cubo Novo Perfil de Cliente selecionado no campo Cubo](assets/cube-selected-in-report.png)
 
-   Isso permite criar o relatório a ser exibido. Para obter mais informações, consulte [Etapa 2 - Selecionar linhas e colunas](#step-2---select-lines-and-columns).
+   Isso permite criar o relatório a ser exibido. Para obter mais informações, consulte [Etapa 2 - Linhas e colunas do Select](#step-2---select-lines-and-columns).

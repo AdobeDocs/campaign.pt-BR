@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 37%
+source-wordcount: '718'
+ht-degree: 36%
 ---
 # Usar blocos de personalização{#personalization-blocks}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como inserir blocos de personalização internos e criar blocos personalizados para poder adicionar conteúdo dinâmico com uma renderização específica às suas entregas.
+
+>[!ENDSHADEBOX]
 
 Os blocos de personalização são conteúdos dinâmicos que contêm uma renderização específica que pode ser inserida em seus deliveries. Por exemplo, você pode adicionar um logotipo, uma mensagem de saudação ou um link para uma mirror page.
 
@@ -42,7 +48,7 @@ Você também pode definir novos blocos para otimizar a personalização dos del
 Para inserir um bloco de personalização em uma mensagem, siga as etapas abaixo:
 
 1. No editor de conteúdo do assistente de entrega, clique no ícone de personalização e selecione o menu **[!UICONTROL Include]**.
-1. Selecione um bloco de personalização na lista ou clique no menu **[!UICONTROL Other...]** para acessar a lista completa.
+1. Select um bloco de personalização da lista ou clique no menu **[!UICONTROL Other...]** para acessar a lista completa.
 
    ![Incluir submenu no menu de personalização listando blocos, como Link para mirror page, com Outros... no final](assets/perso-content-block.png)
 
@@ -89,7 +95,7 @@ Para criar um bloco de personalização, siga as etapas abaixo:
    ![Novo formulário de bloco de personalização com Rótulo, Nome interno, Tipo de conteúdo e conteúdo de script para um link para opção de não participação](assets/perso-custom-block.png)
 
    * Insira o rótulo do bloco. Esse rótulo é exibido na janela de inserção do campo de personalização.
-   * Selecione um tipo de conteúdo de **Entrega**.
+   * Select um tipo de conteúdo de **Entrega**.
    * Habilite a opção **[!UICONTROL Visible in the customization menus]** para tornar esse bloco acessível a partir do ícone de inserção do campo de personalização.
    * Se necessário, habilite a opção **[!UICONTROL The content of the personalization block depends upon the format]** para definir dois blocos diferentes para emails de HTML e Texto.
    * Insira o conteúdo (em HTML, texto, JavaScript etc.) do bloco de personalização e clique em **[!UICONTROL Save]**.

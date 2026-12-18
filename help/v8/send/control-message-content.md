@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '770'
-ht-degree: 95%
+source-wordcount: '803'
+ht-degree: 91%
 ---
 # Controlar conteúdo da mensagem{#control-message-content}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como seguir as regras de conteúdo de mensagens para o endereço do remetente, a personalização, o link para opção de não participação, a renderização da caixa de entrada e o SpamAssassin, para poder melhorar a taxa de capacidade de entrega de emails.
+
+>[!ENDSHADEBOX]
 
 Para garantir que seus emails cheguem aos destinatários e melhorem a taxa de capacidade de entrega de email, eles devem respeitar várias regras. Caso contrário, o conteúdo de determinadas mensagens pode ser detectado como spam. O Adobe Campaign fornece várias ferramentas para fazer com que o conteúdo esteja em conformidade com essas regras.
 

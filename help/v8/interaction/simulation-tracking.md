@@ -29,14 +29,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '171'
-ht-degree: 63%
+source-wordcount: '206'
+ht-degree: 52%
 ---
 # Rastreamento de simulação{#simulation-tracking}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como analisar os resultados da simulação na guia Resultados e o relatório Detalhamento de ofertas por classificação, e exportá-los para obter um detalhamento de propostas por classificação e por destinatário.
+
+>[!ENDSHADEBOX]
 
 Quando a simulação for concluída, é possível analisar seu resultado usando a guia **[!UICONTROL Results]** que é adicionada à janela de simulação e o relatório **[!UICONTROL Breakdown of offers by rank]**, disponível no painel de simulação.
 

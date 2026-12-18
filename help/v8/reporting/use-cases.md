@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
-ht-degree: 100%
+source-wordcount: '1364'
+ht-degree: 97%
 ---
 # Casos de uso de relatórios de análise {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar o assistente de análise descritiva para explorar uma população, analisar dados qualitativos e quantitativos e analisar logs de rastreamento de destinatários para gerar relatórios sobre outras tabelas de trabalho.
+
+>[!ENDSHADEBOX]
 
 ## Análise de uma população {#analyzing-a-population}
 

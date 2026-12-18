@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '181'
 ht-degree: 2%
 ---
 # Enviar a entrega de SMS para o público-alvo {#sms-send-audience}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como enviar uma entrega de SMS validada para seu público-alvo, escolher uma ação de envio e executar a análise para que você possa ver o volume real do público-alvo antes que a entrega seja confirmada.
+
+>[!ENDSHADEBOX]
 
 Quando o SMS for validado, você poderá enviá-lo para o público-alvo.
 

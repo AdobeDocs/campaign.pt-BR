@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
-ht-degree: 41%
+source-wordcount: '364'
+ht-degree: 37%
 ---
 # Adicionar campos de personalização{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como gravar a sintaxe da marca de personalização, inserir um campo de personalização e personalizar o assunto e o corpo do email para poder fornecer conteúdo personalizado individualmente.
+
+>[!ENDSHADEBOX]
 
 Use campos de personalização para fornecer conteúdo personalizado individualmente, com base nas regras definidas para cada recipient.
 

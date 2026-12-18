@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '457'
-ht-degree: 75%
+source-wordcount: '499'
+ht-degree: 69%
 ---
 # Regras de controle{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como realizar as verificações normais com as regras predefinidas, criar uma regra de controle e inserir a fórmula de controle no SQL para garantir a validade e a qualidade das mensagens antes da entrega.
+
+>[!ENDSHADEBOX]
 
 Regras de controle permitem que você garanta a validade e a qualidade das mensagens antes da entrega: exibição de caracteres, tamanho do SMS, formato de endereço etc.
 

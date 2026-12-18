@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 57%
+source-wordcount: '616'
+ht-degree: 53%
 ---
 # Monitorar a capacidade de entrega{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar as ferramentas de monitoramento da capacidade de entrega, como renderização da Caixa de Entrada, estatísticas de transmissão e testes do SpamAssassin, e aplique diretrizes de monitoramento para poder acompanhar as métricas de qualidade e reputação dos dados que podem afetar sua capacidade de entrega.
+
+>[!ENDSHADEBOX]
 
 Abaixo você encontrará detalhes sobre as diferentes ferramentas de monitoramento fornecidas pelo Adobe Campaign, bem como algumas diretrizes adicionais sobre como aproveitar os recursos oferecidos pelo Adobe Campaign para monitorar a capacidade de entrega da sua plataforma.
 

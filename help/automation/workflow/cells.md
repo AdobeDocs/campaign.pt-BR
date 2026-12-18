@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '166'
-ht-degree: 19%
+source-wordcount: '202'
+ht-degree: 16%
 ---
 # Células{#cells}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como usar a atividade Cells para exibir subconjuntos como colunas de dados e personalizar seu formulário de entrada com uma guia adicional, para facilitar a manipulação de subconjunto e aproveitar os recursos de personalização.
+
+>[!ENDSHADEBOX]
 
 A atividade **[!UICONTROL Cells]** fornece uma exibição dos vários subconjuntos como colunas de dados. Ele facilita a manipulação de subconjunto e também foi projetado para aproveitar os recursos de personalização.
 

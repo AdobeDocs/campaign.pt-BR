@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '772'
-ht-degree: 81%
+source-wordcount: '813'
+ht-degree: 77%
 ---
 # Caso de uso: supervisionar fluxos de trabalho{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar um fluxo de trabalho de monitoramento com uma consulta JavaScript, uma atividade Test e um modelo de entrega para que você possa monitorar fluxos de trabalho pausados, interrompidos ou com erros e enviar uma mensagem a um supervisor.
+
+>[!ENDSHADEBOX]
 
 Esse caso de uso detalha a criação de um fluxo de trabalho que permite monitorar o status de um conjunto de fluxos de trabalho que são &quot;pausados&quot;, &quot;interrompido&quot; ou &quot;com erros&quot;.
 

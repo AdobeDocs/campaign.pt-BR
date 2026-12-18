@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 # Target mapping{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como criar os esquemas vinculados à tabela personalizada, executar o assistente de criação de target mapping e usar o mapeamento como destino de uma entrega para poder usar sua tabela personalizada.
+
+>[!ENDSHADEBOX]
 
 A criação do target mapping é necessária em dois casos:
 

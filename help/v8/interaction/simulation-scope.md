@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
-ht-degree: 87%
+source-wordcount: '301'
+ht-degree: 79%
 ---
 # Escopo de simulação{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como definir as configurações obrigatórias na guia Escopo e adicionar eixos de relatórios na guia Cálculos para aprimorar a análise da simulação.
+
+>[!ENDSHADEBOX]
 
 ## Definição do escopo {#definition-of-the-scope}
 
@@ -66,4 +70,4 @@ Também é possível optar por realizar a simulação em todas as ofertas ou ape
 
 Para fazer isso, clique no botão **[!UICONTROL Add]** e selecione os campos apropriados. Os eixos serão usados para calcular a simulação e são exibidos no relatório de análise. Para obter mais informações, consulte [Rastreamento de simulação](simulation-tracking.md).
 
-![Guia Cálculos com a caixa de diálogo Selecionar uma expressão escolhendo Data final para adicionar um eixo de relatórios de oferta](assets/offer_simulation_011.png)
+![Guia Cálculos com a caixa de diálogo Select e expressão escolhendo Data final para adicionar um eixo de relatórios de oferta](assets/offer_simulation_011.png)

@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
-ht-degree: 78%
+source-wordcount: '905'
+ht-degree: 74%
 ---
 # Caso de uso: criar uma entrega de email{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como criar uma entrega de email com o Editor de Conteúdo Digital selecionando o conteúdo, criando a mensagem e adicionando um link de mirror page para que seus destinatários possam exibir o conteúdo da entrega em um navegador da Web.
+
+>[!ENDSHADEBOX]
 
 Nesse caso de uso, você aprenderá as etapas para projetar um delivery de email usando o Editor de conteúdo digital (DCE) do Adobe Campaign.
 

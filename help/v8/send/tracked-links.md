@@ -5,6 +5,7 @@ feature: Monitoring
 role: User, Developer
 level: Beginner
 exl-id: ed88e1d6-c0d5-4a85-9f3e-be670f4bcc10
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/VeDV3OsmWKOlAGNhUiDb5uDmjX0lXWa1RnA3KHm6F-w'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -28,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '621'
-ht-degree: 70%
+source-wordcount: '654'
+ht-degree: 66%
 ---
 # Configurar links rastreados {#how-to-configure-tracked-links}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como exibir URLs, definir o modo de rastreamento e a categoria de cada link e colocar URLs em delimitadores para rastrear o comportamento do destinatário e evitar links desfeitos.
+
+>[!ENDSHADEBOX]
 
 Para cada entrega, você pode rastrear a recepção das mensagens e a ativação dos links inseridos no conteúdo da mensagem. Isso permite rastrear o comportamento dos destinatários seguindo as ações de entrega que foram direcionadas.
 

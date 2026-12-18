@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2783'
+source-wordcount: '2822'
 ht-degree: 4%
 ---
 # Práticas recomendadas do modelo de dados {#data-model-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como decidir quais dados enviar à Adobe Campaign, gerenciar identificadores e links e aplicar desempenho e recomendações de tabelas grandes para criar bases sólidas ao projetar seu modelo de dados do Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Este documento descreve as principais recomendações ao projetar o modelo de dados do Adobe Campaign.
 
@@ -217,7 +223,7 @@ Existem algumas soluções para minimizar a necessidade de registros no Adobe Ca
 
 Você pode declarar o atributo &quot;deleteStatus&quot; em um esquema. É mais eficiente marcar o registro como excluído e, em seguida, adiar a exclusão na tarefa de limpeza.
 
-Como usuário do Managed Cloud Services, entre em contato com os consultores da Adobe ou administradores técnicos para saber mais sobre retenção ou se é necessário definir a retenção para tabelas personalizadas.
+Como usuário do Managed Cloud Services, entre em contato com os consultores ou administradores técnicos da Adobe para saber mais sobre retenção ou se é necessário definir a retenção para tabelas personalizadas.
 
 ## Desempenho {#performance}
 

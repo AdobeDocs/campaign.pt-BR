@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '581'
-ht-degree: 71%
+source-wordcount: '610'
+ht-degree: 68%
 ---
 # Rastrear uma campanha{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como filtrar pacotes, editar pacotes, cancelar um pacote e reinicializar um pacote para poder acompanhar os pedidos de campanha por entidade e status locais.
+
+>[!ENDSHADEBOX]
 
 Os operadores de entidade central podem rastrear pedidos de campanha na lista de pacotes de campanha.
 

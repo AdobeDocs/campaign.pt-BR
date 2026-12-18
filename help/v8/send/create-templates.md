@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1153'
-ht-degree: 44%
+source-wordcount: '1188'
+ht-degree: 43%
 ---
 # Trabalho com modelos de entrega {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como duplicar um modelo interno, converter uma entrega, criar um modelo do zero e usar modelos para que você possa reutilizar uma configuração para facilitar e padronizar sua implementação.
+
+>[!ENDSHADEBOX]
 
 ## Introdução a modelos de entrega
 
@@ -85,7 +92,7 @@ A maneira mais fácil de criar um modelo de entrega é duplicar e personalizar u
 Para duplicar um modelo de entrega, siga as etapas abaixo:
 
 1. Navegue até **[!UICONTROL Resources > Templates > Delivery templates]** no Adobe Campaign Explorer.
-1. Selecione um template do delivery incorporado. Os modelos integrados estão em negrito na lista.
+1. O Select é um modelo de entrega integrado. Os modelos integrados estão em negrito na lista.
 1. Clique com o botão direito do mouse e selecione **[!UICONTROL Duplicate]**.
 
    ![Lista de modelos de entrega com o menu do botão direito do mouse aberto e Duplicar selecionado em um modelo interno](assets/duplicate-built-in-template.png)
@@ -104,7 +111,7 @@ Um delivery pode ser convertido em um template para novas ações de delivery re
 
 Para converter uma entrega em um modelo, siga as etapas abaixo:
 
-1. Selecione a entrega na lista de entrega, acessível por meio do nó **[!UICONTROL Campaign management]** do explorador do Campaign.
+1. Select a entrega da lista de entrega, acessível por meio do nó **[!UICONTROL Campaign management]** do explorador do Campaign.
 
 1. Clique com o botão direito do mouse e selecione **[!UICONTROL Actions > Save as template...]**.
 
@@ -156,7 +163,7 @@ Você pode iniciar a execução de um modelo diretamente da lista de modelos sem
 
 Para executar um template manualmente, siga estas etapas:
 
-1. Selecione o template a ser executado e clique com o botão direito do mouse. Selecione **[!UICONTROL Actions>Execute the delivery template...]**.
+1. Select o template a ser executado e clique com o botão direito do mouse. Selecione **[!UICONTROL Actions>Execute the delivery template...]**.
 
    Você também pode usar **[!UICONTROL File>Actions>Execute the delivery template...]**.
 

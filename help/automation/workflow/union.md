@@ -19,12 +19,18 @@ subfeature_v2:
     internal-label: Workflows
   - id: ff84ab2f-a7c2-4ced-a3c8-5113f4348d99
     internal-label: Targeting Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 75%
+source-wordcount: '374'
+ht-degree: 66%
 ---
 # União{#union}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como combinar os resultados de várias consultas com uma atividade Union, escolher o método de reconciliação Keys only e limitar o tamanho da população final para poder agrupar os resultados em um único público-alvo.
+
+>[!ENDSHADEBOX]
 
 Um **[!UICONTROL Union]** agrupa o resultado de várias atividades de entrada em um único público-alvo. O target é criado com todos os resultados recebidos: todas as atividades anteriores devem então ser concluídas para que a união seja executada.
 

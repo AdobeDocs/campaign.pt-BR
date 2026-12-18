@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1287'
-ht-degree: 83%
+source-wordcount: '1325'
+ht-degree: 80%
 ---
 # Carregamento de dados (arquivo){#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Saiba como pré-processar arquivos, definir o formato de arquivo e atualizar o banco de dados de um arquivo coletado para poder acessar diretamente uma fonte de dados externos e usá-la no Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Uso {#use}
 

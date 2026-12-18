@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: 16ad36b7-c13e-4b77-86ca-41c9ef174172
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/sCrSBuIMzs-KanEWOMDXuWTHjSnwNtkJe-PxOcumIBE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '688'
+source-wordcount: '726'
 ht-degree: 3%
 ---
 # Testar o rastreamento de mensagens {#testing-tracking}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar e enviar uma entrega de teste, verificar o fluxo de trabalho de rastreamento e os logs, e verifique a guia Rastreamento de destinatário para poder identificar e corrigir problemas de rastreamento antes que sua campanha entre em vigor.
+
+>[!ENDSHADEBOX]
 
 Antes de enviar a entrega para todo o público-alvo, é essencial testar a funcionalidade de rastreamento para garantir que todos os links funcionem corretamente e que os dados de rastreamento sejam capturados corretamente. Esse processo de verificação ajuda a identificar e corrigir problemas de rastreamento antes que sua campanha entre em vigor, evitando possíveis problemas com redirecionamentos de link, carregamento de pixel de rastreamento ou coleta de dados.
 
@@ -85,11 +92,11 @@ Você pode testar o rastreamento em páginas de espelhamento, logs de email e li
 1. Abra o fluxo de trabalho **[!UICONTROL Tracking]**.
 1. Inicie o fluxo de trabalho ou clique com o botão direito do mouse na atividade **[!UICONTROL Scheduler]** e selecione **[!UICONTROL Execute pending task now]**.
 1. Aguarde 30 segundos para que o workflow processe os logs de rastreamento.
-1. Selecione a guia **[!UICONTROL Audit]** do fluxo de trabalho. Verifique se pelo menos um registro de log de rastreamento é encontrado. Clique em **[!UICONTROL Refresh]** se não visualizar novos logs.
+1. Select a guia **[!UICONTROL Audit]** do fluxo de trabalho. Verifique se pelo menos um registro de log de rastreamento é encontrado. Clique em **[!UICONTROL Refresh]** se não visualizar novos logs.
 
 1. Verifique os logs de rastreamento no delivery:
    * Voltar para a entrega
-   * Selecione a guia **[!UICONTROL Tracking]**
+   * Select na guia **[!UICONTROL Tracking]**
    * Verifique se a lista de logs de rastreamento é exibida com os URLs clicados e outros eventos de rastreamento
 
    ![Guia Rastreamento de Entrega com uma lista de logs de rastreamento mostrando rótulos, tipos de clique e abertura e destinatários](assets/s_ncs_user_delivery_tracking_tab.png)

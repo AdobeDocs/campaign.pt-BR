@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 3%
+source-wordcount: '837'
+ht-degree: 2%
 ---
 # Complemento de segurança aprimorada do Campaign {#enhanced-security}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Saiba como configurar a integração de Chave segura gerenciada pelo cliente e o encapsulamento de Rede virtual privada segura para que você possa tornar sua conexão de rede mais segura e oferecer maior segurança aos seus recursos.
+
+>[!ENDSHADEBOX]
 
 Esta página faz parte das [orientações sobre configuração segura recomendada publicamente disponível](security.md#public-guidance) para o Campaign v8.
 

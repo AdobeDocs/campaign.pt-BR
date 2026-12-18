@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1269'
-ht-degree: 53%
+source-wordcount: '1302'
+ht-degree: 52%
 ---
 # Práticas recomendadas de interação {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como seguir as práticas recomendadas para regras de qualificação e a tabela de propostas e como configurar espaços de ofertas em um email para evitar problemas e aumentar o desempenho.
+
+>[!ENDSHADEBOX]
 
 ## Recomendações gerais {#general-recommendations}
 

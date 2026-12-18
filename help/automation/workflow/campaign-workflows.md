@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '128'
-ht-degree: 59%
+source-wordcount: '165'
+ht-degree: 46%
 ---
 # Fluxos de trabalho da campanha {#campaign-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar fluxos de trabalho na guia Direcionamento e fluxos de trabalho de uma campanha e como encontrá-los no nó de fluxos de trabalho do Campaign para que você possa criar e configurar entregas para todos os canais disponíveis.
+
+>[!ENDSHADEBOX]
 
 Para cada campanha, você pode criar fluxos de trabalho que serão executados na guia **[!UICONTROL Targeting and workflows]**. Esses fluxos de trabalho são específicos da campanha.
 

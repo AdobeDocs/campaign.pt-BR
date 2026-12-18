@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2646'
-ht-degree: 78%
+source-wordcount: '2681'
+ht-degree: 77%
 ---
 # Criar um fluxo de trabalho de direcionamento{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como definir dimensões de filtragem e direcionamento, criar consultas com dados adicionais, segmentar dados com União, Interseção, Exclusão e Divisão e gerenciar dados para criar vários destinos de entrega.
+
+>[!ENDSHADEBOX]
 
 O fluxo de trabalho pode ser usado para consultar o banco de dados e segmentar seus dados. O módulo de fluxo de trabalho do Campaign é uma ferramenta poderosa para executar atividades de gerenciamento de dados, extrair, enriquecer e transformar dados, gerenciar públicos e refinar populações.
 

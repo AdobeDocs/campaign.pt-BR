@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '982'
+source-wordcount: '1018'
 ht-degree: 11%
 ---
 # Trabalhar com o Campaign e o Adobe Experience Manager {#ac-aem}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como conectar o Adobe Experience Manager as a Cloud Service, importar conteúdo de email e importar ativos para poder gerenciar o conteúdo de seus emails diretamente no Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
 
 A integração entre o Adobe Campaign e o Adobe Experience Manager (AEM) permite gerenciar o conteúdo das entregas de email, bem como seus formulários diretamente no Adobe Experience Manager.
 
@@ -115,7 +121,7 @@ Seu boletim informativo agora está pronto e sincronizado no Adobe Campaign.
 
    ![Barra de ferramentas de entrega de email da campanha com o botão Sincronizar realçado](assets/aem_authoring_8.png)
 
-1. Selecione a entrega do AEM criada anteriormente em [!DNL Adobe Experience Manager] e confirme clicando em **[!UICONTROL Ok]**.
+1. Select a entrega do AEM criada anteriormente em [!DNL Adobe Experience Manager] e confirme clicando em **[!UICONTROL Ok]**.
 
    ![Sincronizar com a caixa de diálogo de conteúdo do AEM listando emails aprovados do AEM com a linha de informativo selecionada](assets/aem_authoring_11.png)
 

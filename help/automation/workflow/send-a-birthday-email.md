@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1036'
-ht-degree: 74%
+source-wordcount: '1074'
+ht-degree: 71%
 ---
 # Enviar email de aniversário{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como identificar destinatários cujo aniversário é a data atual, incluir os que nasceram em 29 de fevereiro e criar uma entrega recorrente para poder enviar um email aos seus destinatários em seus aniversários.
+
+>[!ENDSHADEBOX]
 
 Este caso de uso apresenta como planejar o envio de um e-mail recorrente para uma lista de destinatários no dia de seus aniversários.
 

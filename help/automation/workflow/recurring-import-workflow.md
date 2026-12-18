@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1187'
-ht-degree: 85%
+source-wordcount: '1219'
+ht-degree: 83%
 ---
 # Configurar um fluxo de trabalho de importação recorrente {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como configurar um modelo de fluxo de trabalho com atividades de carregamento de dados, Enriquecimento, Divisão, Eliminação de Duplicação e Atualização de dados para poder importar arquivos regularmente com a mesma estrutura.
+
+>[!ENDSHADEBOX]
 
 Usar um modelo de fluxo de trabalho é uma prática recomendada se você precisar importar arquivos regularmente com a mesma estrutura.
 

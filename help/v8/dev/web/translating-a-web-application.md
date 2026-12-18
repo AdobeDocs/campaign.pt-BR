@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 78%
+source-wordcount: '461'
+ht-degree: 72%
 ---
 # Traduzir um aplicativo web{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como sinalizar blocos do HTML no DCE, coletar as cadeias de caracteres para traduzir, traduzi-las e aprová-las para que possa visualizar as traduções selecionando o idioma desejado.
+
+>[!ENDSHADEBOX]
 
 É possível traduzir páginas de aplicativos Web criados com o editor de conteúdo digital (DCE) do Adobe Campaign.
 
@@ -62,7 +66,7 @@ Para sinalizar as strings a ser traduzidas:
 
    * Quando você deseja remover o sinalizador de uma string contida em um bloco que já está sinalizado, não é possível modificar diretamente a opção de conversão de string. No entanto, você pode acessar o bloco contendo a string para alterá-lo.
 
-     ![Aviso da seção de localização de que o elemento já está em um bloco a ser traduzido, com um botão Selecionar bloco](assets/dce_translation_2.png)
+     ![Aviso da seção de localização de que o elemento já está em um bloco a ser traduzido, com um botão do bloco Select](assets/dce_translation_2.png)
 
 1. Depois de concluir a sinalização das strings, volte para a aplicação web e selecione a guia **[!UICONTROL Translations]**.
 1. Selecione **[!UICONTROL Collect the strings to translate]**. As strings sinalizadas no DCE são adicionadas às strings da aplicação web.

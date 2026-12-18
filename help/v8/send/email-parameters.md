@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 36%
+source-wordcount: '1084'
+ht-degree: 34%
 ---
 # Parâmetros de email {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como selecionar formatos de mensagem, definir codificação de caracteres e habilitar o cancelamento de inscrição em lista com um clique, para que você possa exibir caracteres especiais corretamente e diminuir as taxas de reclamação, ajudando a proteger sua reputação.
+
+>[!ENDSHADEBOX]
 
 Esta seção apresenta as opções e os parâmetros disponíveis nas propriedades de delivery específicas para delivery de email.
 
@@ -33,7 +39,7 @@ Esta seção apresenta as opções e os parâmetros disponíveis nas propriedade
 
 Você pode configurar o Adobe Campaign para manter uma cópia dos emails enviados da sua plataforma. Esta opção está detalhada em [Enviar uma cópia de suas mensagens para um endereço CCO](email-bcc.md).
 
-## Selecionar formatos de mensagem {#selecting-message-formats}
+## Formatos de mensagem do Select {#selecting-message-formats}
 
 Você pode alterar o formato das mensagens de email enviadas. Para fazer isso, edite as propriedades da entrega e clique na guia **[!UICONTROL Delivery]**.
 

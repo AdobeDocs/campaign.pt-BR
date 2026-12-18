@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '501'
-ht-degree: 93%
+source-wordcount: '536'
+ht-degree: 87%
 ---
 # Configurar a integração Campaign-AEM{#configuring-the-integration}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como instalar o pacote de integração do AEM, configurar a conta externa e filtrar os recursos do AEM para recuperar o conteúdo do Experience Manager especificamente projetado para ser usado no Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Etapas de configuração no Adobe Campaign {#configuring-in-adobe-campaign}
 

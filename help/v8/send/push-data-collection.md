@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1651'
+source-wordcount: '1694'
 ht-degree: 13%
 ---
 # Configuração de notificação por push revisada {#push-notifications-config}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar uma superfície de aplicativo, definir as configurações do aplicativo no Adobe Campaign e configurar uma propriedade móvel na Coleção de dados, para que você possa enviar notificações por push com o serviço do Campaign v8.5 e esperar maior escala e confiabilidade.
+
+>[!ENDSHADEBOX]
 
 O Campaign v8.5 está apresentando nosso serviço de notificação por push mais recente, alimentado por uma estrutura robusta criada em uma tecnologia de ponta moderna. Este serviço foi projetado para desbloquear novos níveis de escalabilidade, garantindo que suas notificações possam alcançar um público maior com eficiência contínua. Com nossa infraestrutura aprimorada e nossos processos otimizados, você pode esperar maior escala e confiabilidade, permitindo que você interaja e se conecte com seus usuários de aplicativos móveis como nunca.
 
@@ -177,7 +183,7 @@ Para criar um aplicativo para dispositivos iOS, siga estas etapas:
 
    ![Etapa do aplicativo de desenvolvimento com os campos Chave de integração e Ícone do aplicativo para iOS](assets/push-config-9.png)
 
-1. Selecione o ícone do campo **[!UICONTROL Application icon]** para personalizar o aplicativo para dispositivos móveis em seu serviço.
+1. Select o ícone do campo **[!UICONTROL Application icon]** para personalizar o aplicativo para dispositivos móveis em seu serviço.
 
 1. Clique em **[!UICONTROL Next]** para configurar o aplicativo de produção e siga as mesmas etapas descritas acima. Observe que você não pode usar o mesmo **[!UICONTROL Integration key]** para a versão de desenvolvimento (sandbox) e a versão de produção do aplicativo.
 
@@ -209,7 +215,7 @@ Para criar um aplicativo para dispositivos Android, siga estas etapas:
 
    ![Parâmetros gerais do Android com a chave de Integração, o ícone Aplicativo e as variáveis Aplicativo](assets/push-config-12.png)
 
-1. Selecione o ícone do campo **[!UICONTROL Application icon]** para personalizar o aplicativo para dispositivos móveis em seu serviço.
+1. Select o ícone do campo **[!UICONTROL Application icon]** para personalizar o aplicativo para dispositivos móveis em seu serviço.
 
 1. (opcional) Você pode enriquecer um conteúdo de mensagem de push com alguns **[!UICONTROL Application variables]** se necessário. Eles são totalmente personalizáveis e uma parte da carga da mensagem é enviada para o dispositivo móvel.
 

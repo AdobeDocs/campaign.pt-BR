@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '539'
-ht-degree: 93%
+source-wordcount: '570'
+ht-degree: 88%
 ---
 # Coletar dados para analisar{#collecting-data-to-analyze}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** Aprenda a coletar dados de relatório de um esquema de banco de dados, de uma lista importada ou de um cubo, e filtre suas consultas para evitar a execução de consultas em todo o banco de dados.
+
+>[!ENDSHADEBOX]
 
 Os dados a serem usados para criar o relatório podem ser selecionados diretamente na página do relatório (para obter mais informações, consulte [Uso do contexto](using-the-context.md)) ou coletados por meio de uma ou mais queries.
 

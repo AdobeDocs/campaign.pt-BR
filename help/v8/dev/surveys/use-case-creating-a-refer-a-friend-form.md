@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '820'
-ht-degree: 71%
+source-wordcount: '862'
+ht-degree: 67%
 ---
 # Caso de uso: criar um formulário de indicação{#use-case-creating-a-refer-a-friend-form}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Aprenda a criar um formulário Web com um bloco de referência, vincular o referenciador ao indicado em um script e enviar uma mensagem ao indicado para que você possa permitir que os destinatários indiquem um amigo por endereço de email.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -101,7 +107,7 @@ Para configurar e criar o bloco de referência, siga as etapas abaixo:
 
    * Selecione a tabela do visitante como target mapping.
 
-     ![Caixa de diálogo Selecionar destino com Visitantes (nms:visitor) selecionada como mapeamento de destino da entrega](assets/s_ncs_admin_survey_viral_sample_7b.png)
+     ![Caixa de diálogo de destino do Select com Visitantes (nms:visitor) selecionada como o target mapping da entrega](assets/s_ncs_admin_survey_viral_sample_7b.png)
 
    * As informações de contato do indicado e as informações de quem indicou são obtidas na tabela do visitante. Elas são inseridas usando o botão de personalização.
 

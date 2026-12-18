@@ -5,6 +5,7 @@ feature: Target Integration
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: 891a9a87-f3a4-405a-87ed-a7703be90a67
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/d5k2eJVXkyK0buudvJfqokZ5q9dPJhcDyiNcKImz-KE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1244'
-ht-degree: 43%
+source-wordcount: '1285'
+ht-degree: 42%
 ---
 # Trabalhar com o Campaign e o Adobe Target
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como inserir uma imagem dinâmica do Adobe Target, criar ofertas e públicos de redirecionamento e criar uma Atividade de Direcionamento de Experiência para exibir uma versão dinâmica do conteúdo quando um destinatário abrir um email.
+
+>[!ENDSHADEBOX]
 
 Conecte o Campaign e o Target para incluir uma oferta do Adobe Target em uma entrega de email do Adobe Campaign.
 
@@ -99,7 +106,7 @@ Em seguida, você pode definir os parâmetros de imagem:
 * O **[!UICONTROL Landing Page]** permite redirecionar a imagem padrão para uma landing page padrão. Esse URL se aplica somente quando a imagem padrão é exibida no email final. É opcional.
 * O **[!UICONTROL Additional decision parameters]** define o mapeamento entre os campos definidos nos segmentos do Adobe Target e os campos do Adobe Campaign. Os campos do Adobe Campaign usados devem ter sido especificados no rawbox. No nosso exemplo, adicionamos o campo País.
 
-Se você usar permissões do Enterprise em suas configurações no Adobe Target, adicione a propriedade correspondente nesse campo. Saiba mais sobre as permissões do Target Enterprise em [documentação do Adobe Target](https://experienceleague.adobe.com/pt-br/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}.
+Se você usar permissões do Enterprise em suas configurações no Adobe Target, adicione a propriedade correspondente nesse campo. Saiba mais sobre as permissões do Target Enterprise em [documentação do Adobe Target](https://experienceleague.adobe.com/en/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}.
 
 ![Insira uma imagem servida pela caixa de diálogo do Adobe Target com imagem padrão, local de destino, página de aterrissagem e parâmetros de decisão](assets/target_13.png)
 
@@ -163,7 +170,7 @@ Em seguida, adicione o conteúdo para cada público:
 
 1. Selecione o nome do local escolhido ao inserir a oferta dinâmica no Adobe Campaign.
 
-   ![Atividade de Direcionamento de Experiência com o local do v_rawbox selecionado na lista Selecionar Local](assets/target_15.png)
+   ![Atividade de Direcionamento de experiência com o local do v_rawbox selecionado na lista Local do Select](assets/target_15.png)
 
 1. Clique no botão suspenso e selecione **[!UICONTROL Change Redirect Offer]**.
 
@@ -171,7 +178,7 @@ Em seguida, adicione o conteúdo para cada público:
 
 1. Selecione a oferta de redirecionamento que você criou anteriormente.
 
-   ![Caixa de diálogo Selecionar oferta de redirecionamento com a oferta de público-alvo francês selecionada e o botão Salvar](assets/target_content_2.png)
+   ![Caixa de diálogo de oferta de redirecionamento do Select com a oferta de público-alvo francês selecionada e o botão Salvar](assets/target_content_2.png)
 
 1. Siga o mesmo procedimento para a segunda experiência.
 

@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '888'
-ht-degree: 57%
+source-wordcount: '924'
+ht-degree: 55%
 ---
 # Campanhas recorrentes e periódicas {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como criar um modelo para campanhas recorrentes, criar a campanha recorrente e criar uma campanha periódica para que os fluxos de trabalho e as instâncias de campanha sejam criados automaticamente com base em um agendamento.
+
+>[!ENDSHADEBOX]
 
 Uma **campanha recorrente** é uma campanha baseada em um modelo específico, cujos fluxos de trabalho são configurados para serem executados de acordo com um agendamento associado. O direcionamento é duplicado em cada execução e os vários processos e populações de destino são rastreados.  Depois de configuradas, as campanhas recorrentes criam automaticamente um novo fluxo de trabalho (duplicando o modelo de fluxo de trabalho) e o executam. Por exemplo, se você precisar enviar um lembrete mensal para um segmento de público-alvo, configure uma campanha recorrente para que, no início de cada ano, ela crie 12 fluxos de trabalho, um para cada mês. [Saiba mais](#create-a-recurring-campaign)
 

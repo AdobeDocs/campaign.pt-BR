@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '836'
-ht-degree: 100%
+source-wordcount: '862'
+ht-degree: 96%
 ---
 # Gerenciar e configurar o seu relatório de análise {#processing-a-report}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** Aprenda a salvar um relatório de análise, configurar suas opções de layout e gráfico e arquivar análises para armazenar dados e comparar resultados de relatórios.
+
+>[!ENDSHADEBOX]
 
 ## Salvar um relatório de análise {#saving-an-analysis-report}
 
