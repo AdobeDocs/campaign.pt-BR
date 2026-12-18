@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
-ht-degree: 82%
+source-wordcount: '1370'
+ht-degree: 80%
 ---
 # Desduplicação{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**Nesta página:** saiba como unificar fluxos de entrada com uma atividade Union, configurar o método de desduplicação para excluir duplicatas e mesclar campos em um único registro, para evitar o envio de uma entrega ao mesmo destinatário várias vezes.
+
+>[!ENDSHADEBOX]
 
 A desduplicação exclui duplicados dos resultados das atividades de entrada. A desduplicação pode ser executada no endereço de email, número de telefone ou outro campo.
 

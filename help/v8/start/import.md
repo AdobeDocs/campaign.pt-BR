@@ -203,7 +203,7 @@ As seguintes opções estão disponíveis para cada campo na tabela em relação
 
 #### Chaves de reconciliação {#reconciliation-keys}
 
-Pelo menos uma chave de reconciliação deve ser preenchida para gerenciar a correção de duplicidade.
+Pelo menos uma chave de reconciliação deve ser preenchida para gerenciar a desduplicação.
 
 Uma chave de reconciliação é um conjunto de campos usados para identificar um registro. Por exemplo, ao importar destinatários, a chave de reconciliação pode ser o número da conta, o campo “email” ou os campos “Sobrenome, Nome, Empresa”, etc.
 

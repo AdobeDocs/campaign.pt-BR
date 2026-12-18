@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '589'
-ht-degree: 47%
+source-wordcount: '627'
+ht-degree: 44%
 ---
 # Mudar dimensão{#change-dimension}
+
+>[!BEGINSHADEBOX]
+
+**Nesta página:** saiba como selecionar uma nova dimensão de direcionamento, configurar como as duplicatas são tratadas e adicionar dados na guia Resultado para que você possa deslocar o eixo do destino ao criar um público-alvo.
+
+>[!ENDSHADEBOX]
 
 Use a atividade **[!UICONTROL Change dimension]** para alterar o targeting dimension enquanto você cria um público-alvo. Essa atividade altera o eixo dependendo do template de dados e da dimensão de entrada. Por exemplo, você pode alternar da dimensão &quot;contratos&quot; para a dimensão &quot;clientes&quot;.
 
