@@ -73,7 +73,7 @@ Esse modelo determina o tipo de aplicação web. É possível criar:
 
 1. Aplicativos do Facebook
 
-   Graças à opção **Social Marketing**, o Adobe Campaign permite publicar conteúdo personalizado em uma aplicação do Facebook. Para obter mais informações, consulte [esta seção](https://experienceleague.adobe.com/en/docs/campaign-classic/using/about-social-marketing){target="_blank"}.
+   Graças à opção **Social Marketing**, o Adobe Campaign permite publicar conteúdo personalizado em uma aplicação do Facebook. Para obter mais informações, consulte [esta seção](https://experienceleague.adobe.com/pt-br/docs/campaign-classic/using/about-social-marketing){target="_blank"}.
 
    >[!CAUTION]
    >
